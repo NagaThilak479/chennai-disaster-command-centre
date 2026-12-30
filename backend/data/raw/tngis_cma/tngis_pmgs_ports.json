@@ -1,0 +1,69 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sipcot_pm_gatishakthi_port_point.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2968,
+          13.0842,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "objectid": 0,
+        "name": "Chennai Port",
+        "location": "Chennai"
+      },
+      "bbox": [
+        80.2968,
+        13.0842,
+        80.2968,
+        13.0842
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "sipcot_pm_gatishakthi_port_point.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3381,
+          13.2719,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "objectid": 0,
+        "name": "Ennore Port",
+        "location": "Ennore"
+      },
+      "bbox": [
+        80.3381,
+        13.2719,
+        80.3381,
+        13.2719
+      ]
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-12T10:49:31.758Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.2968,
+    13.0842,
+    80.3381,
+    13.2719
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "stadiums.31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1709,
+          13.0804,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Tennis Academy - Mogappair West - Tiruvallur district",
+        "layer_id": 1207,
+        "tngis_id": null,
+        "object_id": 27
+      },
+      "bbox": [
+        80.1709,
+        13.0804,
+        80.1709,
+        13.0804
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "stadiums.32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8946,
+          13.139,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Combined Sports Complex - Tiruvallur District",
+        "layer_id": 1207,
+        "tngis_id": null,
+        "object_id": 28
+      },
+      "bbox": [
+        79.8946,
+        13.139,
+        79.8946,
+        13.139
+      ]
+    }
+  ],
+  "totalFeatures": 2,
+  "numberMatched": 2,
+  "numberReturned": 2,
+  "timeStamp": "2026-12-12T10:49:32.174Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.8946,
+    13.0804,
+    80.1709,
+    13.139
+  ]
+}

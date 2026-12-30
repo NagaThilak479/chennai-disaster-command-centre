@@ -1,0 +1,146 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "regulated_market.150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0611,
+          12.6054
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district": "CHENGALPATTU",
+        "address": "Supervisor, Regulated Market, South  Sanguthirtha Kulakkarai Street,  Thirukazlukundram",
+        "tngis_id": null,
+        "layer_id": 1482,
+        "object_id": 154
+      },
+      "bbox": [
+        80.0611,
+        12.6054,
+        80.0611,
+        12.6054
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "regulated_market.151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8927,
+          13.3339
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district": "THIRUVALLUR",
+        "address": "Supervisor,  Regulated Market, Near taluk Office, Uthukottai",
+        "tngis_id": null,
+        "layer_id": 1482,
+        "object_id": 155
+      },
+      "bbox": [
+        79.8927,
+        13.3339,
+        79.8927,
+        13.3339
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "regulated_market.152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.117,
+          13.411
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district": "THIRUVALLUR",
+        "address": "Supervisor, Regulated Market, V.M 1 st Street, Gummiudipoondi Post, Gummudipoondi",
+        "tngis_id": null,
+        "layer_id": 1482,
+        "object_id": 156
+      },
+      "bbox": [
+        80.117,
+        13.411,
+        80.117,
+        13.411
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "regulated_market.239",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.912,
+          13.1231
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district": "TIRUVALLUR",
+        "address": "Poondi Road, Toolgate, Tiruvallur",
+        "tngis_id": null,
+        "layer_id": 1482,
+        "object_id": 246
+      },
+      "bbox": [
+        79.912,
+        13.1231,
+        79.912,
+        13.1231
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "regulated_market.241",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1765,
+          13.1989
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district": "TIRUVALLUR",
+        "address": "SUPERVISOR, REGULATED MARKET, PADIYANALLUR, PUTHAR KOIL BACK SIDE, REDHILLS - 600 052",
+        "tngis_id": null,
+        "layer_id": 1482,
+        "object_id": 249
+      },
+      "bbox": [
+        80.1765,
+        13.1989,
+        80.1765,
+        13.1989
+      ]
+    }
+  ],
+  "totalFeatures": 5,
+  "numberMatched": 5,
+  "numberReturned": 5,
+  "timeStamp": "2026-12-12T10:49:33.590Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.8927,
+    12.6054,
+    80.1765,
+    13.411
+  ]
+}

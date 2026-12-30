@@ -1,0 +1,142 @@
+{
+  "imported_at": "2026-12-12T10:51:40.493110+00:00",
+  "operational_boundary": "Chennai Metropolitan Area (CMA)",
+  "tables": {
+    "zones": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 16,
+      "total_in_db": 16,
+      "gcc_in_db": 15,
+      "cma_outside_gcc_in_db": 1
+    },
+    "wards": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 201,
+      "total_in_db": 201,
+      "gcc_in_db": 201,
+      "cma_outside_gcc_in_db": 0
+    },
+    "localities": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 638,
+      "total_in_db": 638,
+      "gcc_in_db": 559,
+      "cma_outside_gcc_in_db": 79
+    },
+    "schools": {
+      "status": "IMPORTED",
+      "inserted": 756,
+      "updated": 6566,
+      "total_in_db": 7350,
+      "gcc_in_db": 3250,
+      "cma_outside_gcc_in_db": 4100
+    },
+    "roads": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 1349,
+      "total_in_db": 1349,
+      "gcc_in_db": 1341,
+      "cma_outside_gcc_in_db": 8
+    },
+    "hospitals": {
+      "status": "IMPORTED",
+      "inserted": 171,
+      "updated": 2762,
+      "total_in_db": 2944,
+      "gcc_in_db": 1430,
+      "cma_outside_gcc_in_db": 1514
+    },
+    "fire_stations": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 82,
+      "total_in_db": 84,
+      "gcc_in_db": 52,
+      "cma_outside_gcc_in_db": 32
+    },
+    "police_stations": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 302,
+      "total_in_db": 321,
+      "gcc_in_db": 209,
+      "cma_outside_gcc_in_db": 112
+    },
+    "waterbodies": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 711,
+      "total_in_db": 711,
+      "gcc_in_db": 544,
+      "cma_outside_gcc_in_db": 167
+    },
+    "drainage": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 337,
+      "total_in_db": 337,
+      "gcc_in_db": 261,
+      "cma_outside_gcc_in_db": 76
+    },
+    "flood_zones": {
+      "status": "EMPTY_NO_OFFICIAL_DATA",
+      "inserted": 0,
+      "updated": 0,
+      "total_in_db": 0,
+      "gcc_in_db": 0,
+      "cma_outside_gcc_in_db": 0
+    },
+    "shelters": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 200,
+      "total_in_db": 200,
+      "gcc_in_db": 144,
+      "cma_outside_gcc_in_db": 56
+    },
+    "parks": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 542,
+      "total_in_db": 542,
+      "gcc_in_db": 495,
+      "cma_outside_gcc_in_db": 47
+    },
+    "government_buildings": {
+      "status": "IMPORTED",
+      "inserted": 0,
+      "updated": 2009,
+      "total_in_db": 2009,
+      "gcc_in_db": 811,
+      "cma_outside_gcc_in_db": 1198
+    },
+    "public_gathering_venues": {
+      "status": "IMPORTED",
+      "inserted": 3142,
+      "updated": 0,
+      "total_in_db": 3142,
+      "gcc_in_db": 2238,
+      "cma_outside_gcc_in_db": 904
+    },
+    "transport_hubs": {
+      "status": "IMPORTED",
+      "inserted": 586,
+      "updated": 0,
+      "total_in_db": 586,
+      "gcc_in_db": 343,
+      "cma_outside_gcc_in_db": 243
+    },
+    "industrial_utilities": {
+      "status": "IMPORTED",
+      "inserted": 2574,
+      "updated": 0,
+      "total_in_db": 2574,
+      "gcc_in_db": 613,
+      "cma_outside_gcc_in_db": 1961
+    }
+  }
+}

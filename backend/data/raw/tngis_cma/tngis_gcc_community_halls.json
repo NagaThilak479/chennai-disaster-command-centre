@@ -1,0 +1,4153 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5827",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2637,
+                12.9667
+              ],
+              [
+                80.2637,
+                12.9667
+              ],
+              [
+                80.2637,
+                12.9667
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2638,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9666
+              ],
+              [
+                80.2637,
+                12.9667
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 1,
+        "zone_no": "14",
+        "ward_no": "181",
+        "category": "Community Hall",
+        "road_id": "79779",
+        "road_gis_i": "181W_S084",
+        "latitude": "12.96661687",
+        "longitude": "80.26374008",
+        "region": "South",
+        "address": "Kuppam Salai Community Center",
+        "road_name": "MUTHALAMMAN KOIL 8THSTREET",
+        "shape_leng": 61.1372408557,
+        "shape_area": 162.951972621,
+        "area": 0.0402661482902,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 1
+      },
+      "bbox": [
+        80.2637,
+        12.9666,
+        80.2638,
+        12.9667
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_585b",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2703,
+                13.0907
+              ],
+              [
+                80.2703,
+                13.0906
+              ],
+              [
+                80.2703,
+                13.0906
+              ],
+              [
+                80.2705,
+                13.0905
+              ],
+              [
+                80.2704,
+                13.0904
+              ],
+              [
+                80.2702,
+                13.0905
+              ],
+              [
+                80.2702,
+                13.0905
+              ],
+              [
+                80.2702,
+                13.0905
+              ],
+              [
+                80.2703,
+                13.0907
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 2,
+        "zone_no": "05",
+        "ward_no": "058",
+        "category": "Community Hall",
+        "road_id": "8648",
+        "road_gis_i": "058W_S100",
+        "latitude": "13.09050875",
+        "longitude": "80.2703272",
+        "region": "North",
+        "address": "Kannappar Thidal Community Centre Sydenhams Road,MooreMarket,KannapparThidal",
+        "road_name": "SYDENHAMS ROAD",
+        "shape_leng": 104.727906454,
+        "shape_area": 492.128683986,
+        "area": 0.121607159757,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 2
+      },
+      "bbox": [
+        80.2702,
+        13.0904,
+        80.2705,
+        13.0907
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_587c",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1988,
+                13.0442
+              ],
+              [
+                80.199,
+                13.0442
+              ],
+              [
+                80.199,
+                13.0441
+              ],
+              [
+                80.1987,
+                13.0442
+              ],
+              [
+                80.1988,
+                13.0442
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 3,
+        "zone_no": "10",
+        "ward_no": "136",
+        "category": "Community Hall",
+        "road_id": "82793",
+        "road_gis_i": "136W_S033",
+        "latitude": "13.04416884",
+        "longitude": "80.19888388",
+        "region": "Central",
+        "address": "KK nagar  Community Center",
+        "road_name": "80 FEET ROAD",
+        "shape_leng": 75.587670816,
+        "shape_area": 264.041494936,
+        "area": 0.0652458133452,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 3
+      },
+      "bbox": [
+        80.1987,
+        13.0441,
+        80.199,
+        13.0442
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5892",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2503,
+                13.0474
+              ],
+              [
+                80.2503,
+                13.0475
+              ],
+              [
+                80.2503,
+                13.0475
+              ],
+              [
+                80.2503,
+                13.0475
+              ],
+              [
+                80.2503,
+                13.0475
+              ],
+              [
+                80.2503,
+                13.0476
+              ],
+              [
+                80.2505,
+                13.0476
+              ],
+              [
+                80.2505,
+                13.0475
+              ],
+              [
+                80.2505,
+                13.0475
+              ],
+              [
+                80.2505,
+                13.0475
+              ],
+              [
+                80.2505,
+                13.0475
+              ],
+              [
+                80.2505,
+                13.0474
+              ],
+              [
+                80.2503,
+                13.0474
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 4,
+        "zone_no": "09",
+        "ward_no": "118",
+        "category": "Community Hall",
+        "road_id": "11495",
+        "road_gis_i": "118W_S052",
+        "latitude": "13.04748901",
+        "longitude": "80.25038234",
+        "region": "Central",
+        "address": "Muthiah Street , Teyanampet , Chennai-18",
+        "road_name": "MUTHIAH STREET",
+        "shape_leng": 72.4348008973,
+        "shape_area": 295.607086495,
+        "area": 0.0730458096885,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 4
+      },
+      "bbox": [
+        80.2503,
+        13.0474,
+        80.2505,
+        13.0476
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_58b1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1896,
+                12.9883
+              ],
+              [
+                80.1896,
+                12.9883
+              ],
+              [
+                80.1896,
+                12.9883
+              ],
+              [
+                80.1898,
+                12.9883
+              ],
+              [
+                80.1898,
+                12.988
+              ],
+              [
+                80.1895,
+                12.9881
+              ],
+              [
+                80.1896,
+                12.9883
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 5,
+        "zone_no": "12",
+        "ward_no": "164",
+        "category": "Community Hall",
+        "road_id": "37965",
+        "road_gis_i": "164W_S085",
+        "latitude": "12.98817157",
+        "longitude": "80.18968233",
+        "region": "South",
+        "address": "New Colony",
+        "road_name": "NEW COLONY 1ST STREET",
+        "shape_leng": 112.202179146,
+        "shape_area": 731.513757509,
+        "area": 0.180760263055,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 5
+      },
+      "bbox": [
+        80.1895,
+        12.988,
+        80.1898,
+        12.9883
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_58cc",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1841,
+                12.9844
+              ],
+              [
+                80.1839,
+                12.9844
+              ],
+              [
+                80.1839,
+                12.9845
+              ],
+              [
+                80.1842,
+                12.9845
+              ],
+              [
+                80.1841,
+                12.9844
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 6,
+        "zone_no": "12",
+        "ward_no": "164",
+        "category": "Community Hall",
+        "road_id": "68587",
+        "road_gis_i": "164W_S083",
+        "latitude": "12.98448866",
+        "longitude": "80.18404834",
+        "region": "South",
+        "address": "Nehru Colony Community Centre Nehru Colony, Alandhur,Chennai-16",
+        "road_name": "NEHRU COLONY MAIN ROAD",
+        "shape_leng": 67.4326370151,
+        "shape_area": 250.5029079,
+        "area": 0.061900369013,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 6
+      },
+      "bbox": [
+        80.1839,
+        12.9844,
+        80.1842,
+        12.9845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_58e3",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2502,
+                13.0348
+              ],
+              [
+                80.25,
+                13.0349
+              ],
+              [
+                80.25,
+                13.0348
+              ],
+              [
+                80.25,
+                13.0348
+              ],
+              [
+                80.25,
+                13.0348
+              ],
+              [
+                80.25,
+                13.0348
+              ],
+              [
+                80.25,
+                13.035
+              ],
+              [
+                80.2501,
+                13.035
+              ],
+              [
+                80.2501,
+                13.035
+              ],
+              [
+                80.2501,
+                13.035
+              ],
+              [
+                80.2501,
+                13.035
+              ],
+              [
+                80.2502,
+                13.035
+              ],
+              [
+                80.2502,
+                13.0348
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 7,
+        "zone_no": "09",
+        "ward_no": "122",
+        "category": "Community Hall",
+        "road_id": "9325",
+        "road_gis_i": "122W_S052",
+        "latitude": "13.03491696",
+        "longitude": "80.250093",
+        "region": "Central",
+        "address": "K.B.Dhasan Salai, Near SIET College, Teyanampet , Chennai-18",
+        "road_name": "KAVINGAR BHARATHIDASAN ROAD",
+        "shape_leng": 85.5920947839,
+        "shape_area": 354.146778163,
+        "area": 0.0875112246674,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 7
+      },
+      "bbox": [
+        80.25,
+        13.0348,
+        80.2502,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5900",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1735,
+                13.0833
+              ],
+              [
+                80.1735,
+                13.0832
+              ],
+              [
+                80.1733,
+                13.0831
+              ],
+              [
+                80.1732,
+                13.0832
+              ],
+              [
+                80.1732,
+                13.0832
+              ],
+              [
+                80.1732,
+                13.0834
+              ],
+              [
+                80.1734,
+                13.0835
+              ],
+              [
+                80.1735,
+                13.0833
+              ],
+              [
+                80.1735,
+                13.0833
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 8,
+        "zone_no": "07",
+        "ward_no": "091",
+        "category": "Community Hall",
+        "road_id": "94723",
+        "road_gis_i": "091W_S178",
+        "latitude": "13.08328941",
+        "longitude": "80.17333675",
+        "region": "Central",
+        "address": "Mogapper 3rd Main Road",
+        "road_name": "MOGAPPAIR WEST 3RD MAIN ROAD",
+        "shape_leng": 126.540595921,
+        "shape_area": 968.818953825,
+        "area": 0.239399419557,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 8
+      },
+      "bbox": [
+        80.1732,
+        13.0831,
+        80.1735,
+        13.0835
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_591a",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2326,
+                13.0273
+              ],
+              [
+                80.2326,
+                13.0273
+              ],
+              [
+                80.2326,
+                13.0273
+              ],
+              [
+                80.2327,
+                13.0273
+              ],
+              [
+                80.2327,
+                13.0271
+              ],
+              [
+                80.2325,
+                13.0272
+              ],
+              [
+                80.2326,
+                13.0273
+              ],
+              [
+                80.2326,
+                13.0273
+              ],
+              [
+                80.2326,
+                13.0273
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 9,
+        "zone_no": "10",
+        "ward_no": "141",
+        "category": "Community Hall",
+        "road_id": "18148",
+        "road_gis_i": "141W_S020",
+        "latitude": "13.0272368",
+        "longitude": "80.2326344",
+        "region": "Central",
+        "address": "CIT Nagar,3rdmainRoad ,Nandanam ,Chennai-35",
+        "road_name": "C.I.T.NAGAR III MAIN ROAD",
+        "shape_leng": 71.4884466454,
+        "shape_area": 285.195997411,
+        "area": 0.0704731838396,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 9
+      },
+      "bbox": [
+        80.2325,
+        13.0271,
+        80.2327,
+        13.0273
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5935",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.3013,
+                13.1569
+              ],
+              [
+                80.3013,
+                13.1568
+              ],
+              [
+                80.3008,
+                13.1569
+              ],
+              [
+                80.3005,
+                13.157
+              ],
+              [
+                80.3005,
+                13.1572
+              ],
+              [
+                80.3004,
+                13.1572
+              ],
+              [
+                80.3005,
+                13.1575
+              ],
+              [
+                80.3007,
+                13.1575
+              ],
+              [
+                80.3007,
+                13.1574
+              ],
+              [
+                80.3009,
+                13.1573
+              ],
+              [
+                80.3009,
+                13.1572
+              ],
+              [
+                80.3012,
+                13.1571
+              ],
+              [
+                80.3012,
+                13.1572
+              ],
+              [
+                80.3013,
+                13.1571
+              ],
+              [
+                80.3013,
+                13.1569
+              ],
+              [
+                80.3013,
+                13.1569
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 10,
+        "zone_no": "01",
+        "ward_no": "011",
+        "category": "Community Hall",
+        "road_id": "27067",
+        "road_gis_i": "011W_S100",
+        "latitude": "13.15714071",
+        "longitude": "80.30082093",
+        "region": "North",
+        "address": "Iyyan Thiruvalluvar Kalaiarangam, No.185, T.H.Road, Chennai -19",
+        "road_name": "THIRUVOTTRIYUR HIGH ROAD",
+        "shape_leng": 345.142084917,
+        "shape_area": 3863.74930032,
+        "area": 0.95474942574,
+        "status": "GCC Purpose (BOV Parking)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 10
+      },
+      "bbox": [
+        80.3004,
+        13.1568,
+        80.3013,
+        13.1575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5954",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2607,
+                13.1581
+              ],
+              [
+                80.2607,
+                13.1581
+              ],
+              [
+                80.2608,
+                13.1581
+              ],
+              [
+                80.2608,
+                13.158
+              ],
+              [
+                80.2606,
+                13.158
+              ],
+              [
+                80.2606,
+                13.1581
+              ],
+              [
+                80.2607,
+                13.1581
+              ],
+              [
+                80.2607,
+                13.1581
+              ],
+              [
+                80.2607,
+                13.1581
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 11,
+        "zone_no": "02",
+        "ward_no": "022",
+        "category": "Community Hall",
+        "road_id": "73290",
+        "road_gis_i": "022W_S040",
+        "latitude": "13.15803771",
+        "longitude": "80.26071467",
+        "region": "North",
+        "address": "Devarajan Street Community Center",
+        "road_name": "DEVARAJAN STREET",
+        "shape_leng": 76.7425215846,
+        "shape_area": 277.35832623,
+        "area": 0.0685364608595,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 11
+      },
+      "bbox": [
+        80.2606,
+        13.158,
+        80.2608,
+        13.1581
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5977",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2072,
+                13.1587
+              ],
+              [
+                80.2072,
+                13.1586
+              ],
+              [
+                80.207,
+                13.1586
+              ],
+              [
+                80.207,
+                13.1586
+              ],
+              [
+                80.207,
+                13.1586
+              ],
+              [
+                80.207,
+                13.1587
+              ],
+              [
+                80.207,
+                13.1587
+              ],
+              [
+                80.207,
+                13.1587
+              ],
+              [
+                80.2072,
+                13.1587
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 12,
+        "zone_no": "03",
+        "ward_no": "024",
+        "category": "Community Hall",
+        "road_id": "71838",
+        "road_gis_i": "024W_S169",
+        "latitude": "13.15864466",
+        "longitude": "80.20707264",
+        "region": "North",
+        "address": "Thiruveethi Amman Koil Street",
+        "road_name": "THIRUVEEDIYAMMAN KOIL STREET",
+        "shape_leng": 68.9931216135,
+        "shape_area": 234.695850387,
+        "area": 0.0579943756604,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 12
+      },
+      "bbox": [
+        80.207,
+        13.1586,
+        80.2072,
+        13.1587
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5993",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2916,
+                13.1237
+              ],
+              [
+                80.2918,
+                13.1236
+              ],
+              [
+                80.2918,
+                13.1236
+              ],
+              [
+                80.2918,
+                13.1236
+              ],
+              [
+                80.2918,
+                13.1234
+              ],
+              [
+                80.2916,
+                13.1234
+              ],
+              [
+                80.2916,
+                13.1237
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 13,
+        "zone_no": "04",
+        "ward_no": "043",
+        "category": "Community Hall",
+        "road_id": "16489",
+        "road_gis_i": "043W_S047",
+        "latitude": "13.12353194",
+        "longitude": "80.29170029",
+        "region": "North",
+        "address": "Kummalamman Koil Street, Tondiarpet, Chennai - 600081",
+        "road_name": "KUMMALAMMAN KOIL ( INCLUDING E.S.I. COMPOUND)",
+        "shape_leng": 95.103362484,
+        "shape_area": 548.383160115,
+        "area": 0.135507887937,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 13
+      },
+      "bbox": [
+        80.2916,
+        13.1234,
+        80.2918,
+        13.1237
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_59ac",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2924,
+                13.1378
+              ],
+              [
+                80.2924,
+                13.1379
+              ],
+              [
+                80.2925,
+                13.1379
+              ],
+              [
+                80.2925,
+                13.1379
+              ],
+              [
+                80.2925,
+                13.1379
+              ],
+              [
+                80.2925,
+                13.1379
+              ],
+              [
+                80.2925,
+                13.1379
+              ],
+              [
+                80.2926,
+                13.1379
+              ],
+              [
+                80.2926,
+                13.1378
+              ],
+              [
+                80.2925,
+                13.1378
+              ],
+              [
+                80.2925,
+                13.1378
+              ],
+              [
+                80.2925,
+                13.1378
+              ],
+              [
+                80.2925,
+                13.1378
+              ],
+              [
+                80.2924,
+                13.1378
+              ],
+              [
+                80.2924,
+                13.1378
+              ],
+              [
+                80.2924,
+                13.1378
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 14,
+        "zone_no": "04",
+        "ward_no": "039",
+        "category": "Community Hall",
+        "road_id": "73384",
+        "road_gis_i": "039W_S038",
+        "latitude": "13.13786269",
+        "longitude": "80.29246401",
+        "region": "North",
+        "address": "Mangammal Thottam Community Center",
+        "road_name": "L.I.G. 1ST LANE",
+        "shape_leng": 67.1265216779,
+        "shape_area": 201.29757651,
+        "area": 0.0497415154653,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 14
+      },
+      "bbox": [
+        80.2924,
+        13.1378,
+        80.2926,
+        13.1379
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_59c9",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2193,
+                13.0513
+              ],
+              [
+                80.2194,
+                13.0513
+              ],
+              [
+                80.2194,
+                13.0513
+              ],
+              [
+                80.2194,
+                13.0513
+              ],
+              [
+                80.2194,
+                13.0513
+              ],
+              [
+                80.2195,
+                13.0513
+              ],
+              [
+                80.2195,
+                13.0513
+              ],
+              [
+                80.2197,
+                13.0513
+              ],
+              [
+                80.2197,
+                13.0513
+              ],
+              [
+                80.2197,
+                13.0513
+              ],
+              [
+                80.2197,
+                13.0512
+              ],
+              [
+                80.2197,
+                13.0512
+              ],
+              [
+                80.2197,
+                13.0512
+              ],
+              [
+                80.2195,
+                13.0512
+              ],
+              [
+                80.2195,
+                13.0511
+              ],
+              [
+                80.2195,
+                13.0511
+              ],
+              [
+                80.2195,
+                13.0511
+              ],
+              [
+                80.2194,
+                13.0511
+              ],
+              [
+                80.2194,
+                13.0511
+              ],
+              [
+                80.2194,
+                13.0511
+              ],
+              [
+                80.2193,
+                13.0513
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 15,
+        "zone_no": "10",
+        "ward_no": "132",
+        "category": "Community Hall",
+        "road_id": "81052",
+        "road_gis_i": "132W_S025",
+        "latitude": "13.05123272",
+        "longitude": "80.21951957",
+        "region": "Central",
+        "address": "Dr.Ambedkar Community Center Dr.Ambedkar Road,Kodambakkam ,Chennai-24",
+        "road_name": "DR.AMBHEDKAR SALAI",
+        "shape_leng": 117.836026455,
+        "shape_area": 611.400804529,
+        "area": 0.151079824711,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 15
+      },
+      "bbox": [
+        80.2193,
+        13.0511,
+        80.2197,
+        13.0513
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_59eb",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2437,
+                13.1204
+              ],
+              [
+                80.2438,
+                13.1204
+              ],
+              [
+                80.2438,
+                13.1203
+              ],
+              [
+                80.2437,
+                13.1203
+              ],
+              [
+                80.2437,
+                13.1204
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 16,
+        "zone_no": "06",
+        "ward_no": "070",
+        "category": "Community Hall",
+        "road_id": "83319",
+        "road_gis_i": "070W_S076",
+        "latitude": "13.12038272",
+        "longitude": "80.24374064",
+        "region": "Central",
+        "address": "Raja Street Perambur Opp Brindha Theatre",
+        "road_name": "RAJA STREET",
+        "shape_leng": 56.7169571037,
+        "shape_area": 199.683843785,
+        "area": 0.0493427550198,
+        "status": "GCC Purpose  (School)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 16
+      },
+      "bbox": [
+        80.2437,
+        13.1203,
+        80.2438,
+        13.1204
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a02",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2112,
+                13.0279
+              ],
+              [
+                80.2111,
+                13.0279
+              ],
+              [
+                80.2111,
+                13.028
+              ],
+              [
+                80.2112,
+                13.0279
+              ],
+              [
+                80.2112,
+                13.0279
+              ],
+              [
+                80.2114,
+                13.0279
+              ],
+              [
+                80.2114,
+                13.0278
+              ],
+              [
+                80.2112,
+                13.0278
+              ],
+              [
+                80.2112,
+                13.0279
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 17,
+        "zone_no": "10",
+        "ward_no": "139",
+        "category": "Community Hall",
+        "road_id": "5403",
+        "road_gis_i": "139W_S127",
+        "latitude": "13.02786828",
+        "longitude": "80.21125079",
+        "region": "Central",
+        "address": "Jafarganpet,Vadivel Street,Chennai-83",
+        "road_name": "VADIVEL MAIN STREET",
+        "shape_leng": 86.5094123996,
+        "shape_area": 381.057078569,
+        "area": 0.094160878116,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 17
+      },
+      "bbox": [
+        80.2111,
+        13.0278,
+        80.2114,
+        13.028
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a1a",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2299,
+                12.9871
+              ],
+              [
+                80.2301,
+                12.9871
+              ],
+              [
+                80.2301,
+                12.9869
+              ],
+              [
+                80.2301,
+                12.9869
+              ],
+              [
+                80.2301,
+                12.9868
+              ],
+              [
+                80.2299,
+                12.9868
+              ],
+              [
+                80.2299,
+                12.9871
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 18,
+        "zone_no": "13",
+        "ward_no": "177",
+        "category": "Community Hall",
+        "road_id": "78864",
+        "road_gis_i": "177W_S238",
+        "latitude": "12.98694172",
+        "longitude": "80.23002086",
+        "region": "South",
+        "address": "Seva Nagar Community Hall GandhiSalai, Velacherry,Chennai-42",
+        "road_name": "SEVA NAGAR 1ST STREET",
+        "shape_leng": 102.474626233,
+        "shape_area": 614.720253708,
+        "area": 0.151900075186,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 18
+      },
+      "bbox": [
+        80.2299,
+        12.9868,
+        80.2301,
+        12.9871
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a33",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2548,
+                13.0919
+              ],
+              [
+                80.2547,
+                13.0921
+              ],
+              [
+                80.2548,
+                13.0921
+              ],
+              [
+                80.2548,
+                13.0921
+              ],
+              [
+                80.255,
+                13.0921
+              ],
+              [
+                80.255,
+                13.092
+              ],
+              [
+                80.2549,
+                13.0919
+              ],
+              [
+                80.2549,
+                13.0919
+              ],
+              [
+                80.2548,
+                13.0919
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 19,
+        "zone_no": "06",
+        "ward_no": "076",
+        "category": "Community Hall",
+        "road_id": "90871",
+        "road_gis_i": "076W_S083",
+        "latitude": "13.09201118",
+        "longitude": "80.25486735",
+        "region": "Central",
+        "address": "Venkatathiri Street, O.No.51/111 Community Centre",
+        "road_name": "VENKADATHRI STREET",
+        "shape_leng": 90.0328891744,
+        "shape_area": 445.504734502,
+        "area": 0.110086177019,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 19
+      },
+      "bbox": [
+        80.2547,
+        13.0919,
+        80.255,
+        13.0921
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a4a",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1828,
+                13.1409
+              ],
+              [
+                80.183,
+                13.141
+              ],
+              [
+                80.183,
+                13.1408
+              ],
+              [
+                80.1828,
+                13.1408
+              ],
+              [
+                80.1828,
+                13.1409
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 20,
+        "zone_no": "03",
+        "ward_no": "032",
+        "category": "Community Hall",
+        "road_id": "72288",
+        "road_gis_i": "032W_S118",
+        "latitude": "13.14086641",
+        "longitude": "80.1829109",
+        "region": "North",
+        "address": "Shanmugapuram Community Center",
+        "road_name": "COMMUNITY HALL  STREET",
+        "shape_leng": 88.4970747862,
+        "shape_area": 480.136503509,
+        "area": 0.118643839279,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 20
+      },
+      "bbox": [
+        80.1828,
+        13.1408,
+        80.183,
+        13.141
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a65",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2302,
+                13.0772
+              ],
+              [
+                80.2302,
+                13.0773
+              ],
+              [
+                80.2302,
+                13.0774
+              ],
+              [
+                80.2305,
+                13.0773
+              ],
+              [
+                80.2308,
+                13.0773
+              ],
+              [
+                80.2308,
+                13.0773
+              ],
+              [
+                80.2305,
+                13.0772
+              ],
+              [
+                80.2304,
+                13.0772
+              ],
+              [
+                80.2304,
+                13.0772
+              ],
+              [
+                80.2302,
+                13.0772
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 21,
+        "zone_no": "08",
+        "ward_no": "100",
+        "category": "Community Hall",
+        "road_id": "73709",
+        "road_gis_i": "100W_S164",
+        "latitude": "13.0772859",
+        "longitude": "80.2304627",
+        "region": "Central",
+        "address": "Thandavaraya Pillai (T.P.) Chathiram Main Road ,Shenoy Nagar, Chennai-30",
+        "road_name": "THANDAVARAYA PILLAI CHATIRAM MAIN ROAD",
+        "shape_leng": 159.486961373,
+        "shape_area": 838.150545654,
+        "area": 0.207110681865,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 21
+      },
+      "bbox": [
+        80.2302,
+        13.0772,
+        80.2308,
+        13.0774
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5a87",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2358,
+                13.0782
+              ],
+              [
+                80.236,
+                13.0782
+              ],
+              [
+                80.236,
+                13.0781
+              ],
+              [
+                80.2359,
+                13.0781
+              ],
+              [
+                80.2359,
+                13.0781
+              ],
+              [
+                80.2358,
+                13.0781
+              ],
+              [
+                80.2358,
+                13.0782
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 22,
+        "zone_no": "08",
+        "ward_no": "100",
+        "category": "Community Hall",
+        "road_id": "73686",
+        "road_gis_i": "100W_S065",
+        "latitude": "13.07817783",
+        "longitude": "80.2358837",
+        "region": "Central",
+        "address": "Kummalamman Koil Community Center",
+        "road_name": "KUMMALAMMAN KOIL ST",
+        "shape_leng": 90.4755676866,
+        "shape_area": 398.080498524,
+        "area": 0.0983674399715,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 22
+      },
+      "bbox": [
+        80.2358,
+        13.0781,
+        80.236,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5aa1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1561,
+                13.0401
+              ],
+              [
+                80.1564,
+                13.0401
+              ],
+              [
+                80.1564,
+                13.04
+              ],
+              [
+                80.1563,
+                13.04
+              ],
+              [
+                80.1563,
+                13.0399
+              ],
+              [
+                80.1561,
+                13.0399
+              ],
+              [
+                80.1561,
+                13.0401
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 23,
+        "zone_no": "11",
+        "ward_no": "150",
+        "category": "Community Hall",
+        "road_id": "40748",
+        "road_gis_i": "150W_S168",
+        "latitude": "13.04001619",
+        "longitude": "80.15622337",
+        "region": "South",
+        "address": "Karambakkam, Ponni Nagar,No.1, mullai Street, Porur",
+        "road_name": "PONNI NAGAR MULLAI STREET",
+        "shape_leng": 93.2407085496,
+        "shape_area": 450.603469626,
+        "area": 0.111346096867,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 23
+      },
+      "bbox": [
+        80.1561,
+        13.0399,
+        80.1564,
+        13.0401
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5abc",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2072,
+                12.9895
+              ],
+              [
+                80.2073,
+                12.9895
+              ],
+              [
+                80.2073,
+                12.9894
+              ],
+              [
+                80.2072,
+                12.9894
+              ],
+              [
+                80.2072,
+                12.9895
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 24,
+        "zone_no": "13",
+        "ward_no": "175",
+        "category": "Community Hall",
+        "road_id": "78793",
+        "road_gis_i": "175W_S146",
+        "latitude": "12.9894339",
+        "longitude": "80.20725514",
+        "region": "South",
+        "address": "Dr. Ambedkar Nagar, 22nd cross street, velacherry (west) Community Hall",
+        "road_name": "DR. AMBEDKAR NAGAR 22ND  CROSS STREET",
+        "shape_leng": 54.9796228006,
+        "shape_area": 185.731438122,
+        "area": 0.0458950542867,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 24
+      },
+      "bbox": [
+        80.2072,
+        12.9894,
+        80.2073,
+        12.9895
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5ad3",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2085,
+                12.9391
+              ],
+              [
+                80.2085,
+                12.9393
+              ],
+              [
+                80.2091,
+                12.9393
+              ],
+              [
+                80.2091,
+                12.9391
+              ],
+              [
+                80.209,
+                12.9391
+              ],
+              [
+                80.2085,
+                12.9391
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 25,
+        "zone_no": "14",
+        "ward_no": "189",
+        "category": "Community Hall",
+        "road_id": "34410",
+        "road_gis_i": "189W_S106",
+        "latitude": "12.9391625",
+        "longitude": "80.20877349",
+        "region": "South",
+        "address": "IIT Colony ,3rd Main Road, Pallikaranai",
+        "road_name": "I. I. T COLONY 3RD MAIN ROAD",
+        "shape_leng": 170.181112307,
+        "shape_area": 1425.54394133,
+        "area": 0.352258170383,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 25
+      },
+      "bbox": [
+        80.2085,
+        12.9391,
+        80.2091,
+        12.9393
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5aec",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2145,
+                13.1764
+              ],
+              [
+                80.2146,
+                13.1765
+              ],
+              [
+                80.2147,
+                13.1764
+              ],
+              [
+                80.2147,
+                13.1764
+              ],
+              [
+                80.2145,
+                13.1764
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 26,
+        "zone_no": "02",
+        "ward_no": "017",
+        "category": "Community Hall",
+        "road_id": "22845",
+        "road_gis_i": "017W_S067",
+        "latitude": "13.1764349",
+        "longitude": "80.21463402",
+        "region": "North",
+        "address": "Vadaperumbakkam,Chinnathoppu",
+        "road_name": "M.R.H.ROAD",
+        "shape_leng": 54.3755835551,
+        "shape_area": 166.267297788,
+        "area": 0.0410853797035,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 26
+      },
+      "bbox": [
+        80.2145,
+        13.1764,
+        80.2147,
+        13.1765
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b05",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2817,
+                13.1005
+              ],
+              [
+                80.2818,
+                13.1005
+              ],
+              [
+                80.2819,
+                13.1005
+              ],
+              [
+                80.2819,
+                13.1005
+              ],
+              [
+                80.2819,
+                13.1003
+              ],
+              [
+                80.2817,
+                13.1003
+              ],
+              [
+                80.2817,
+                13.1005
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 27,
+        "zone_no": "05",
+        "ward_no": "055",
+        "category": "Community Hall",
+        "road_id": "6432",
+        "road_gis_i": "055W_S063",
+        "latitude": "13.10038853",
+        "longitude": "80.28179534",
+        "region": "North",
+        "address": "Saint SavierStreet, Seven Wells,Chennai-1",
+        "road_name": "ST. XAVIER ST.",
+        "shape_leng": 78.6373861571,
+        "shape_area": 375.733261503,
+        "area": 0.0928453395311,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 27
+      },
+      "bbox": [
+        80.2817,
+        13.1003,
+        80.2819,
+        13.1005
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b16",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2069,
+                13.0721
+              ],
+              [
+                80.2069,
+                13.0722
+              ],
+              [
+                80.207,
+                13.0721
+              ],
+              [
+                80.207,
+                13.072
+              ],
+              [
+                80.2069,
+                13.072
+              ],
+              [
+                80.2069,
+                13.0721
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 28,
+        "zone_no": "10",
+        "ward_no": "127",
+        "category": "Community Hall",
+        "road_id": "95159",
+        "road_gis_i": "127W_S176",
+        "latitude": "13.07209383",
+        "longitude": "80.20694052",
+        "region": "Central",
+        "address": "Jai Nagar 2ndMain Road,Arumbakkam,Chennai-106",
+        "road_name": "JAI NAGAR 2ND MAIN ROAD",
+        "shape_leng": 52.7774759276,
+        "shape_area": 175.111153024,
+        "area": 0.0432707351838,
+        "status": "GCC Purpose (Used by Night Shelter)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 28
+      },
+      "bbox": [
+        80.2069,
+        13.072,
+        80.207,
+        13.0722
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b28",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1964,
+                13.0526
+              ],
+              [
+                80.1967,
+                13.0526
+              ],
+              [
+                80.1967,
+                13.0525
+              ],
+              [
+                80.1964,
+                13.0525
+              ],
+              [
+                80.1964,
+                13.0526
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 29,
+        "zone_no": "10",
+        "ward_no": "128",
+        "category": "Community Hall",
+        "road_id": "8941",
+        "road_gis_i": "128W_S146",
+        "latitude": "13.05257237",
+        "longitude": "80.19658728",
+        "region": "Central",
+        "address": "KamarajSalai,Virugambakkam,Chennai-92",
+        "road_name": "KAMARAJAR SALAI",
+        "shape_leng": 96.5436301378,
+        "shape_area": 491.01611933,
+        "area": 0.121332240143,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 29
+      },
+      "bbox": [
+        80.1964,
+        13.0525,
+        80.1967,
+        13.0526
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b38",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2566,
+                13.0944
+              ],
+              [
+                80.2566,
+                13.0944
+              ],
+              [
+                80.2567,
+                13.0944
+              ],
+              [
+                80.2569,
+                13.0944
+              ],
+              [
+                80.2571,
+                13.0945
+              ],
+              [
+                80.2573,
+                13.0945
+              ],
+              [
+                80.2573,
+                13.0945
+              ],
+              [
+                80.2573,
+                13.0943
+              ],
+              [
+                80.2573,
+                13.0943
+              ],
+              [
+                80.257,
+                13.0943
+              ],
+              [
+                80.2566,
+                13.0944
+              ],
+              [
+                80.2566,
+                13.0944
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 30,
+        "zone_no": "06",
+        "ward_no": "078",
+        "category": "Community Hall",
+        "road_id": "4999",
+        "road_gis_i": "078W_S055",
+        "latitude": "13.09439158",
+        "longitude": "80.25704718",
+        "region": "Central",
+        "address": "Sachithanandam Street Community Center",
+        "road_name": "SACHIDANANDAM  2ND STREET",
+        "shape_leng": 182.536961878,
+        "shape_area": 1036.92084653,
+        "area": 0.25622769642,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 30
+      },
+      "bbox": [
+        80.2566,
+        13.0943,
+        80.2573,
+        13.0945
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b4a",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2657,
+                13.1211
+              ],
+              [
+                80.2654,
+                13.1211
+              ],
+              [
+                80.2654,
+                13.1214
+              ],
+              [
+                80.2657,
+                13.1214
+              ],
+              [
+                80.2657,
+                13.1211
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 31,
+        "zone_no": "04",
+        "ward_no": "037",
+        "category": "Community Hall",
+        "road_id": "6509",
+        "road_gis_i": "037W_S126",
+        "latitude": "13.12123972",
+        "longitude": "80.26552182",
+        "region": "North",
+        "address": "Sathiyamurthy Nagar MKB Nagar Community Centre",
+        "road_name": "EAST AVENUE ROAD",
+        "shape_leng": 125.555831351,
+        "shape_area": 978.72298522,
+        "area": 0.241846749224,
+        "status": "Other Govt Purpose (Perambur Tahsildar Office)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 31
+      },
+      "bbox": [
+        80.2654,
+        13.1211,
+        80.2657,
+        13.1214
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b5b",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2649,
+                13.0699
+              ],
+              [
+                80.2652,
+                13.0699
+              ],
+              [
+                80.2652,
+                13.0697
+              ],
+              [
+                80.2652,
+                13.0697
+              ],
+              [
+                80.2652,
+                13.0697
+              ],
+              [
+                80.2651,
+                13.0694
+              ],
+              [
+                80.2648,
+                13.0694
+              ],
+              [
+                80.2649,
+                13.0699
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 32,
+        "zone_no": "05",
+        "ward_no": "063",
+        "category": "Community Hall",
+        "road_id": "3029",
+        "road_gis_i": "063W_S114",
+        "latitude": "13.06964062",
+        "longitude": "80.2650105",
+        "region": "North",
+        "address": "VeerapathiranStreet, Pudupet,Chennai-2",
+        "road_name": "VEERAPADRA (ACHARI) STREET",
+        "shape_leng": 185.641545167,
+        "shape_area": 1898.67697713,
+        "area": 0.469171422025,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 32
+      },
+      "bbox": [
+        80.2648,
+        13.0694,
+        80.2652,
+        13.0699
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b71",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2298,
+                12.9136
+              ],
+              [
+                80.23,
+                12.9136
+              ],
+              [
+                80.23,
+                12.9135
+              ],
+              [
+                80.2299,
+                12.9135
+              ],
+              [
+                80.2299,
+                12.9134
+              ],
+              [
+                80.2297,
+                12.9135
+              ],
+              [
+                80.2298,
+                12.9136
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 33,
+        "zone_no": "15",
+        "ward_no": "198",
+        "category": "Community Hall",
+        "road_id": "85911",
+        "road_gis_i": "198W_S006",
+        "latitude": "12.9135295",
+        "longitude": "80.22985641",
+        "region": "South",
+        "address": "Karapakkam Community Centre Gangaiamman Koil Street, Karapakkam, Chennai - 97",
+        "road_name": "ARINJAR ANNA STREET WEST",
+        "shape_leng": 89.7871831077,
+        "shape_area": 408.610928106,
+        "area": 0.100969555382,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 33
+      },
+      "bbox": [
+        80.2297,
+        12.9134,
+        80.23,
+        12.9136
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b88",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2234,
+                13.0771
+              ],
+              [
+                80.2237,
+                13.0771
+              ],
+              [
+                80.2237,
+                13.077
+              ],
+              [
+                80.2235,
+                13.077
+              ],
+              [
+                80.2235,
+                13.077
+              ],
+              [
+                80.2235,
+                13.077
+              ],
+              [
+                80.2235,
+                13.077
+              ],
+              [
+                80.2234,
+                13.077
+              ],
+              [
+                80.2234,
+                13.0771
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 34,
+        "zone_no": "08",
+        "ward_no": "101",
+        "category": "Community Hall",
+        "road_id": "80314",
+        "road_gis_i": "101W_S025",
+        "latitude": "13.07705779",
+        "longitude": "80.22354711",
+        "region": "Central",
+        "address": "Gajalakshmi Colony, Near Pulla Avenue Corporation Zonal Office - 8",
+        "road_name": "FIRST CROSS STREET (WEST)",
+        "shape_leng": 88.8771900289,
+        "shape_area": 395.591317484,
+        "area": 0.0977523524013,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 34
+      },
+      "bbox": [
+        80.2234,
+        13.077,
+        80.2237,
+        13.0771
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5b99",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2751,
+                13.0495
+              ],
+              [
+                80.2751,
+                13.0495
+              ],
+              [
+                80.2751,
+                13.0495
+              ],
+              [
+                80.2751,
+                13.0494
+              ],
+              [
+                80.2751,
+                13.0494
+              ],
+              [
+                80.2751,
+                13.0493
+              ],
+              [
+                80.275,
+                13.0493
+              ],
+              [
+                80.2751,
+                13.0495
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 35,
+        "zone_no": "09",
+        "ward_no": "120",
+        "category": "Community Hall",
+        "road_id": "17400",
+        "road_gis_i": "120W_S056",
+        "latitude": "13.04938178",
+        "longitude": "80.2750843",
+        "region": "Central",
+        "address": "Ram Nagar,Triplicane ,Chennai-5",
+        "road_name": "RAM NAGAR MAIN STREET",
+        "shape_leng": 56.1356530075,
+        "shape_area": 114.706834791,
+        "area": 0.0283445627892,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 35
+      },
+      "bbox": [
+        80.275,
+        13.0493,
+        80.2751,
+        13.0495
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5baa",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2746,
+                13.0412
+              ],
+              [
+                80.2747,
+                13.0413
+              ],
+              [
+                80.2747,
+                13.0412
+              ],
+              [
+                80.2747,
+                13.0413
+              ],
+              [
+                80.2748,
+                13.0412
+              ],
+              [
+                80.2748,
+                13.0412
+              ],
+              [
+                80.2748,
+                13.0412
+              ],
+              [
+                80.2748,
+                13.0411
+              ],
+              [
+                80.2746,
+                13.0412
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 36,
+        "zone_no": "09",
+        "ward_no": "125",
+        "category": "Community Hall",
+        "road_id": "7487",
+        "road_gis_i": "125W_S041",
+        "latitude": "13.04121239",
+        "longitude": "80.27472228",
+        "region": "Central",
+        "address": "Karaneeswarar Pakoda Street,Mylopare,Chennai-4",
+        "road_name": "KARANEESWARAR PAKODA STREET",
+        "shape_leng": 67.3496105913,
+        "shape_area": 211.634457706,
+        "area": 0.0522958042192,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 36
+      },
+      "bbox": [
+        80.2746,
+        13.0411,
+        80.2748,
+        13.0413
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5bbc",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2103,
+                12.9525
+              ],
+              [
+                80.2103,
+                12.9526
+              ],
+              [
+                80.2103,
+                12.9527
+              ],
+              [
+                80.2104,
+                12.9526
+              ],
+              [
+                80.2104,
+                12.9526
+              ],
+              [
+                80.2104,
+                12.9526
+              ],
+              [
+                80.2104,
+                12.9527
+              ],
+              [
+                80.2105,
+                12.9526
+              ],
+              [
+                80.2105,
+                12.9526
+              ],
+              [
+                80.2104,
+                12.9526
+              ],
+              [
+                80.2103,
+                12.9525
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 37,
+        "zone_no": "14",
+        "ward_no": "188",
+        "category": "Community Hall",
+        "road_id": "188_New_S130",
+        "road_gis_i": "188W_S272",
+        "latitude": "12.95261053",
+        "longitude": "80.2103771",
+        "region": "South",
+        "address": "Myilai Balaji Community Center",
+        "road_name": "MYLLAI BALAJI NAGAR 3RD BLOCK 1ST MAIN ROAD",
+        "shape_leng": 77.4882770612,
+        "shape_area": 176.026202443,
+        "area": 0.043496847915,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 37
+      },
+      "bbox": [
+        80.2103,
+        12.9525,
+        80.2105,
+        12.9527
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5bcd",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2612,
+                13.1046
+              ],
+              [
+                80.2614,
+                13.1046
+              ],
+              [
+                80.2614,
+                13.1044
+              ],
+              [
+                80.2611,
+                13.1044
+              ],
+              [
+                80.2611,
+                13.1045
+              ],
+              [
+                80.2612,
+                13.1045
+              ],
+              [
+                80.2612,
+                13.1045
+              ],
+              [
+                80.2612,
+                13.1046
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 38,
+        "zone_no": "06",
+        "ward_no": "072",
+        "category": "Community Hall",
+        "road_id": "42929",
+        "road_gis_i": "072W_S165",
+        "latitude": "13.10446703",
+        "longitude": "80.26128386",
+        "region": "Central",
+        "address": "V.O.C. Nagar 1st Street,Pulianthope Chennai-12",
+        "road_name": "VOC NAGAR 1ST. STREET",
+        "shape_leng": 92.3180582433,
+        "shape_area": 428.023262693,
+        "area": 0.105766428538,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 38
+      },
+      "bbox": [
+        80.2611,
+        13.1044,
+        80.2614,
+        13.1046
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5be1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2322,
+                13.1204
+              ],
+              [
+                80.2322,
+                13.1205
+              ],
+              [
+                80.2323,
+                13.1205
+              ],
+              [
+                80.2323,
+                13.1204
+              ],
+              [
+                80.2323,
+                13.1204
+              ],
+              [
+                80.2322,
+                13.1204
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 39,
+        "zone_no": "06",
+        "ward_no": "067",
+        "category": "Community Hall",
+        "road_id": "74527",
+        "road_gis_i": "067W_S101",
+        "latitude": "13.1204577",
+        "longitude": "80.232276",
+        "region": "Central",
+        "address": "SRP Koil Community Center",
+        "road_name": "S.R.P.KOIL STREET (NORTH)",
+        "shape_leng": 35.3323517338,
+        "shape_area": 73.324561073,
+        "area": 0.0181188211594,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 39
+      },
+      "bbox": [
+        80.2322,
+        13.1204,
+        80.2323,
+        13.1205
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5bf3",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0185
+              ],
+              [
+                80.1613,
+                13.0186
+              ],
+              [
+                80.1613,
+                13.0187
+              ],
+              [
+                80.1614,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ],
+              [
+                80.1615,
+                13.0186
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 40,
+        "zone_no": "12",
+        "ward_no": "156",
+        "category": "Community Hall",
+        "road_id": "96164",
+        "road_gis_i": "156W_S391",
+        "latitude": "13.01859638",
+        "longitude": "80.16139733",
+        "region": "South",
+        "address": "Selvalakshmi Garden Street , Corporation Community Centre",
+        "road_name": "SELVA LAKSHMI GARDEN - VEERASIVAJI STREET",
+        "shape_leng": 72.0923629454,
+        "shape_area": 263.0137202,
+        "area": 0.064991845693,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 40
+      },
+      "bbox": [
+        80.1613,
+        13.0185,
+        80.1615,
+        13.0187
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c03",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2142,
+                13.0662
+              ],
+              [
+                80.2143,
+                13.0662
+              ],
+              [
+                80.2143,
+                13.0662
+              ],
+              [
+                80.2143,
+                13.0662
+              ],
+              [
+                80.2143,
+                13.0661
+              ],
+              [
+                80.2141,
+                13.0661
+              ],
+              [
+                80.214,
+                13.0662
+              ],
+              [
+                80.2141,
+                13.0662
+              ],
+              [
+                80.2141,
+                13.0662
+              ],
+              [
+                80.2142,
+                13.0662
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 41,
+        "zone_no": "08",
+        "ward_no": "105",
+        "category": "Community Hall",
+        "road_id": "13327",
+        "road_gis_i": "105W_S055",
+        "latitude": "13.06617941",
+        "longitude": "80.21418251",
+        "region": "Central",
+        "address": "M.M.D.A. Colony Main Road Arumbakkam, Chennai-106",
+        "road_name": "MMDA MAIN ROAD",
+        "shape_leng": 86.2585812143,
+        "shape_area": 407.222695422,
+        "area": 0.100626516987,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 41
+      },
+      "bbox": [
+        80.214,
+        13.0661,
+        80.2143,
+        13.0662
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c16",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2115,
+                13.0039
+              ],
+              [
+                80.2113,
+                13.0039
+              ],
+              [
+                80.2113,
+                13.0039
+              ],
+              [
+                80.2112,
+                13.0039
+              ],
+              [
+                80.2112,
+                13.004
+              ],
+              [
+                80.2115,
+                13.004
+              ],
+              [
+                80.2115,
+                13.0039
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 42,
+        "zone_no": "13",
+        "ward_no": "172",
+        "category": "Community Hall",
+        "road_id": "91147",
+        "road_gis_i": "172W_S131",
+        "latitude": "13.0039301",
+        "longitude": "80.21133905",
+        "region": "South",
+        "address": "ChakrapaniStreet, Maduvinkarai Guindy",
+        "road_name": "CHAKKARAPANI ROAD",
+        "shape_leng": 86.0844555009,
+        "shape_area": 352.971612105,
+        "area": 0.0872208359718,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 42
+      },
+      "bbox": [
+        80.2112,
+        13.0039,
+        80.2115,
+        13.004
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c29",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2592,
+                13.0224
+              ],
+              [
+                80.2592,
+                13.0226
+              ],
+              [
+                80.2591,
+                13.0228
+              ],
+              [
+                80.2594,
+                13.0228
+              ],
+              [
+                80.2593,
+                13.0225
+              ],
+              [
+                80.2593,
+                13.0224
+              ],
+              [
+                80.2592,
+                13.0224
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 43,
+        "zone_no": "13",
+        "ward_no": "171",
+        "category": "Community Hall",
+        "road_id": "75412",
+        "road_gis_i": "171W_S023",
+        "latitude": "13.02263132",
+        "longitude": "80.25924626",
+        "region": "South",
+        "address": "Kamarajar Salai Corporation Community Center Kamarajar Salai,R.A.Puram,Chennai-28",
+        "road_name": "KAMARAJ SALAI",
+        "shape_leng": 122.537638911,
+        "shape_area": 839.91889827,
+        "area": 0.207547649565,
+        "status": "GCC Purpose  (School)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 43
+      },
+      "bbox": [
+        80.2591,
+        13.0224,
+        80.2594,
+        13.0228
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c3e",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2521,
+                13.0557
+              ],
+              [
+                80.2523,
+                13.0558
+              ],
+              [
+                80.2524,
+                13.0557
+              ],
+              [
+                80.2522,
+                13.0556
+              ],
+              [
+                80.2521,
+                13.0557
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 44,
+        "zone_no": "09",
+        "ward_no": "111",
+        "category": "Community Hall",
+        "road_id": "13430",
+        "road_gis_i": "111W_S005",
+        "latitude": "13.05566627",
+        "longitude": "80.25223534",
+        "region": "Central",
+        "address": "Model School Road, Thousand Lights, Chennai-6",
+        "road_name": "AZIZ MULK II STREET",
+        "shape_leng": 72.6537870017,
+        "shape_area": 308.650177348,
+        "area": 0.0762688147373,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 44
+      },
+      "bbox": [
+        80.2521,
+        13.0556,
+        80.2524,
+        13.0558
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c53",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.278,
+                13.1126
+              ],
+              [
+                80.278,
+                13.1127
+              ],
+              [
+                80.278,
+                13.1127
+              ],
+              [
+                80.278,
+                13.1127
+              ],
+              [
+                80.2781,
+                13.1127
+              ],
+              [
+                80.2781,
+                13.1127
+              ],
+              [
+                80.2781,
+                13.1126
+              ],
+              [
+                80.2781,
+                13.1126
+              ],
+              [
+                80.278,
+                13.1126
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 45,
+        "zone_no": "04",
+        "ward_no": "048",
+        "category": "Community Hall",
+        "road_id": "10374",
+        "road_gis_i": "048W_S056",
+        "latitude": "13.11263385",
+        "longitude": "80.27803401",
+        "region": "North",
+        "address": "Parthasaraty Nagar,Old Washermenpet",
+        "road_name": "PARTHASARATHI NAGAR (S.C. BOARD)",
+        "shape_leng": 55.6022993057,
+        "shape_area": 155.37646364,
+        "area": 0.0383942067415,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 45
+      },
+      "bbox": [
+        80.278,
+        13.1126,
+        80.2781,
+        13.1127
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c66",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2382,
+                13.1199
+              ],
+              [
+                80.2383,
+                13.1199
+              ],
+              [
+                80.2383,
+                13.1198
+              ],
+              [
+                80.2383,
+                13.1197
+              ],
+              [
+                80.2382,
+                13.1197
+              ],
+              [
+                80.2382,
+                13.1198
+              ],
+              [
+                80.2382,
+                13.1199
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 46,
+        "zone_no": "06",
+        "ward_no": "067",
+        "category": "Community Hall",
+        "road_id": "80278",
+        "road_gis_i": "067W_S029",
+        "latitude": "13.11977512",
+        "longitude": "80.23824834",
+        "region": "Central",
+        "address": "Jaibeeam Nagar-Corporation Community Center Jaibeeam Nagar",
+        "road_name": "JAIBEAM NAGAR 1ST STREET",
+        "shape_leng": 77.0128047034,
+        "shape_area": 299.00087791,
+        "area": 0.0738844304564,
+        "status": "Other Govt Purpose  (Police Station)",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 46
+      },
+      "bbox": [
+        80.2382,
+        13.1197,
+        80.2383,
+        13.1199
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c76",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2792,
+                13.0785
+              ],
+              [
+                80.2792,
+                13.0785
+              ],
+              [
+                80.2793,
+                13.0785
+              ],
+              [
+                80.2793,
+                13.0785
+              ],
+              [
+                80.2794,
+                13.0785
+              ],
+              [
+                80.2794,
+                13.0785
+              ],
+              [
+                80.2792,
+                13.0785
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 47,
+        "zone_no": "05",
+        "ward_no": "059",
+        "category": "Community Hall",
+        "road_id": "8278",
+        "road_gis_i": "059W_S083",
+        "latitude": "13.07849936",
+        "longitude": "80.27927883",
+        "region": "North",
+        "address": "Sathiyavanimuthunagar",
+        "road_name": "S.M NAGAR MAIN ROAD",
+        "shape_leng": 56.6729466153,
+        "shape_area": 124.538819372,
+        "area": 0.0307740893717,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 47
+      },
+      "bbox": [
+        80.2792,
+        13.0785,
+        80.2794,
+        13.0785
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c89",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2456,
+                13.0408
+              ],
+              [
+                80.2458,
+                13.0407
+              ],
+              [
+                80.2457,
+                13.0404
+              ],
+              [
+                80.2456,
+                13.0405
+              ],
+              [
+                80.2456,
+                13.0408
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 48,
+        "zone_no": "09",
+        "ward_no": "117",
+        "category": "Community Hall",
+        "road_id": "11388",
+        "road_gis_i": "117W_S015",
+        "latitude": "13.04058775",
+        "longitude": "80.24568359",
+        "region": "Central",
+        "address": "Dr.Giriyappa Road",
+        "road_name": "DR. GIRIAPPA ROAD",
+        "shape_leng": 113.725182975,
+        "shape_area": 718.976289377,
+        "area": 0.177662199601,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 48
+      },
+      "bbox": [
+        80.2456,
+        13.0404,
+        80.2458,
+        13.0408
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5c99",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.231,
+                13.0658
+              ],
+              [
+                80.231,
+                13.066
+              ],
+              [
+                80.2311,
+                13.0659
+              ],
+              [
+                80.2311,
+                13.0658
+              ],
+              [
+                80.231,
+                13.0658
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 49,
+        "zone_no": "09",
+        "ward_no": "109",
+        "category": "Community Hall",
+        "road_id": "2834",
+        "road_gis_i": "109W_S104",
+        "latitude": "13.06587391",
+        "longitude": "80.23105609",
+        "region": "Central",
+        "address": "Thiruvengadapuram,1ststreet,Choolaimedu,Chennai-94",
+        "road_name": "THIRUVENGADAPURAM MAIN ROAD",
+        "shape_leng": 60.8287700341,
+        "shape_area": 218.275061357,
+        "area": 0.0539367265538,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 49
+      },
+      "bbox": [
+        80.231,
+        13.0658,
+        80.2311,
+        13.066
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5cab",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2362,
+                13.0425
+              ],
+              [
+                80.2362,
+                13.0425
+              ],
+              [
+                80.2362,
+                13.0425
+              ],
+              [
+                80.2362,
+                13.0426
+              ],
+              [
+                80.2361,
+                13.0426
+              ],
+              [
+                80.2361,
+                13.0426
+              ],
+              [
+                80.2362,
+                13.0426
+              ],
+              [
+                80.2362,
+                13.0426
+              ],
+              [
+                80.2363,
+                13.0427
+              ],
+              [
+                80.2363,
+                13.0426
+              ],
+              [
+                80.2363,
+                13.0426
+              ],
+              [
+                80.2363,
+                13.0425
+              ],
+              [
+                80.2364,
+                13.0424
+              ],
+              [
+                80.2364,
+                13.0423
+              ],
+              [
+                80.2364,
+                13.0423
+              ],
+              [
+                80.2364,
+                13.0422
+              ],
+              [
+                80.2363,
+                13.0423
+              ],
+              [
+                80.2363,
+                13.0423
+              ],
+              [
+                80.2362,
+                13.0424
+              ],
+              [
+                80.2362,
+                13.0424
+              ],
+              [
+                80.2362,
+                13.0425
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 50,
+        "zone_no": "10",
+        "ward_no": "133",
+        "category": "Community Hall",
+        "road_id": "84650",
+        "road_gis_i": "133W_S083",
+        "latitude": "13.04243887",
+        "longitude": "80.23630925",
+        "region": "Central",
+        "address": "Sir P.T Thiyagaraya Community Centre G.N.Chetty Road,T.Nagar",
+        "road_name": "Srinivasa Road",
+        "shape_leng": 127.733811199,
+        "shape_area": 765.51722955,
+        "area": 0.189162670375,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 50
+      },
+      "bbox": [
+        80.2361,
+        13.0422,
+        80.2364,
+        13.0427
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5cc1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2614,
+                13.0535
+              ],
+              [
+                80.2615,
+                13.0535
+              ],
+              [
+                80.2615,
+                13.0534
+              ],
+              [
+                80.2614,
+                13.0534
+              ],
+              [
+                80.2614,
+                13.0535
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 51,
+        "zone_no": "09",
+        "ward_no": "118",
+        "category": "Community Hall",
+        "road_id": "11494",
+        "road_gis_i": null,
+        "latitude": "13.053435",
+        "longitude": "80.261451",
+        "region": "Central",
+        "address": "S.P.SanathiStreet,Royepttah ,Chennai-14",
+        "road_name": "Srinivasaperumal Sannathi I Street",
+        "shape_leng": 0,
+        "shape_area": 101.38194153,
+        "area": 0.0250519231254,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 51
+      },
+      "bbox": [
+        80.2614,
+        13.0534,
+        80.2615,
+        13.0535
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5cd1",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.175,
+                13.0157
+              ],
+              [
+                80.1749,
+                13.0157
+              ],
+              [
+                80.175,
+                13.016
+              ],
+              [
+                80.1751,
+                13.016
+              ],
+              [
+                80.175,
+                13.0157
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 52,
+        "zone_no": "12",
+        "ward_no": "157",
+        "category": "Community Hall",
+        "road_id": "96261",
+        "road_gis_i": null,
+        "latitude": "13.01583321",
+        "longitude": "80.17502001",
+        "region": "South",
+        "address": "Manapakkam Gerugambakkam Salai Community Center",
+        "road_name": "METTUCOLONY BAJANAI KOIL STREET LINK ROAD",
+        "shape_leng": 0,
+        "shape_area": 386.68914028,
+        "area": 0.0955525853071,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 52
+      },
+      "bbox": [
+        80.1749,
+        13.0157,
+        80.1751,
+        13.016
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5ce2",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2194,
+                13.0826
+              ],
+              [
+                80.2195,
+                13.0826
+              ],
+              [
+                80.2196,
+                13.0827
+              ],
+              [
+                80.2196,
+                13.0827
+              ],
+              [
+                80.2196,
+                13.0827
+              ],
+              [
+                80.2196,
+                13.0826
+              ],
+              [
+                80.2197,
+                13.0826
+              ],
+              [
+                80.2197,
+                13.0827
+              ],
+              [
+                80.2198,
+                13.0827
+              ],
+              [
+                80.2198,
+                13.0827
+              ],
+              [
+                80.2198,
+                13.0827
+              ],
+              [
+                80.22,
+                13.0827
+              ],
+              [
+                80.22,
+                13.0827
+              ],
+              [
+                80.22,
+                13.0827
+              ],
+              [
+                80.2201,
+                13.0827
+              ],
+              [
+                80.2201,
+                13.0827
+              ],
+              [
+                80.2201,
+                13.0827
+              ],
+              [
+                80.2201,
+                13.0826
+              ],
+              [
+                80.2201,
+                13.0826
+              ],
+              [
+                80.2201,
+                13.0826
+              ],
+              [
+                80.22,
+                13.0825
+              ],
+              [
+                80.22,
+                13.0825
+              ],
+              [
+                80.22,
+                13.0825
+              ],
+              [
+                80.2197,
+                13.0824
+              ],
+              [
+                80.2196,
+                13.0824
+              ],
+              [
+                80.2196,
+                13.0824
+              ],
+              [
+                80.2196,
+                13.0824
+              ],
+              [
+                80.2196,
+                13.0824
+              ],
+              [
+                80.2195,
+                13.0824
+              ],
+              [
+                80.2195,
+                13.0824
+              ],
+              [
+                80.2195,
+                13.0824
+              ],
+              [
+                80.2195,
+                13.0824
+              ],
+              [
+                80.2194,
+                13.0824
+              ],
+              [
+                80.2194,
+                13.0824
+              ],
+              [
+                80.2194,
+                13.0824
+              ],
+              [
+                80.2194,
+                13.0824
+              ],
+              [
+                80.2193,
+                13.0825
+              ],
+              [
+                80.2194,
+                13.0825
+              ],
+              [
+                80.2193,
+                13.0826
+              ],
+              [
+                80.2194,
+                13.0826
+              ],
+              [
+                80.2194,
+                13.0826
+              ],
+              [
+                80.2194,
+                13.0826
+              ],
+              [
+                80.2194,
+                13.0826
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 53,
+        "zone_no": "08",
+        "ward_no": "102",
+        "category": "Community Hall",
+        "road_id": "75943",
+        "road_gis_i": null,
+        "latitude": "13.08255619",
+        "longitude": "80.2197031",
+        "region": "Central",
+        "address": "Shenoy Nagar (Auditorium And Basement)",
+        "road_name": "A- BLOCK 12TH  STREET",
+        "shape_leng": 0,
+        "shape_area": 1903.64746208,
+        "area": 0.470399650689,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 53
+      },
+      "bbox": [
+        80.2193,
+        13.0824,
+        80.2201,
+        13.0827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_community_hall.fid--21a93b3a_1a269df51c6_5d02",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                80.2792,
+                13.0565
+              ],
+              [
+                80.2794,
+                13.0565
+              ],
+              [
+                80.2794,
+                13.0563
+              ],
+              [
+                80.2793,
+                13.0563
+              ],
+              [
+                80.2792,
+                13.0565
+              ]
+            ]
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "id": 54,
+        "zone_no": "09",
+        "ward_no": "116",
+        "category": "Community Hall",
+        "road_id": "17393",
+        "road_gis_i": null,
+        "latitude": "13.05638618",
+        "longitude": "80.279304",
+        "region": "Central",
+        "address": "Venkatarengam Pillai Street,Triplicane,Chennai-5",
+        "road_name": "PALANI AMMAN KOIL NORTH 2ND STREET",
+        "shape_leng": 0,
+        "shape_area": 348.508700048,
+        "area": 0.0861180307878,
+        "status": "Rent",
+        "layer_id": null,
+        "tngis_id": null,
+        "object_id": 54
+      },
+      "bbox": [
+        80.2792,
+        13.0563,
+        80.2794,
+        13.0565
+      ]
+    }
+  ],
+  "totalFeatures": 54,
+  "numberMatched": 54,
+  "numberReturned": 54,
+  "timeStamp": "2026-12-12T10:49:33.149Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.1561,
+    12.9134,
+    80.3013,
+    13.1765
+  ]
+}

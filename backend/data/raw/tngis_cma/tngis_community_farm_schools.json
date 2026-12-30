@@ -1,0 +1,966 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0182,
+          12.6655
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 10,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Nenmeli",
+        "css_code_name": "CPT07-029-TWOW-CSS001"
+      },
+      "bbox": [
+        80.0182,
+        12.6655,
+        80.0182,
+        12.6655
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0303,
+          12.6259
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 11,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Thalambedu",
+        "css_code_name": "CPT07-030-FOOT-CSS001"
+      },
+      "bbox": [
+        80.0303,
+        12.6259,
+        80.0303,
+        12.6259
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1038,
+          12.575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 12,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Natham Kariyacheri",
+        "css_code_name": "CPT07-024-AARI-CSS001"
+      },
+      "bbox": [
+        80.1038,
+        12.575,
+        80.1038,
+        12.575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0182,
+          12.6655
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 13,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Nenmeli",
+        "css_code_name": "CPT07-029-TWOW-CSS002"
+      },
+      "bbox": [
+        80.0182,
+        12.6655,
+        80.0182,
+        12.6655
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c0d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0875,
+          12.5893
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 14,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Mullikulathur",
+        "css_code_name": "CPT07-043-AARI-CSS001"
+      },
+      "bbox": [
+        80.0875,
+        12.5893,
+        80.0875,
+        12.5893
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1c08",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1846,
+          12.6646
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 15,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Nenmeli",
+        "css_code_name": "CPT07-026-PLUM-CSS001"
+      },
+      "bbox": [
+        80.1846,
+        12.6646,
+        80.1846,
+        12.6646
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bfc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1642,
+          12.9725
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 16,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "Trisoolam",
+        "css_code_name": "CPT06-022-ELEC-CSS001"
+      },
+      "bbox": [
+        80.1642,
+        12.9725,
+        80.1642,
+        12.9725
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1beb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1631,
+          12.9734
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 17,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "Trisoolam",
+        "css_code_name": "CPT06-022-TAIL-CSS002"
+      },
+      "bbox": [
+        80.1631,
+        12.9734,
+        80.1631,
+        12.9734
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bde",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1893,
+          12.9418
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 18,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "kovilambakkam",
+        "css_code_name": "CPT06-006-BEAU-CSS001"
+      },
+      "bbox": [
+        80.1893,
+        12.9418,
+        80.1893,
+        12.9418
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bd4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1885,
+          12.942
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 19,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "kovilambakkam",
+        "css_code_name": "CPT06-006-TAIL-CSS002"
+      },
+      "bbox": [
+        80.1885,
+        12.942,
+        80.1885,
+        12.942
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bc9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1887,
+          12.9389
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 20,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "kovilambakkam",
+        "css_code_name": "CPT06-006-JUTE-CSS003"
+      },
+      "bbox": [
+        80.1887,
+        12.9389,
+        80.1887,
+        12.9389
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bbf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1954,
+          12.8807
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 21,
+        "district_name": "Chengalpattu",
+        "block_name": "St Thomas Mount",
+        "panchayat_name": "Ottiyambakkam",
+        "css_code_name": "CPT06-016-PHOT-CSS001"
+      },
+      "bbox": [
+        80.1954,
+        12.8807,
+        80.1954,
+        12.8807
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bb9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2219,
+          12.7907
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 22,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kelambakkam",
+        "css_code_name": "CPT08-014-AARI-CSS001"
+      },
+      "bbox": [
+        80.2219,
+        12.7907,
+        80.2219,
+        12.7907
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1bb2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.142,
+          12.7696
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 23,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kayar",
+        "css_code_name": "CPT08-009-AGAR-CSS001"
+      },
+      "bbox": [
+        80.142,
+        12.7696,
+        80.142,
+        12.7696
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b9d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0854,
+          12.6677
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 24,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Periya vibedu",
+        "css_code_name": "CPT08-033-FOOT-CSS001"
+      },
+      "bbox": [
+        80.0854,
+        12.6677,
+        80.0854,
+        12.6677
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2488,
+          12.7845
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 25,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kovalam",
+        "css_code_name": "CPT08-012-ARTI-CSS001"
+      },
+      "bbox": [
+        80.2488,
+        12.7845,
+        80.2488,
+        12.7845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2046,
+          12.8476
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 26,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thazhambur",
+        "css_code_name": "CPT08- 042- ELEC-CSS001"
+      },
+      "bbox": [
+        80.2046,
+        12.8476,
+        80.2046,
+        12.8476
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b7f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9876,
+          12.5617
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 27,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Mampakkam",
+        "css_code_name": "CPT08-018-AARI-CSS001"
+      },
+      "bbox": [
+        79.9876,
+        12.5617,
+        79.9876,
+        12.5617
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2488,
+          12.7845
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 28,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kovalam",
+        "css_code_name": "CPT08-012-TAIL-CSS001"
+      },
+      "bbox": [
+        80.2488,
+        12.7845,
+        80.2488,
+        12.7845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0445,
+          12.663
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 29,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thantarai",
+        "css_code_name": "CPT08-012-BSRl-CSS001"
+      },
+      "bbox": [
+        80.0445,
+        12.663,
+        80.0445,
+        12.663
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b5b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2267,
+          12.8054
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 32,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Padur",
+        "css_code_name": "CPT08-028-TRAC-CSS001"
+      },
+      "bbox": [
+        80.2267,
+        12.8054,
+        80.2267,
+        12.8054
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2267,
+          12.8054
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 33,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Padur",
+        "css_code_name": "CPT08-028-MASH-CSS002"
+      },
+      "bbox": [
+        80.2267,
+        12.8054,
+        80.2267,
+        12.8054
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8111,
+          12.7485
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 132,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Kambarajapuram",
+        "css_code_name": "KPM01-011-TAIL-CSS001"
+      },
+      "bbox": [
+        79.8111,
+        12.7485,
+        79.8111,
+        12.7485
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8346,
+          12.8802
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 137,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Thenneri",
+        "css_code_name": "KPM05-046- EMBR-CSS001"
+      },
+      "bbox": [
+        79.8346,
+        12.8802,
+        79.8346,
+        12.8802
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b2e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781,
+          12.8633
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 138,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Karur",
+        "css_code_name": "KPM05-016-ARTI- CSS001"
+      },
+      "bbox": [
+        79.781,
+        12.8633,
+        79.781,
+        12.8633
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7913,
+          12.798
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 140,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Keelotivakkam",
+        "css_code_name": "KPM05-018-DOLL-CSS001"
+      },
+      "bbox": [
+        79.7913,
+        12.798,
+        79.7913,
+        12.798
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b1d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8603,
+          12.8694
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 142,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Aymecheri",
+        "css_code_name": "KPM05-006-EMBR-CSS001"
+      },
+      "bbox": [
+        79.8603,
+        12.8694,
+        79.8603,
+        12.8694
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1b10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7501,
+          12.9827
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 143,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Valathur",
+        "css_code_name": "KPM05-056-MATW-CSS001"
+      },
+      "bbox": [
+        79.7501,
+        12.9827,
+        79.7501,
+        12.9827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1af9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8407,
+          12.9855
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 450,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Kannur",
+        "css_code_name": "TVL012-009-AARI-CSS001"
+      },
+      "bbox": [
+        79.8407,
+        12.9855,
+        79.8407,
+        12.9855
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1aea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1691,
+          13.4304
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 451,
+        "district_name": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "panchayat_name": "Rettambedu",
+        "css_code_name": "TVL005-050-AARI-CSS002"
+      },
+      "bbox": [
+        80.1691,
+        13.4304,
+        80.1691,
+        13.4304
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1ae1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1401,
+          13.4394
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 452,
+        "district_name": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "panchayat_name": "Thervazhi",
+        "css_code_name": "TVL005-058-MOBI-CSS003"
+      },
+      "bbox": [
+        80.1401,
+        13.4394,
+        80.1401,
+        13.4394
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1ace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8171,
+          13.0635
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 453,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Chitrambakkam",
+        "css_code_name": "TVL-012-002-SAMB-CSS006"
+      },
+      "bbox": [
+        79.8171,
+        13.0635,
+        79.8171,
+        13.0635
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1abf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8677,
+          13.0517
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 454,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Erayanmangalam",
+        "css_code_name": "TVL-012-004-SAMB-CSS004"
+      },
+      "bbox": [
+        79.8677,
+        13.0517,
+        79.8677,
+        13.0517
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1ab6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8941,
+          13.0669
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 455,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Nungambakkam",
+        "css_code_name": "TVL-012-021-SAMB-CSS005"
+      },
+      "bbox": [
+        79.8941,
+        13.0669,
+        79.8941,
+        13.0669
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_farm_schools.fid--21a93b3a_1a269c89ca4_-1ab1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2599,
+          13.381
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1204,
+        "tngis_id": null,
+        "object_id": 456,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Lakshmi",
+        "css_code_name": "TVL003-051-MASA-CSS007"
+      },
+      "bbox": [
+        80.2599,
+        13.381,
+        80.2599,
+        13.381
+      ]
+    }
+  ],
+  "totalFeatures": 35,
+  "numberMatched": 35,
+  "numberReturned": 35,
+  "timeStamp": "2026-12-12T10:24:44.773Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7501,
+    12.5617,
+    80.2599,
+    13.4394
+  ]
+}

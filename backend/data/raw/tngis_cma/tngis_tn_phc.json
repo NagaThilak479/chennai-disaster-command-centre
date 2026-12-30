@@ -1,0 +1,8341 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tn_phc.1226",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9354,
+          12.7643
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 2164,
+        "category": "RURAL PHC",
+        "phc_name": "Reddipalayam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1226,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9354,
+        12.7643,
+        79.9354,
+        12.7643
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1230",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.951,
+          12.5913
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Maduranthagam",
+        "institution_gid": 2159,
+        "category": "RURAL PHC",
+        "phc_name": "Padalam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1230,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.951,
+        12.5913,
+        79.951,
+        12.5913
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1234",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9754,
+          12.6843
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Chengalpattu Mpty",
+        "institution_gid": 12048,
+        "category": "URBAN PHC",
+        "phc_name": "Chengalpattu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1234,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9754,
+        12.6843,
+        79.9754,
+        12.6843
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1236",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1085,
+          12.7685
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 2163,
+        "category": "RURAL PHC",
+        "phc_name": "Ottivakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1236,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1085,
+        12.7685,
+        80.1085,
+        12.7685
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1237",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0138,
+          12.7128
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 2162,
+        "category": "RURAL PHC",
+        "phc_name": "Kunnavakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1237,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0138,
+        12.7128,
+        80.0138,
+        12.7128
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1238",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0026,
+          12.7637
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 2165,
+        "category": "RURAL PHC",
+        "phc_name": "Singaperumalkoil",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1238,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0026,
+        12.7637,
+        80.0026,
+        12.7637
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1242",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1928,
+          12.9143
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 3182,
+        "category": "RURAL CHC",
+        "phc_name": "Medavakkam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1242,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1928,
+        12.9143,
+        80.1928,
+        12.9143
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1245",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0759,
+          12.711
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "institution_gid": 2154,
+        "category": "RURAL PHC",
+        "phc_name": "Sirukundram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1245,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0759,
+        12.711,
+        80.0759,
+        12.711
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1246",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2207,
+          12.7902
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "institution_gid": 3178,
+        "category": "RURAL CHC",
+        "phc_name": "Kelambakkam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1246,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2207,
+        12.7902,
+        80.2207,
+        12.7902
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1247",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1162,
+          12.657
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "institution_gid": 2152,
+        "category": "RURAL PHC",
+        "phc_name": "Manampathy",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1247,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1162,
+        12.657,
+        80.1162,
+        12.657
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1248",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1298,
+          12.7078
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "institution_gid": 2153,
+        "category": "RURAL PHC",
+        "phc_name": "Sembakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1248,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1298,
+        12.7078,
+        80.1298,
+        12.7078
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1249",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1362,
+          12.9882
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 2169,
+        "category": "RURAL PHC",
+        "phc_name": "Pozhichalur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1249,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1362,
+        12.9882,
+        80.1362,
+        12.9882
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1250",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1004,
+          12.9055
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 1732,
+        "category": "RURAL PHC",
+        "phc_name": "peerkankaranai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1250,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1004,
+        12.9055,
+        80.1004,
+        12.9055
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1251",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1439,
+          12.9784
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12050,
+        "category": "URBAN PHC",
+        "phc_name": "Pammal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1251,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1439,
+        12.9784,
+        80.1439,
+        12.9784
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1252",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.062,
+          12.8456
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 3181,
+        "category": "RURAL CHC",
+        "phc_name": "Nandhivaram",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1252,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.062,
+        12.8456,
+        80.062,
+        12.8456
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1253",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1557,
+          12.9205
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 1674,
+        "category": "URBAN PHC",
+        "phc_name": "Sembakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1253,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1557,
+        12.9205,
+        80.1557,
+        12.9205
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1254",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1447,
+          12.8909
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 2167,
+        "category": "RURAL PHC",
+        "phc_name": "Paduvancheri",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1254,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1447,
+        12.8909,
+        80.1447,
+        12.8909
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1255",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1288,
+          12.983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 21024,
+        "category": "RURAL PHC",
+        "phc_name": "Anakaputhur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1255,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1288,
+        12.983,
+        80.1288,
+        12.983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1256",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1297,
+          12.9824
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12047,
+        "category": "URBAN PHC",
+        "phc_name": "Anagaputhur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1256,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1297,
+        12.9824,
+        80.1297,
+        12.9824
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1257",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1046,
+          12.9268
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12039,
+        "category": "URBAN PHC",
+        "phc_name": "Kulakarai st",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1257,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1046,
+        12.9268,
+        80.1046,
+        12.9268
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1258",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1121,
+          12.9246
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12045,
+        "category": "URBAN PHC",
+        "phc_name": "Patel Nagar\n(West Tambaram)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1258,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1121,
+        12.9246,
+        80.1121,
+        12.9246
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1259",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1167,
+          12.9308
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12046,
+        "category": "URBAN PHC",
+        "phc_name": "Reganathapuram\n(Sundaram Colony)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1259,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1167,
+        12.9308,
+        80.1167,
+        12.9308
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1260",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1275,
+          12.9242
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12388,
+        "category": "URBAN PHC",
+        "phc_name": "East Tambaram\n(Poondi Bazzar)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1260,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1275,
+        12.9242,
+        80.1275,
+        12.9242
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1261",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1152,
+          12.9613
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "St.thomas Mount",
+        "institution_gid": 2170,
+        "category": "RURAL PHC",
+        "phc_name": "Thiruneermalai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1261,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1152,
+        12.9613,
+        80.1152,
+        12.9613
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1262",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.033,
+          12.7912
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Kattankolathur",
+        "institution_gid": 21023,
+        "category": "RURAL PHC",
+        "phc_name": "Maraimalainagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1262,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.033,
+        12.7912,
+        80.033,
+        12.7912
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1263",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1507,
+          12.9636
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12040,
+        "category": "URBAN PHC",
+        "phc_name": "Zamin Pallavaram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1263,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1507,
+        12.9636,
+        80.1507,
+        12.9636
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1264",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1684,
+          12.9598
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12038,
+        "category": "URBAN PHC",
+        "phc_name": "Keelkattalai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1264,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1684,
+        12.9598,
+        80.1684,
+        12.9598
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1265",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1459,
+          12.9365
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chengalpattu",
+        "hud": "Chengalpattu",
+        "block_name": "Tambaram Corporation",
+        "institution_gid": 12037,
+        "category": "URBAN PHC",
+        "phc_name": "Haridosspuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1265,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1459,
+        12.9365,
+        80.1459,
+        12.9365
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1273",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8105,
+          12.7831
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kancheepuram",
+        "institution_gid": 2142,
+        "category": "RURAL PHC",
+        "phc_name": "Avaloor",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1273,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8105,
+        12.7831,
+        79.8105,
+        12.7831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7581,
+          12.7645
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kancheepuram",
+        "institution_gid": 2143,
+        "category": "RURAL PHC",
+        "phc_name": "Keel Perumanallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1274,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7581,
+        12.7645,
+        79.7581,
+        12.7645
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9137,
+          12.816
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kundrathur",
+        "institution_gid": 11903,
+        "category": "RURAL CHC",
+        "phc_name": "Elichur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1275,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9137,
+        12.816,
+        79.9137,
+        12.816
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8143,
+          12.954
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Sriperumbudhur",
+        "institution_gid": 3174,
+        "category": "RURAL CHC",
+        "phc_name": "maduramangalam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1276,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8143,
+        12.954,
+        79.8143,
+        12.954
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1277",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8771,
+          12.93
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Sriperumbudhur",
+        "institution_gid": 2137,
+        "category": "RURAL PHC",
+        "phc_name": "Molachur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1277,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8771,
+        12.93,
+        79.8771,
+        12.93
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1278",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.912,
+          12.8505
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Sriperumbudhur",
+        "institution_gid": 2138,
+        "category": "RURAL PHC",
+        "phc_name": "Panruti",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1278,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.912,
+        12.8505,
+        79.912,
+        12.8505
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1279",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9306,
+          12.8933
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Sriperumbudhur",
+        "institution_gid": 2139,
+        "category": "RURAL PHC",
+        "phc_name": "Vallam_Sriperumbudur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1279,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9306,
+        12.8933,
+        79.9306,
+        12.8933
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1280",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8232,
+          12.7091
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Uthiramerur",
+        "institution_gid": 2148,
+        "category": "RURAL PHC",
+        "phc_name": "Padur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1280,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8232,
+        12.7091,
+        79.8232,
+        12.7091
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8951,
+          12.7195
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Uthiramerur",
+        "institution_gid": 403,
+        "category": "RURAL PHC",
+        "phc_name": "Gurumancherry",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1281,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8951,
+        12.7195,
+        79.8951,
+        12.7195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1283",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8887,
+          12.6723
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Uthiramerur",
+        "institution_gid": 2147,
+        "category": "RURAL PHC",
+        "phc_name": "Salavakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1283,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8887,
+        12.6723,
+        79.8887,
+        12.6723
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1284",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8458,
+          12.8288
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Walajabad",
+        "institution_gid": 2141,
+        "category": "RURAL PHC",
+        "phc_name": "Thenneri",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1284,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8458,
+        12.8288,
+        79.8458,
+        12.8288
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7628,
+          12.8083
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Walajabad",
+        "institution_gid": 402,
+        "category": "RURAL PHC",
+        "phc_name": "Ayyampettai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1285,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7628,
+        12.8083,
+        79.7628,
+        12.8083
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7401,
+          12.9338
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Walajabad",
+        "institution_gid": 529,
+        "category": "RURAL CHC",
+        "phc_name": "Parandur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1286,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7401,
+        12.9338,
+        79.7401,
+        12.9338
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1288",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7335,
+          12.8055
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kancheepuram CORP",
+        "institution_gid": 12041,
+        "category": "URBAN PHC",
+        "phc_name": "Nathapettai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1288,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7335,
+        12.8055,
+        79.7335,
+        12.8055
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1289",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7575,
+          12.6126
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Uthiramerur",
+        "institution_gid": 2149,
+        "category": "RURAL PHC",
+        "phc_name": "Uthiramerur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1289,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7575,
+        12.6126,
+        79.7575,
+        12.6126
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1290",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0119,
+          12.8815
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kundrathur",
+        "institution_gid": 2172,
+        "category": "RURAL PHC",
+        "phc_name": "PADAPPAI",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1290,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0119,
+        12.8815,
+        80.0119,
+        12.8815
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1291",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0435,
+          12.9552
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kundrathur",
+        "institution_gid": 2173,
+        "category": "RURAL PHC",
+        "phc_name": "Somangalam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1291,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0435,
+        12.9552,
+        80.0435,
+        12.9552
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1292",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1114,
+          13.0297
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kundrathur",
+        "institution_gid": 2171,
+        "category": "RURAL PHC",
+        "phc_name": "Mangadu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1292,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1114,
+        13.0297,
+        80.1114,
+        13.0297
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1293",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0976,
+          12.996
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Kancheepuram",
+        "hud": "Kancheepuram",
+        "block_name": "Kundrathur",
+        "institution_gid": 3183,
+        "category": "RURAL PHC",
+        "phc_name": "Kundrathur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1293,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0976,
+        12.996,
+        80.0976,
+        12.996
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1574",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0962,
+          13.1163
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11981,
+        "category": "URBAN PHC",
+        "phc_name": "Villinjiampakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1574,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0962,
+        13.1163,
+        80.0962,
+        13.1163
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1575",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1039,
+          13.1032
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11978,
+        "category": "URBAN PHC",
+        "phc_name": "Periyar Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1575,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1039,
+        13.1032,
+        80.1039,
+        13.1032
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1576",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1266,
+          13.0393
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11977,
+        "category": "URBAN PHC",
+        "phc_name": "Paruthipattu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1576,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1266,
+        13.0393,
+        80.1266,
+        13.0393
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1577",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.073,
+          13.1542
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 1667,
+        "category": "URBAN PHC",
+        "phc_name": "Mittnamallee",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1577,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.073,
+        13.1542,
+        80.073,
+        13.1542
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1578",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0633,
+          13.1152
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11979,
+        "category": "URBAN PHC",
+        "phc_name": "Thandurai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1578,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0633,
+        13.1152,
+        80.0633,
+        13.1152
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1579",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1311,
+          13.1309
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11980,
+        "category": "URBAN PHC",
+        "phc_name": "Thirumullaivoyal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1579,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1311,
+        13.1309,
+        80.1311,
+        13.1309
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1580",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1319,
+          13.1215
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Avadi Corporation",
+        "institution_gid": 11976,
+        "category": "URBAN PHC",
+        "phc_name": "Cholambedu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1580,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1319,
+        13.1215,
+        80.1319,
+        13.1215
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1581",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0267,
+          13.1157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee",
+        "institution_gid": 398,
+        "category": "RURAL PHC",
+        "phc_name": "Thirunindravur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1581,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0267,
+        13.1157,
+        80.0267,
+        13.1157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1582",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.02,
+          13.0746
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee",
+        "institution_gid": 3169,
+        "category": "RURAL CHC",
+        "phc_name": "Nemam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1582,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.02,
+        13.0746,
+        80.02,
+        13.0746
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1583",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0719,
+          13.098
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee",
+        "institution_gid": 2122,
+        "category": "RURAL PHC",
+        "phc_name": "Soranchery",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1583,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0719,
+        13.098,
+        80.0719,
+        13.098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1584",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0564,
+          13.0556
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee",
+        "institution_gid": 2123,
+        "category": "RURAL PHC",
+        "phc_name": "Thirumazhisai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1584,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0564,
+        13.0556,
+        80.0564,
+        13.0556
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1585",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.107,
+          13.0498
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee Mpty",
+        "institution_gid": 12864,
+        "category": "URBAN CHC",
+        "phc_name": "Poonamallee UPHC",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1585,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.107,
+        13.0498,
+        80.107,
+        13.0498
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1586",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1073,
+          13.0497
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Poonamallee",
+        "block_name": "Poonamallee",
+        "institution_gid": 25099,
+        "category": "RURAL PHC",
+        "phc_name": "Poonamallee @ Parivakkam Village",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1586,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1073,
+        13.0497,
+        80.1073,
+        13.0497
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1587",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.295,
+          13.1526
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20005,
+        "category": "URBAN PHC",
+        "phc_name": "Sathangadu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1587,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.295,
+        13.1526,
+        80.295,
+        13.1526
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1588",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3022,
+          13.1517
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20006,
+        "category": "URBAN PHC",
+        "phc_name": "Thaangal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1588,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3022,
+        13.1517,
+        80.3022,
+        13.1517
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1589",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3023,
+          13.1802
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20003,
+        "category": "URBAN PHC",
+        "phc_name": "Kuppam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1589,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3023,
+        13.1802,
+        80.3023,
+        13.1802
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1590",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3058,
+          13.1859
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20002,
+        "category": "URBAN PHC",
+        "phc_name": "Ernavoor",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1590,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3058,
+        13.1859,
+        80.3058,
+        13.1859
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1591",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3013,
+          13.1575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20004,
+        "category": "URBAN PHC",
+        "phc_name": "Thiruvottiyur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1591,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3013,
+        13.1575,
+        80.3013,
+        13.1575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1592",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3199,
+          13.2181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 20001,
+        "category": "URBAN PHC",
+        "phc_name": "Kathivakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1592,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3199,
+        13.2181,
+        80.3199,
+        13.2181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1593",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3004,
+          13.1797
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Thiruvottiyur Zone",
+        "institution_gid": 0,
+        "category": "URBAN CHC",
+        "phc_name": "Thiruvottiyur EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1593,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.3004,
+        13.1797,
+        80.3004,
+        13.1797
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1594",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2693,
+          13.1912
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Manali Zone",
+        "institution_gid": 20143,
+        "category": "URBAN CHC",
+        "phc_name": "Manali EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1594,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2693,
+        13.1912,
+        80.2693,
+        13.1912
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1595",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.276,
+          13.2062
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Manali Zone",
+        "institution_gid": 20007,
+        "category": "URBAN PHC",
+        "phc_name": "Manali New Town",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1595,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.276,
+        13.2062,
+        80.276,
+        13.2062
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1596",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2579,
+          13.1686
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Manali Zone",
+        "institution_gid": 20008,
+        "category": "URBAN PHC",
+        "phc_name": "Manali",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1596,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2579,
+        13.1686,
+        80.2579,
+        13.1686
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1597",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2039,
+          13.1651
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Madhavaram Zone",
+        "institution_gid": 20009,
+        "category": "URBAN PHC",
+        "phc_name": "Puzhal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1597,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2039,
+        13.1651,
+        80.2039,
+        13.1651
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1598",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2118,
+          13.1323
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Madhavaram Zone",
+        "institution_gid": 20012,
+        "category": "URBAN PHC",
+        "phc_name": "Lakshmipuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1598,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2118,
+        13.1323,
+        80.2118,
+        13.1323
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1599",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2301,
+          13.148
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Madhavaram Zone",
+        "institution_gid": 20010,
+        "category": "URBAN PHC",
+        "phc_name": "Madhavaram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1599,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2301,
+        13.148,
+        80.2301,
+        13.148
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1600",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2304,
+          13.1479
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Madhavaram Zone",
+        "institution_gid": 20145,
+        "category": "URBAN CHC",
+        "phc_name": "Madhavaram EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1600,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2304,
+        13.1479,
+        80.2304,
+        13.1479
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1601",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2323,
+          13.1425
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Madhavaram Zone",
+        "institution_gid": 20011,
+        "category": "URBAN PHC",
+        "phc_name": "Kannabiran",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1601,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2323,
+        13.1425,
+        80.2323,
+        13.1425
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1602",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.1349
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20014,
+        "category": "URBAN PHC",
+        "phc_name": "Kodungaiyur I",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1602,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2436,
+        13.1349,
+        80.2436,
+        13.1349
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1603",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2508,
+          13.1163
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20024,
+        "category": "URBAN PHC",
+        "phc_name": "Perambur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1603,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2508,
+        13.1163,
+        80.2508,
+        13.1163
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1604",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2517,
+          13.1229
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20016,
+        "category": "URBAN PHC",
+        "phc_name": "Sharma Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1604,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2517,
+        13.1229,
+        80.2517,
+        13.1229
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1605",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2584,
+          13.1307
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20015,
+        "category": "URBAN PHC",
+        "phc_name": "Vivekanandha (Kodungaiyur II)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1605,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2584,
+        13.1307,
+        80.2584,
+        13.1307
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1606",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2596,
+          13.1107
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20025,
+        "category": "URBAN PHC",
+        "phc_name": "Elango Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1606,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2596,
+        13.1107,
+        80.2596,
+        13.1107
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1607",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2622,
+          13.1247
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20017,
+        "category": "URBAN PHC",
+        "phc_name": "Vyasarpadi",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1607,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2622,
+        13.1247,
+        80.2622,
+        13.1247
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1608",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2661,
+          13.1189
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20026,
+        "category": "URBAN PHC",
+        "phc_name": "Sathyamoorthy",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1608,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2661,
+        13.1189,
+        80.2661,
+        13.1189
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1609",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2728,
+          13.1112
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20027,
+        "category": "URBAN PHC",
+        "phc_name": "Hari Narayanapuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1609,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2728,
+        13.1112,
+        80.2728,
+        13.1112
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1610",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.28,
+          13.1277
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20021,
+        "category": "URBAN PHC",
+        "phc_name": "Korukkupet.",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1610,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.28,
+        13.1277,
+        80.28,
+        13.1277
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1611",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2819,
+          13.113
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20028,
+        "category": "URBAN PHC",
+        "phc_name": "V.R. Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1611,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2819,
+        13.113,
+        80.2819,
+        13.113
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1612",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2863,
+          13.1326
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20020,
+        "category": "URBAN PHC",
+        "phc_name": "V.O.C Nagar (Jeeva Nagar)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1612,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2863,
+        13.1326,
+        80.2863,
+        13.1326
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1613",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2931,
+          13.1289
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20023,
+        "category": "URBAN PHC",
+        "phc_name": "Tondaiyarpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1613,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2931,
+        13.1289,
+        80.2931,
+        13.1289
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1614",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2875,
+          13.1248
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20146,
+        "category": "URBAN CHC",
+        "phc_name": "DR.R.K.Nagar EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1614,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2875,
+        13.1248,
+        80.2875,
+        13.1248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1615",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2781,
+          13.138
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20018,
+        "category": "URBAN PHC",
+        "phc_name": "R.K.Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1615,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2781,
+        13.138,
+        80.2781,
+        13.138
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1616",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2872,
+          13.1228
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20022,
+        "category": "URBAN PHC",
+        "phc_name": "Jeeva Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1616,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2872,
+        13.1228,
+        80.2872,
+        13.1228
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1617",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2971,
+          13.1384
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Tondiarpet Zone",
+        "institution_gid": 20019,
+        "category": "URBAN PHC",
+        "phc_name": "New washermenpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1617,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2971,
+        13.1384,
+        80.2971,
+        13.1384
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1618",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2831,
+          13.1103
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20031,
+        "category": "URBAN PHC",
+        "phc_name": "ECR",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1618,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2831,
+        13.1103,
+        80.2831,
+        13.1103
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1619",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2576,
+          13.0888
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20148,
+        "category": "URBAN CHC",
+        "phc_name": "Perumalpet EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1619,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2576,
+        13.0888,
+        80.2576,
+        13.0888
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1620",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.263,
+          13.086
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20038,
+        "category": "URBAN PHC",
+        "phc_name": "Kadappa Rangaiyya",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1620,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.263,
+        13.086,
+        80.263,
+        13.086
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1621",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2679,
+          13.0712
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20041,
+        "category": "URBAN PHC",
+        "phc_name": "Pudupet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1621,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2679,
+        13.0712,
+        80.2679,
+        13.0712
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1622",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.268,
+          13.075
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20040,
+        "category": "URBAN PHC",
+        "phc_name": "Chinthathirpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1622,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.268,
+        13.075,
+        80.268,
+        13.075
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1623",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2744,
+          13.1043
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20032,
+        "category": "URBAN PHC",
+        "phc_name": "Kondithope",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1623,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2744,
+        13.1043,
+        80.2744,
+        13.1043
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1624",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751,
+          13.0962
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20033,
+        "category": "URBAN PHC",
+        "phc_name": "P.K. Garden",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1624,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2751,
+        13.0962,
+        80.2751,
+        13.0962
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1625",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2814,
+          13.0985
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20034,
+        "category": "URBAN PHC",
+        "phc_name": "Seven Wells",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1625,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2814,
+        13.0985,
+        80.2814,
+        13.0985
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1626",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2859,
+          13.097
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20036,
+        "category": "URBAN PHC",
+        "phc_name": "Amman Koil South",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1626,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2859,
+        13.097,
+        80.2859,
+        13.097
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1627",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2865,
+          13.102
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20035,
+        "category": "URBAN PHC",
+        "phc_name": "BRN Garden",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1627,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2865,
+        13.102,
+        80.2865,
+        13.102
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1628",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2873,
+          13.119
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20147,
+        "category": "URBAN CHC",
+        "phc_name": "Sanjeevarayanpet EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1628,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2873,
+        13.119,
+        80.2873,
+        13.119
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1629",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.287,
+          13.1195
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20029,
+        "category": "URBAN PHC",
+        "phc_name": "Sanjeevarayanpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1629,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.287,
+        13.1195,
+        80.287,
+        13.1195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1630",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2937,
+          13.1015
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20039,
+        "category": "URBAN PHC",
+        "phc_name": "Harbour",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1630,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2937,
+        13.1015,
+        80.2937,
+        13.1015
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1631",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.293,
+          13.1181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20030,
+        "category": "URBAN PHC",
+        "phc_name": "Grace Garden",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1631,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.293,
+        13.1181,
+        80.293,
+        13.1181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1632",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2568,
+          13.0886
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Royapuram Zone",
+        "institution_gid": 20037,
+        "category": "URBAN PHC",
+        "phc_name": "Perumalpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1632,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2568,
+        13.0886,
+        80.2568,
+        13.0886
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1633",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2054,
+          13.1201
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20043,
+        "category": "URBAN PHC",
+        "phc_name": "Kolathur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1633,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2054,
+        13.1201,
+        80.2054,
+        13.1201
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1634",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2065,
+          13.1191
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20042,
+        "category": "URBAN PHC",
+        "phc_name": "Anjugam nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1634,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2065,
+        13.1191,
+        80.2065,
+        13.1191
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1635",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2313,
+          13.1092
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20045,
+        "category": "URBAN PHC",
+        "phc_name": "Agaram (S)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1635,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2313,
+        13.1092,
+        80.2313,
+        13.1092
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1636",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2354,
+          13.114
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20046,
+        "category": "URBAN PHC",
+        "phc_name": "Sembuim",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1636,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2354,
+        13.114,
+        80.2354,
+        13.114
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1637",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2337,
+          13.1211
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20044,
+        "category": "URBAN PHC",
+        "phc_name": "TVK Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1637,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2337,
+        13.1211,
+        80.2337,
+        13.1211
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1638",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2384,
+          13.101
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20048,
+        "category": "URBAN PHC",
+        "phc_name": "N.N.Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1638,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2384,
+        13.101,
+        80.2384,
+        13.101
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1639",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2451,
+          13.096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20051,
+        "category": "URBAN PHC",
+        "phc_name": "MMA Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1639,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2451,
+        13.096,
+        80.2451,
+        13.096
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1640",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2435,
+          13.1205
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20047,
+        "category": "URBAN PHC",
+        "phc_name": "Siruvallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1640,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2435,
+        13.1205,
+        80.2435,
+        13.1205
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1641",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2529,
+          13.1048
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20049,
+        "category": "URBAN PHC",
+        "phc_name": "Wadia Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1641,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2529,
+        13.1048,
+        80.2529,
+        13.1048
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1642",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2534,
+          13.0928
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20052,
+        "category": "URBAN PHC",
+        "phc_name": "Chellappa Street",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1642,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2534,
+        13.0928,
+        80.2534,
+        13.0928
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1643",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2572,
+          13.0944
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20053,
+        "category": "URBAN PHC",
+        "phc_name": "C S Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1643,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2572,
+        13.0944,
+        80.2572,
+        13.0944
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1644",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2606,
+          13.1009
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20050,
+        "category": "URBAN PHC",
+        "phc_name": "Pulianthope",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1644,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2606,
+        13.1009,
+        80.2606,
+        13.1009
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1645",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2614,
+          13.1008
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20149,
+        "category": "URBAN CHC",
+        "phc_name": "Puliyanthope EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1645,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2614,
+        13.1008,
+        80.2614,
+        13.1008
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1646",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2658,
+          13.0911
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20055,
+        "category": "URBAN PHC",
+        "phc_name": "Choolai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1646,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2658,
+        13.0911,
+        80.2658,
+        13.0911
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1647",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2676,
+          13.0952
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "TVK Nagar Zone",
+        "institution_gid": 20054,
+        "category": "URBAN PHC",
+        "phc_name": "K.P.Park",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1647,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2676,
+        13.0952,
+        80.2676,
+        13.0952
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1648",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1592,
+          13.0914
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20061,
+        "category": "URBAN PHC",
+        "phc_name": "Athipet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1648,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1592,
+        13.0914,
+        80.1592,
+        13.0914
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1649",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1535,
+          13.1126
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20060,
+        "category": "URBAN PHC",
+        "phc_name": "Varadharajapuram I",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1649,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1535,
+        13.1126,
+        80.1535,
+        13.1126
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1650",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1537,
+          13.1297
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20056,
+        "category": "URBAN PHC",
+        "phc_name": "Oragadam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1650,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1537,
+        13.1297,
+        80.1537,
+        13.1297
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1651",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1536,
+          13.1177
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20058,
+        "category": "URBAN PHC",
+        "phc_name": "Venkatapuram HP",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1651,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1536,
+        13.1177,
+        80.1536,
+        13.1177
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1652",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1601,
+          13.1234
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20057,
+        "category": "URBAN PHC",
+        "phc_name": "Meenabedu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1652,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1601,
+        13.1234,
+        80.1601,
+        13.1234
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1653",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1695,
+          13.0844
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20063,
+        "category": "URBAN PHC",
+        "phc_name": "Mugappair (W)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1653,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1695,
+        13.0844,
+        80.1695,
+        13.0844
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1654",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1826,
+          13.1097
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20059,
+        "category": "URBAN PHC",
+        "phc_name": "Korattur HP",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1654,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1826,
+        13.1097,
+        80.1826,
+        13.1097
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1655",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1861,
+          13.0824
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20064,
+        "category": "URBAN PHC",
+        "phc_name": "Mugappair (E)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1655,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1861,
+        13.0824,
+        80.1861,
+        13.0824
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1899,
+          13.0896
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20062,
+        "category": "URBAN PHC",
+        "phc_name": "Padi Round Building",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1656,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1899,
+        13.0896,
+        80.1899,
+        13.0896
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1657",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1908,
+          13.101
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Ambattur Zone",
+        "institution_gid": 20150,
+        "category": "URBAN CHC",
+        "phc_name": "Padi EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1657,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1908,
+        13.101,
+        80.1908,
+        13.101
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1658",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2012,
+          13.1
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20066,
+        "category": "URBAN PHC",
+        "phc_name": "Agathiar nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1658,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2012,
+        13.1,
+        80.2012,
+        13.1
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1659",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2053,
+          13.1134
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20065,
+        "category": "URBAN PHC",
+        "phc_name": "Raja mangalam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1659,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2053,
+        13.1134,
+        80.2053,
+        13.1134
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1660",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2115,
+          13.1083
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20067,
+        "category": "URBAN PHC",
+        "phc_name": "Villiwakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1660,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2115,
+        13.1083,
+        80.2115,
+        13.1083
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1661",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2206,
+          13.0791
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20072,
+        "category": "URBAN PHC",
+        "phc_name": "Bharathi Puram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1661,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2206,
+        13.0791,
+        80.2206,
+        13.0791
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1662",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2199,
+          13.0684
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20077,
+        "category": "URBAN PHC",
+        "phc_name": "Aminjikarai East",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1662,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2199,
+        13.0684,
+        80.2199,
+        13.0684
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1663",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2248,
+          13.0766
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20073,
+        "category": "URBAN PHC",
+        "phc_name": "Shenoy Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1663,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2248,
+        13.0766,
+        80.2248,
+        13.0766
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1664",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2305,
+          13.0983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20069,
+        "category": "URBAN PHC",
+        "phc_name": "Ayanavaram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1664,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2305,
+        13.0983,
+        80.2305,
+        13.0983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1665",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2307,
+          13.1007
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20068,
+        "category": "URBAN PHC",
+        "phc_name": "N.A.(S)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1665,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2307,
+        13.1007,
+        80.2307,
+        13.1007
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1666",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2322,
+          13.0692
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20152,
+        "category": "URBAN CHC",
+        "phc_name": "Shenoy Nagar EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1666,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2322,
+        13.0692,
+        80.2322,
+        13.0692
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1667",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2345,
+          13.0806
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20074,
+        "category": "URBAN PHC",
+        "phc_name": "Kilpauk HP",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1667,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2345,
+        13.0806,
+        80.2345,
+        13.0806
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1668",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2398,
+          13.0854
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20070,
+        "category": "URBAN PHC",
+        "phc_name": "P.S.Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1668,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2398,
+        13.0854,
+        80.2398,
+        13.0854
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1669",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.238,
+          13.0953
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20151,
+        "category": "URBAN CHC",
+        "phc_name": "Ayanavaram EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1669,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.238,
+        13.0953,
+        80.238,
+        13.0953
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1670",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2429,
+          13.0732
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20078,
+        "category": "URBAN PHC",
+        "phc_name": "Chetpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1670,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2429,
+        13.0732,
+        80.2429,
+        13.0732
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1671",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2453,
+          13.0731
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20079,
+        "category": "URBAN PHC",
+        "phc_name": "Mangalapuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1671,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2453,
+        13.0731,
+        80.2453,
+        13.0731
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1672",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2524,
+          13.0878
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20075,
+        "category": "URBAN PHC",
+        "phc_name": "Purusaiwakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1672,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2524,
+        13.0878,
+        80.2524,
+        13.0878
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1673",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2122,
+          13.0782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20071,
+        "category": "URBAN PHC",
+        "phc_name": "Aminjikarai West",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1673,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2122,
+        13.0782,
+        80.2122,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1674",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2137,
+          13.0666
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Anna Nagar Zone",
+        "institution_gid": 20076,
+        "category": "URBAN PHC",
+        "phc_name": "MMDA",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1674,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2137,
+        13.0666,
+        80.2137,
+        13.0666
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1675",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2235,
+          13.058
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20083,
+        "category": "URBAN PHC",
+        "phc_name": "Vadapalani East",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1675,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2235,
+        13.058,
+        80.2235,
+        13.058
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1676",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.229,
+          13.0637
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20080,
+        "category": "URBAN PHC",
+        "phc_name": "Periyar nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1676,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.229,
+        13.0637,
+        80.229,
+        13.0637
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1677",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2355,
+          13.0492
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20087,
+        "category": "URBAN PHC",
+        "phc_name": "S.M.Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1677,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2355,
+        13.0492,
+        80.2355,
+        13.0492
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1678",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2392,
+          13.0578
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20081,
+        "category": "URBAN PHC",
+        "phc_name": "Pushpa nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1678,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2392,
+        13.0578,
+        80.2392,
+        13.0578
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1679",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2503,
+          13.0355
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20091,
+        "category": "URBAN PHC",
+        "phc_name": "Teynampet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1679,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2503,
+        13.0355,
+        80.2503,
+        13.0355
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1680",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2524,
+          13.0555
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20082,
+        "category": "URBAN PHC",
+        "phc_name": "Thousand light",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1680,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2524,
+        13.0555,
+        80.2524,
+        13.0555
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1681",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2571,
+          13.0346
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20092,
+        "category": "URBAN PHC",
+        "phc_name": "Beemanampet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1681,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2571,
+        13.0346,
+        80.2571,
+        13.0346
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1682",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2612,
+          13.0258
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20095,
+        "category": "URBAN PHC",
+        "phc_name": "R A Puram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1682,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2612,
+        13.0258,
+        80.2612,
+        13.0258
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1683",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2623,
+          13.0513
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20088,
+        "category": "URBAN PHC",
+        "phc_name": "Royapettah",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1683,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2623,
+        13.0513,
+        80.2623,
+        13.0513
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1684",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2699,
+          13.0518
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20153,
+        "category": "URBAN CHC",
+        "phc_name": "Mirsahibpet EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1684,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2699,
+        13.0518,
+        80.2699,
+        13.0518
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1685",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.271,
+          13.0364
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20093,
+        "category": "URBAN PHC",
+        "phc_name": "Mylapore",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1685,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.271,
+        13.0364,
+        80.271,
+        13.0364
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1686",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2603,
+          13.0551
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20085,
+        "category": "URBAN PHC",
+        "phc_name": "Zam bazar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1686,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2603,
+        13.0551,
+        80.2603,
+        13.0551
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1687",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2731,
+          13.0506
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20089,
+        "category": "URBAN PHC",
+        "phc_name": "Mirsahibpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1687,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2731,
+        13.0506,
+        80.2731,
+        13.0506
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1688",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2763,
+          13.0461
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20090,
+        "category": "URBAN PHC",
+        "phc_name": "Krishnampet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1688,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2763,
+        13.0461,
+        80.2763,
+        13.0461
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1689",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2762,
+          13.0636
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20084,
+        "category": "URBAN PHC",
+        "phc_name": "Community Nursing college",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1689,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2762,
+        13.0636,
+        80.2762,
+        13.0636
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1690",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2762,
+          13.0294
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20094,
+        "category": "URBAN PHC",
+        "phc_name": "Santhome",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1690,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2762,
+        13.0294,
+        80.2762,
+        13.0294
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1691",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2778,
+          13.0512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Teynampet Zone",
+        "institution_gid": 20086,
+        "category": "URBAN PHC",
+        "phc_name": "Triplicane",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1691,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2778,
+        13.0512,
+        80.2778,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1692",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1913,
+          13.0317
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20105,
+        "category": "URBAN PHC",
+        "phc_name": "Nesapakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1692,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1913,
+        13.0317,
+        80.1913,
+        13.0317
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1693",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1929,
+          13.059
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20096,
+        "category": "URBAN PHC",
+        "phc_name": "Koyambedu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1693,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1929,
+        13.059,
+        80.1929,
+        13.059
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1694",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1969,
+          13.0529
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20097,
+        "category": "URBAN PHC",
+        "phc_name": "Virugambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1694,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1969,
+        13.0529,
+        80.1969,
+        13.0529
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1695",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2023,
+          13.044
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20100,
+        "category": "URBAN PHC",
+        "phc_name": "Saligramam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1695,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2023,
+        13.044,
+        80.2023,
+        13.044
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1696",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2023,
+          13.0319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20106,
+        "category": "URBAN PHC",
+        "phc_name": "Jafferkhanpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1696,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2023,
+        13.0319,
+        80.2023,
+        13.0319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1697",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2038,
+          13.0566
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20098,
+        "category": "URBAN PHC",
+        "phc_name": "Dasarathapuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1697,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2038,
+        13.0566,
+        80.2038,
+        13.0566
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1698",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2123,
+          13.0483
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20154,
+        "category": "URBAN CHC",
+        "phc_name": "Vadapalani EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1698,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2123,
+        13.0483,
+        80.2123,
+        13.0483
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1699",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2093,
+          13.0538
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20099,
+        "category": "URBAN PHC",
+        "phc_name": "Vadapalani (W)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1699,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2093,
+        13.0538,
+        80.2093,
+        13.0538
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1700",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2146,
+          13.0411
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20101,
+        "category": "URBAN PHC",
+        "phc_name": "Ashok Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1700,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2146,
+        13.0411,
+        80.2146,
+        13.0411
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1701",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2159,
+          13.0277
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20107,
+        "category": "URBAN PHC",
+        "phc_name": "Saidapet West",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1701,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2159,
+        13.0277,
+        80.2159,
+        13.0277
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1702",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2172,
+          13.0323
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20103,
+        "category": "URBAN PHC",
+        "phc_name": "Nallan Kuppam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1702,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2172,
+        13.0323,
+        80.2172,
+        13.0323
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1703",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.219,
+          13.0512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20102,
+        "category": "URBAN PHC",
+        "phc_name": "Kodambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1703,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.219,
+        13.0512,
+        80.219,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1704",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2195,
+          13.0251
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20110,
+        "category": "URBAN PHC",
+        "phc_name": "Saidapet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1704,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2195,
+        13.0251,
+        80.2195,
+        13.0251
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1705",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2231,
+          13.0243
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20155,
+        "category": "URBAN CHC",
+        "phc_name": "Saidapet EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1705,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2231,
+        13.0243,
+        80.2231,
+        13.0243
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1706",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2242,
+          13.031
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20108,
+        "category": "URBAN PHC",
+        "phc_name": "Kumaran Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1706,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2242,
+        13.031,
+        80.2242,
+        13.031
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1707",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2339,
+          13.0294
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20109,
+        "category": "URBAN PHC",
+        "phc_name": "C.I.T Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1707,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2339,
+        13.0294,
+        80.2339,
+        13.0294
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1708",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2358,
+          13.0393
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Kodambakkam Zone",
+        "institution_gid": 20104,
+        "category": "URBAN PHC",
+        "phc_name": "T.Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1708,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2358,
+        13.0393,
+        80.2358,
+        13.0393
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1709",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1841,
+          13.0555
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20113,
+        "category": "URBAN PHC",
+        "phc_name": "Kamarajar Salai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1709,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1841,
+        13.0555,
+        80.1841,
+        13.0555
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1710",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1642,
+          13.0308
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20114,
+        "category": "URBAN PHC",
+        "phc_name": "Sakthi Nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1710,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1642,
+        13.0308,
+        80.1642,
+        13.0308
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1711",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1665,
+          13.0631
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20111,
+        "category": "URBAN PHC",
+        "phc_name": "Maduravoyal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1711,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1665,
+        13.0631,
+        80.1665,
+        13.0631
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1712",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.17,
+          13.0369
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20156,
+        "category": "URBAN CHC",
+        "phc_name": "Porur EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1712,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.17,
+        13.0369,
+        80.17,
+        13.0369
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1713",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1739,
+          13.035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20115,
+        "category": "URBAN PHC",
+        "phc_name": "Ramapuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1713,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1739,
+        13.035,
+        80.1739,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1714",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1864,
+          13.0692
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Valasaravakkam Zone",
+        "institution_gid": 20112,
+        "category": "URBAN PHC",
+        "phc_name": "Nerkundram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1714,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1864,
+        13.0692,
+        80.1864,
+        13.0692
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1715",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.167,
+          13.0212
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Alandur Zone",
+        "institution_gid": 20116,
+        "category": "URBAN PHC",
+        "phc_name": "Mugalivakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1715,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.167,
+        13.0212,
+        80.167,
+        13.0212
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1716",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1816,
+          12.9745
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Alandur Zone",
+        "institution_gid": 20120,
+        "category": "URBAN PHC",
+        "phc_name": "Nanganallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1716,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1816,
+        12.9745,
+        80.1816,
+        12.9745
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1717",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1895,
+          12.9879
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Alandur Zone",
+        "institution_gid": 20117,
+        "category": "URBAN PHC",
+        "phc_name": "Pazhavanthangal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1717,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1895,
+        12.9879,
+        80.1895,
+        12.9879
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1718",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2036,
+          12.9942
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Alandur Zone",
+        "institution_gid": 20119,
+        "category": "URBAN PHC",
+        "phc_name": "Adambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1718,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2036,
+        12.9942,
+        80.2036,
+        12.9942
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1719",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2058,
+          13.0179
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20121,
+        "category": "URBAN PHC",
+        "phc_name": "Ekatuthangal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1719,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2058,
+        13.0179,
+        80.2058,
+        13.0179
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1720",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2121,
+          12.9916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20128,
+        "category": "URBAN PHC",
+        "phc_name": "Adambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1720,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2121,
+        12.9916,
+        80.2121,
+        12.9916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1721",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2052,
+          12.9891
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20127,
+        "category": "URBAN PHC",
+        "phc_name": "Sastri nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1721,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2052,
+        12.9891,
+        80.2052,
+        12.9891
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2144,
+          12.9994
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20125,
+        "category": "URBAN PHC",
+        "phc_name": "Maduvankarai Old Siddha Clinic",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1722,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2144,
+        12.9994,
+        80.2144,
+        12.9994
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1723",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2262,
+          13.03
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20122,
+        "category": "URBAN PHC",
+        "phc_name": "Kanammapet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1723,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2262,
+        13.03,
+        80.2262,
+        13.03
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1724",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2299,
+          12.9863
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20129,
+        "category": "URBAN PHC",
+        "phc_name": "Velachery",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1724,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2299,
+        12.9863,
+        80.2299,
+        12.9863
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1725",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2367,
+          12.983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20130,
+        "category": "URBAN PHC",
+        "phc_name": "SRKV",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1725,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2367,
+        12.983,
+        80.2367,
+        12.983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1726",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2402,
+          13.023
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20123,
+        "category": "URBAN PHC",
+        "phc_name": "Kotturpuram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1726,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2402,
+        13.023,
+        80.2402,
+        13.023
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1727",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2636,
+          13.0011
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20126,
+        "category": "URBAN PHC",
+        "phc_name": "Adyar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1727,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2636,
+        13.0011,
+        80.2636,
+        13.0011
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1728",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2569,
+          13.0048
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20159,
+        "category": "URBAN CHC",
+        "phc_name": "Adyar EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1728,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2569,
+        13.0048,
+        80.2569,
+        13.0048
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1729",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2571,
+          12.9848
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20131,
+        "category": "URBAN PHC",
+        "phc_name": "Thiruvanmiyur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1729,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2571,
+        12.9848,
+        80.2571,
+        12.9848
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1730",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2648,
+          13.024
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Adyar Zone",
+        "institution_gid": 20124,
+        "category": "URBAN PHC",
+        "phc_name": "Mandaveli",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1730,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2648,
+        13.024,
+        80.2648,
+        13.024
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1731",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1984,
+          12.9632
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20134,
+        "category": "URBAN PHC",
+        "phc_name": "Madipakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1731,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1984,
+        12.9632,
+        80.1984,
+        12.9632
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1732",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2006,
+          12.9713
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20132,
+        "category": "URBAN PHC",
+        "phc_name": "Puzhuthivakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1732,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2006,
+        12.9713,
+        80.2006,
+        12.9713
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1733",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2041,
+          12.9332
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20135,
+        "category": "URBAN PHC",
+        "phc_name": "Pallikaranai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1733,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2041,
+        12.9332,
+        80.2041,
+        12.9332
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1734",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1966,
+          12.9124
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20136,
+        "category": "URBAN PHC",
+        "phc_name": "Jalladayanpet",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1734,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1966,
+        12.9124,
+        80.1966,
+        12.9124
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1735",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2424,
+          12.9657
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20160,
+        "category": "URBAN CHC",
+        "phc_name": "Perungudi EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1735,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2424,
+        12.9657,
+        80.2424,
+        12.9657
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1736",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2535,
+          12.9646
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Perungudi Zone",
+        "institution_gid": 20133,
+        "category": "URBAN PHC",
+        "phc_name": "Palavakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1736,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2535,
+        12.9646,
+        80.2535,
+        12.9646
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1737",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2105,
+          12.8752
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 20141,
+        "category": "URBAN PHC",
+        "phc_name": "Semmanchery",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1737,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2105,
+        12.8752,
+        80.2105,
+        12.8752
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1738",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2284,
+          12.8921
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 20140,
+        "category": "URBAN PHC",
+        "phc_name": "Shozhinganallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1738,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2284,
+        12.8921,
+        80.2284,
+        12.8921
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1739",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2386,
+          12.931
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 20139,
+        "category": "URBAN PHC",
+        "phc_name": "Kannagi nagar",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1739,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2386,
+        12.931,
+        80.2386,
+        12.931
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1740",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2409,
+          12.9487
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 20138,
+        "category": "URBAN PHC",
+        "phc_name": "Thoraipakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1740,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2409,
+        12.9487,
+        80.2409,
+        12.9487
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1741",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2559,
+          12.9499
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 20137,
+        "category": "URBAN PHC",
+        "phc_name": "Kabaleeshwar Nagar (Neelangarai)",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1741,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2559,
+        12.9499,
+        80.2559,
+        12.9499
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1742",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2384,
+          12.9273
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Chennai",
+        "hud": "Chennai",
+        "block_name": "Sholinganallur Zone",
+        "institution_gid": 0,
+        "category": "URBAN CHC",
+        "phc_name": "Kannagi Nagar EOC",
+        "additional/upgraded": "URBAN CHC",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1742,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2384,
+        12.9273,
+        80.2384,
+        12.9273
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1831",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.996,
+          13.2883
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ellapuram",
+        "institution_gid": 2107,
+        "category": "RURAL PHC",
+        "phc_name": "Enampakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1831,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.996,
+        13.2883,
+        79.996,
+        13.2883
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9745,
+          13.3097
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ellapuram",
+        "institution_gid": 2109,
+        "category": "RURAL PHC",
+        "phc_name": "Latchivakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1832,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9745,
+        13.3097,
+        79.9745,
+        13.3097
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1833",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9763,
+          13.3953
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 2104,
+        "category": "RURAL PHC",
+        "phc_name": "Kannakottai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1833,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9763,
+        13.3953,
+        79.9763,
+        13.3953
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1834",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.859,
+          13.0995
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "institution_gid": 397,
+        "category": "RURAL PHC",
+        "phc_name": "Kadambattur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1834,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.859,
+        13.0995,
+        79.859,
+        13.0995
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1835",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9586,
+          13.056
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "institution_gid": 2119,
+        "category": "RURAL PHC",
+        "phc_name": "Papparambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1835,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9586,
+        13.056,
+        79.9586,
+        13.056
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1836",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8116,
+          13.0353
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "institution_gid": 3168,
+        "category": "RURAL CHC",
+        "phc_name": "Perambakkam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1836,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8116,
+        13.0353,
+        79.8116,
+        13.0353
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1837",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9011,
+          13.0083
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "institution_gid": 2120,
+        "category": "RURAL PHC",
+        "phc_name": "Ulundai_Kadambattur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1837,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9011,
+        13.0083,
+        79.9011,
+        13.0083
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1838",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8294,
+          13.1165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "institution_gid": 2121,
+        "category": "RURAL PHC",
+        "phc_name": "Vidaiyur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1838,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8294,
+        13.1165,
+        79.8294,
+        13.1165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1839",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8869,
+          13.2911
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Poondi",
+        "institution_gid": 3165,
+        "category": "RURAL CHC",
+        "phc_name": "Katchur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1839,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8869,
+        13.2911,
+        79.8869,
+        13.2911
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1840",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8214,
+          13.1535
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Poondi",
+        "institution_gid": 2111,
+        "category": "RURAL PHC",
+        "phc_name": "Pattarai Perumbudur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1840,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8214,
+        13.1535,
+        79.8214,
+        13.1535
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1841",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8761,
+          13.208
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Poondi",
+        "institution_gid": 2112,
+        "category": "RURAL PHC",
+        "phc_name": "Poondi_Poondi",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1841,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.8761,
+        13.208,
+        79.8761,
+        13.208
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1842",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7563,
+          13.2039
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Thiruvelangadu",
+        "institution_gid": 2118,
+        "category": "RURAL PHC",
+        "phc_name": "Kanakammachathram",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1842,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7563,
+        13.2039,
+        79.7563,
+        13.2039
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1843",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7801,
+          13.1316
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Thiruvelangadu",
+        "institution_gid": 11934,
+        "category": "RURAL CHC",
+        "phc_name": "Thiruvelangadu",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1843,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7801,
+        13.1316,
+        79.7801,
+        13.1316
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1844",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9411,
+          13.161
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ikkadu",
+        "institution_gid": 2127,
+        "category": "RURAL PHC",
+        "phc_name": "Kalyanakuppam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1844,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9411,
+        13.161,
+        79.9411,
+        13.161
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1845",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9929,
+          13.1141
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ikkadu",
+        "institution_gid": 2128,
+        "category": "RURAL PHC",
+        "phc_name": "Perumalpattu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1845,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.9929,
+        13.1141,
+        79.9929,
+        13.1141
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1846",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.914,
+          13.1255
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Thiruvallur Mpty",
+        "institution_gid": 11984,
+        "category": "URBAN PHC",
+        "phc_name": "Tiruvallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1846,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.914,
+        13.1255,
+        79.914,
+        13.1255
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1847",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0432,
+          13.3119
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ellapuram",
+        "institution_gid": 3164,
+        "category": "RURAL CHC",
+        "phc_name": "Periapalayam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1847,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0432,
+        13.3119,
+        80.0432,
+        13.3119
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1848",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0662,
+          13.2312
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ellapuram",
+        "institution_gid": 2108,
+        "category": "RURAL PHC",
+        "phc_name": "Guruvoyal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1848,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0662,
+        13.2312,
+        80.0662,
+        13.2312
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1849",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0143,
+          13.2534
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ellapuram",
+        "institution_gid": 2110,
+        "category": "RURAL PHC",
+        "phc_name": "Vengal",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1849,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0143,
+        13.2534,
+        80.0143,
+        13.2534
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1850",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0725,
+          13.5339
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 2103,
+        "category": "RURAL PHC",
+        "phc_name": "Aarambakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1850,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0725,
+        13.5339,
+        80.0725,
+        13.5339
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0598,
+          13.4363
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 3163,
+        "category": "RURAL CHC",
+        "phc_name": "Eguvarpalayam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1851,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0598,
+        13.4363,
+        80.0598,
+        13.4363
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1852",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1398,
+          13.3556
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 2105,
+        "category": "RURAL PHC",
+        "phc_name": "Kavarapettai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1852,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1398,
+        13.3556,
+        80.1398,
+        13.3556
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1853",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0026,
+          13.4478
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 2106,
+        "category": "RURAL PHC",
+        "phc_name": "Madarapakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1853,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0026,
+        13.4478,
+        80.0026,
+        13.4478
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1854",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1435,
+          13.4894
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "institution_gid": 396,
+        "category": "RURAL PHC",
+        "phc_name": "Sunnambukulam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1854,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1435,
+        13.4894,
+        80.1435,
+        13.4894
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1855",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2026,
+          13.4527
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Minjur",
+        "institution_gid": 400,
+        "category": "RURAL PHC",
+        "phc_name": "Devampat",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1855,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2026,
+        13.4527,
+        80.2026,
+        13.4527
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1856",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2935,
+          13.2613
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Minjur",
+        "institution_gid": 2134,
+        "category": "RURAL PHC",
+        "phc_name": "Athipattu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1856,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2935,
+        13.2613,
+        80.2935,
+        13.2613
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1857",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2839,
+          13.3576
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Minjur",
+        "institution_gid": 2135,
+        "category": "RURAL PHC",
+        "phc_name": "Kattur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1857,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2839,
+        13.3576,
+        80.2839,
+        13.3576
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1858",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.215,
+          13.3835
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Minjur",
+        "institution_gid": 2136,
+        "category": "RURAL PHC",
+        "phc_name": "Medhur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1858,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.215,
+        13.3835,
+        80.215,
+        13.3835
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1859",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2122,
+          13.195
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Puzhal",
+        "institution_gid": 399,
+        "category": "RURAL PHC",
+        "phc_name": "Vilangadupakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1859,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2122,
+        13.195,
+        80.2122,
+        13.195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1121,
+          13.2098
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "institution_gid": 2130,
+        "category": "RURAL PHC",
+        "phc_name": "Alamathi",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1860,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1121,
+        13.2098,
+        80.1121,
+        13.2098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1861",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2071,
+          13.2344
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "institution_gid": 3172,
+        "category": "RURAL CHC",
+        "phc_name": "Budur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1861,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2071,
+        13.2344,
+        80.2071,
+        13.2344
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1862",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.173,
+          13.2033
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "institution_gid": 2132,
+        "category": "RURAL PHC",
+        "phc_name": "Padianallur",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1862,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.173,
+        13.2033,
+        80.173,
+        13.2033
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1863",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1485,
+          13.2853
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "institution_gid": 2133,
+        "category": "RURAL PHC",
+        "phc_name": "Panchatti",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1863,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1485,
+        13.2853,
+        80.1485,
+        13.2853
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1864",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0163,
+          13.1589
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ikkadu",
+        "institution_gid": 2129,
+        "category": "RURAL PHC",
+        "phc_name": "Puliyur Ikkadu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1864,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0163,
+        13.1589,
+        80.0163,
+        13.1589
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1865",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0118,
+          13.2177
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Ikkadu",
+        "institution_gid": 3170,
+        "category": "RURAL CHC",
+        "phc_name": "Velliyur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1865,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0118,
+        13.2177,
+        80.0118,
+        13.2177
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1866",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1371,
+          13.0998
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Villivakkam",
+        "institution_gid": 2124,
+        "category": "RURAL PHC",
+        "phc_name": "Ayapakkam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1866,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1371,
+        13.0998,
+        80.1371,
+        13.0998
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1867",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0893,
+          13.1833
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Villivakkam",
+        "institution_gid": 2126,
+        "category": "RURAL PHC",
+        "phc_name": "Morai",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1867,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0893,
+        13.1833,
+        80.0893,
+        13.1833
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1868",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0613,
+          13.1782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Villivakkam",
+        "institution_gid": 2125,
+        "category": "RURAL PHC",
+        "phc_name": "Kathavoor",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1868,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.0613,
+        13.1782,
+        80.0613,
+        13.1782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1869",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1126,
+          13.1615
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Villivakkam",
+        "institution_gid": 1769,
+        "category": "RURAL CHC",
+        "phc_name": "Kollumedu",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1869,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1126,
+        13.1615,
+        80.1126,
+        13.1615
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1870",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2591,
+          13.2769
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Minjur",
+        "institution_gid": 3173,
+        "category": "RURAL CHC",
+        "phc_name": "Minjur",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1870,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.2591,
+        13.2769,
+        80.2591,
+        13.2769
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1871",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1128,
+          13.0708
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Thiruverkadu Mpty",
+        "institution_gid": 11985,
+        "category": "URBAN PHC",
+        "phc_name": "Thiruverkadu",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "URBAN",
+        "object_id": 1871,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.1128,
+        13.0708,
+        80.1128,
+        13.0708
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1872",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.086,
+          13.3356
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "institution_gid": 2131,
+        "category": "RURAL PHC",
+        "phc_name": "Arani",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 1872,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.086,
+        13.3356,
+        80.086,
+        13.3356
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.1873",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.184,
+          13.1872
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Tiruvallur",
+        "hud": "Thiruvallur",
+        "block_name": "Puzhal",
+        "institution_gid": 3171,
+        "category": "RURAL CHC",
+        "phc_name": "Naravarikuppam",
+        "additional/upgraded": "Upgraded",
+        "if_main_phc": 1,
+        "rural/urban": "RURAL",
+        "object_id": 1873,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        80.184,
+        13.1872,
+        80.184,
+        13.1872
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tn_phc.2083",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7337,
+          13.0278
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "Ranipet",
+        "hud": "Ranipet",
+        "block_name": "Arakkonam",
+        "institution_gid": 2180,
+        "category": "RURAL PHC",
+        "phc_name": "Thakkolam",
+        "additional/upgraded": "Additional",
+        "if_main_phc": 0,
+        "rural/urban": "RURAL",
+        "object_id": 2083,
+        "tngis_id": 1,
+        "layer_id": 1541
+      },
+      "bbox": [
+        79.7337,
+        13.0278,
+        79.7337,
+        13.0278
+      ]
+    }
+  ],
+  "totalFeatures": 260,
+  "numberMatched": 260,
+  "numberReturned": 260,
+  "timeStamp": "2026-12-12T10:24:53.552Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7335,
+    12.5913,
+    80.3199,
+    13.5339
+  ]
+}

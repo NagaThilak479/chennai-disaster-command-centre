@@ -1,0 +1,1677 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fire_stations.107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2614,
+          13.0685
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Directorate Tamilnadu Fire And Rescue Services",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 107
+      },
+      "bbox": [
+        80.2614,
+        13.0685,
+        80.2614,
+        13.0685
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2612,
+          13.0687
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Joint Director Northern Region- TNFRS",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 108
+      },
+      "bbox": [
+        80.2612,
+        13.0687,
+        80.2612,
+        13.0687
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1336,
+          12.9436
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "State Training Center Tamilnadu Fire and Rescue Service",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 109
+      },
+      "bbox": [
+        80.1336,
+        12.9436,
+        80.1336,
+        12.9436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1336,
+          12.9437
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Joint Director - STC, TNFRS",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 110
+      },
+      "bbox": [
+        80.1336,
+        12.9437,
+        80.1336,
+        12.9437
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2858,
+          13.0867
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Esplanade Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 111
+      },
+      "bbox": [
+        80.2858,
+        13.0867,
+        80.2858,
+        13.0867
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2963,
+          13.1134
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Royapuram fireÂ  station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 112
+      },
+      "bbox": [
+        80.2963,
+        13.1134,
+        80.2963,
+        13.1134
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2744,
+          13.1024
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Washermanpet Firestation",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 113
+      },
+      "bbox": [
+        80.2744,
+        13.1024,
+        80.2744,
+        13.1024
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2385,
+          13.121
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Sembium Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 114
+      },
+      "bbox": [
+        80.2385,
+        13.121,
+        80.2385,
+        13.121
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2872,
+          13.1223
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Tondairpet Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 115
+      },
+      "bbox": [
+        80.2872,
+        13.1223,
+        80.2872,
+        13.1223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2725,
+          13.1264
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Korukkupet Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 116
+      },
+      "bbox": [
+        80.2725,
+        13.1264,
+        80.2725,
+        13.1264
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2657,
+          13.1229
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Voc Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 117
+      },
+      "bbox": [
+        80.2657,
+        13.1229,
+        80.2657,
+        13.1229
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2862,
+          13.0788
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Secretariat Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 118
+      },
+      "bbox": [
+        80.2862,
+        13.0788,
+        80.2862,
+        13.0788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2555,
+          13.1136
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Vyasarpadi Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 119
+      },
+      "bbox": [
+        80.2555,
+        13.1136,
+        80.2555,
+        13.1136
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2113,
+          13.0352
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ashok nagar fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 120
+      },
+      "bbox": [
+        80.2113,
+        13.0352,
+        80.2113,
+        13.0352
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2127,
+          13.0123
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Guindy Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 121
+      },
+      "bbox": [
+        80.2127,
+        13.0123,
+        80.2127,
+        13.0123
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2778,
+          13.0432
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Mylapore Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 122
+      },
+      "bbox": [
+        80.2778,
+        13.0432,
+        80.2778,
+        13.0432
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2245,
+          13.0066
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Raj Bhavan Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 123
+      },
+      "bbox": [
+        80.2245,
+        13.0066,
+        80.2245,
+        13.0066
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2376,
+          13.0294
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Saidapet, fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 124
+      },
+      "bbox": [
+        80.2376,
+        13.0294,
+        80.2376,
+        13.0294
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2491,
+          13.0475
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Teynampet Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 125
+      },
+      "bbox": [
+        80.2491,
+        13.0475,
+        80.2491,
+        13.0475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2598,
+          12.9853
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thiruvanmiyur Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 126
+      },
+      "bbox": [
+        80.2598,
+        12.9853,
+        80.2598,
+        12.9853
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1337,
+          12.944
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Tambaram Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 127
+      },
+      "bbox": [
+        80.1337,
+        12.944,
+        80.1337,
+        12.944
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2303,
+          13.0358
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "T Nagar firestation",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 128
+      },
+      "bbox": [
+        80.2303,
+        13.0358,
+        80.2303,
+        13.0358
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1925,
+          12.9152
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Medavakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 129
+      },
+      "bbox": [
+        80.1925,
+        12.9152,
+        80.1925,
+        12.9152
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2276,
+          12.9768
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "FIRE SERVICE VELACHERY",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 130
+      },
+      "bbox": [
+        80.2276,
+        12.9768,
+        80.2276,
+        12.9768
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2412,
+          12.9485
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thuraipakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 131
+      },
+      "bbox": [
+        80.2412,
+        12.9485,
+        80.2412,
+        12.9485
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.078
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "District Fire Office- CentralÂ ",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 132
+      },
+      "bbox": [
+        80.2436,
+        13.078,
+        80.2436,
+        13.078
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2628,
+          13.0858
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Vepery fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 133
+      },
+      "bbox": [
+        80.2628,
+        13.0858,
+        80.2628,
+        13.0858
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2617,
+          13.0686
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Egmore fire and rescue station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 134
+      },
+      "bbox": [
+        80.2617,
+        13.0686,
+        80.2617,
+        13.0686
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2731,
+          13.0674
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Triplicane Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 135
+      },
+      "bbox": [
+        80.2731,
+        13.0674,
+        80.2731,
+        13.0674
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1951,
+          13.0694
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Koyambedu fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 136
+      },
+      "bbox": [
+        80.1951,
+        13.0694,
+        80.1951,
+        13.0694
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1874,
+          13.0854
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "JJ Nagar Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 137
+      },
+      "bbox": [
+        80.1874,
+        13.0854,
+        80.1874,
+        13.0854
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2,
+          13.106
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Villivakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 138
+      },
+      "bbox": [
+        80.2,
+        13.106,
+        80.2,
+        13.106
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1552,
+          13.0608
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Maduravoyal Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 139
+      },
+      "bbox": [
+        80.1552,
+        13.0608,
+        80.1552,
+        13.0608
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1737,
+          13.0349
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Virugambakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 140
+      },
+      "bbox": [
+        80.1737,
+        13.0349,
+        80.1737,
+        13.0349
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2866,
+          13.0594
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Marina fire station , marine rescue force",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 141
+      },
+      "bbox": [
+        80.2866,
+        13.0594,
+        80.2866,
+        13.0594
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2205,
+          13.0829
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Anna Nagar Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 142
+      },
+      "bbox": [
+        80.2205,
+        13.0829,
+        80.2205,
+        13.0829
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1643,
+          13.0954
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "District Fire Office- Suburban",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 143
+      },
+      "bbox": [
+        80.1643,
+        13.0954,
+        80.1643,
+        13.0954
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1643,
+          13.0954
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ambattur Estate Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 144
+      },
+      "bbox": [
+        80.1643,
+        13.0954,
+        80.1643,
+        13.0954
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1064,
+          13.1113
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Avadi Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 145
+      },
+      "bbox": [
+        80.1064,
+        13.1113,
+        80.1064,
+        13.1113
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3272,
+          13.2513
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Athipattu state 1 Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 146
+      },
+      "bbox": [
+        80.3272,
+        13.2513,
+        80.3272,
+        13.2513
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2642,
+          13.1625
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Manali Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 147
+      },
+      "bbox": [
+        80.2642,
+        13.1625,
+        80.2642,
+        13.1625
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3115,
+          13.1968
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ennore Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 148
+      },
+      "bbox": [
+        80.3115,
+        13.1968,
+        80.3115,
+        13.1968
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3114,
+          13.1993
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ennore fire station (TNFRS)",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 149
+      },
+      "bbox": [
+        80.3114,
+        13.1993,
+        80.3114,
+        13.1993
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3046,
+          13.1563
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Tiruvottiyur Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 150
+      },
+      "bbox": [
+        80.3046,
+        13.1563,
+        80.3046,
+        13.1563
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.116,
+          13.0452
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ponnmalli fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 151
+      },
+      "bbox": [
+        80.116,
+        13.0452,
+        80.116,
+        13.0452
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1867,
+          13.1963
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Redhills fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 152
+      },
+      "bbox": [
+        80.1867,
+        13.1963,
+        80.1867,
+        13.1963
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3316,
+          13.2575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Athipattu stage 2 fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 153
+      },
+      "bbox": [
+        80.3316,
+        13.2575,
+        80.3316,
+        13.2575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2412,
+          13.155
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Madhavaram fire stationÂ ",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 154
+      },
+      "bbox": [
+        80.2412,
+        13.155,
+        80.2412,
+        13.155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.915,
+          13.1209
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "District Fire Office-Thiruvallur",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 155
+      },
+      "bbox": [
+        79.915,
+        13.1209,
+        79.915,
+        13.1209
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9077,
+          13.1379
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thiruvallur Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 156
+      },
+      "bbox": [
+        79.9077,
+        13.1379,
+        79.9077,
+        13.1379
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1352,
+          13.4155
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Gummidipundi fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 157
+      },
+      "bbox": [
+        80.1352,
+        13.4155,
+        80.1352,
+        13.4155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1112,
+          13.4114
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Gummidipoondi sipcotÂ  FIRE STATION",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 158
+      },
+      "bbox": [
+        80.1112,
+        13.4114,
+        80.1112,
+        13.4114
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8159,
+          13.0396
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Perambakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 160
+      },
+      "bbox": [
+        79.8159,
+        13.0396,
+        79.8159,
+        13.0396
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1977,
+          13.3471
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Ponneri Fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 161
+      },
+      "bbox": [
+        80.1977,
+        13.3471,
+        80.1977,
+        13.3471
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9657,
+          13.1184
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thirur Fire stationÂ ",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 162
+      },
+      "bbox": [
+        79.9657,
+        13.1184,
+        79.9657,
+        13.1184
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9899,
+          13.3732
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thervoykandigai Fire StationÂ ",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 164
+      },
+      "bbox": [
+        79.9899,
+        13.3732,
+        79.9899,
+        13.3732
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9599,
+          12.9755
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Fire Station, Sriperumbudur",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 166
+      },
+      "bbox": [
+        79.9599,
+        12.9755,
+        79.9599,
+        12.9755
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7864,
+          12.6128
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Uthiramerur Fire Control Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 167
+      },
+      "bbox": [
+        79.7864,
+        12.6128,
+        79.7864,
+        12.6128
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.996,
+          13.0038
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Irungattukottai Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 168
+      },
+      "bbox": [
+        79.996,
+        13.0038,
+        79.996,
+        13.0038
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9773,
+          12.6728
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Chengalpattu Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 169
+      },
+      "bbox": [
+        79.9773,
+        12.6728,
+        79.9773,
+        12.6728
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9806,
+          12.6869
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "District Fire Office- Chengalpattu",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 170
+      },
+      "bbox": [
+        79.9806,
+        12.6869,
+        79.9806,
+        12.6869
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0019,
+          12.7296
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Mahindra World City Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 173
+      },
+      "bbox": [
+        80.0019,
+        12.7296,
+        80.0019,
+        12.7296
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0297,
+          12.79
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Maraimalai Nagar Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 174
+      },
+      "bbox": [
+        80.0297,
+        12.79,
+        80.0297,
+        12.79
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2223,
+          12.8308
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Siruseri SIPCOT Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 175
+      },
+      "bbox": [
+        80.2223,
+        12.8308,
+        80.2223,
+        12.8308
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1945,
+          12.6278
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Mamallapuram fire and rescue station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 176
+      },
+      "bbox": [
+        80.1945,
+        12.6278,
+        80.1945,
+        12.6278
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0749,
+          12.5907
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Thirukazhukundram Fire StationÂ ",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 178
+      },
+      "bbox": [
+        80.0749,
+        12.5907,
+        80.0749,
+        12.5907
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.207",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2192,
+          13.1171
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "kolathur fire station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 207
+      },
+      "bbox": [
+        80.2192,
+        13.1171,
+        80.2192,
+        13.1171
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.208",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1929,
+          12.739
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Kalavakkam Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 208
+      },
+      "bbox": [
+        80.1929,
+        12.739,
+        80.1929,
+        12.739
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "fire_stations.213",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2437,
+          13.078
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "name": "Kilpauk Fire Station",
+        "layer_id": 1097,
+        "tngis_id": 0,
+        "object_id": 213
+      },
+      "bbox": [
+        80.2437,
+        13.078,
+        80.2437,
+        13.078
+      ]
+    }
+  ],
+  "totalFeatures": 69,
+  "numberMatched": 69,
+  "numberReturned": 69,
+  "timeStamp": "2026-12-12T10:24:55.451Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7864,
+    12.5907,
+    80.3316,
+    13.4155
+  ]
+}

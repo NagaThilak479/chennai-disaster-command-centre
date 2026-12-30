@@ -1,0 +1,4321 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_462d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2481,
+          13.0451
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 1,
+        "name": "AG-DMS (C1)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 1
+      },
+      "bbox": [
+        80.2481,
+        13.0451,
+        80.2481,
+        13.0451
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_463b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1641,
+          12.9808
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 2,
+        "name": "AIRPORT METRO (C1)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 2
+      },
+      "bbox": [
+        80.1641,
+        12.9808,
+        80.1641,
+        12.9808
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4647",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1762,
+          12.9876
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 3,
+        "name": "MEENAMBAKKAM METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 3
+      },
+      "bbox": [
+        80.1762,
+        12.9876,
+        80.1762,
+        12.9876
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_464a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1939,
+          12.9998
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 4,
+        "name": "OTA (NANGANALLUR ROAD)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 4
+      },
+      "bbox": [
+        80.1939,
+        12.9998,
+        80.1939,
+        12.9998
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4652",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2015,
+          13.0043
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 5,
+        "name": "ALANDUR (C1&C2) INTERCHANGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 5
+      },
+      "bbox": [
+        80.2015,
+        13.0043,
+        80.2015,
+        13.0043
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4656",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2131,
+          13.0093
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 6,
+        "name": "GUINDY",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 6
+      },
+      "bbox": [
+        80.2131,
+        13.0093,
+        80.2131,
+        13.0093
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_465d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2239,
+          13.0145
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 7,
+        "name": "LITTLE MOUNT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 7
+      },
+      "bbox": [
+        80.2239,
+        13.0145,
+        80.2239,
+        13.0145
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4660",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2283,
+          13.0236
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 8,
+        "name": "SAIDAPET METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 8
+      },
+      "bbox": [
+        80.2283,
+        13.0236,
+        80.2283,
+        13.0236
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4667",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2411,
+          13.0315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 9,
+        "name": "NANDANAM METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 9
+      },
+      "bbox": [
+        80.2411,
+        13.0315,
+        80.2411,
+        13.0315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_466c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2465,
+          13.037
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 10,
+        "name": "TENAMPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 10
+      },
+      "bbox": [
+        80.2465,
+        13.037,
+        80.2465,
+        13.037
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4673",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2586,
+          13.0583
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 11,
+        "name": "THOUSAND LIGHT (C1)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 11
+      },
+      "bbox": [
+        80.2586,
+        13.0583,
+        80.2586,
+        13.0583
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4678",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.266,
+          13.0645
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 12,
+        "name": "LIC",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 12
+      },
+      "bbox": [
+        80.266,
+        13.0645,
+        80.266,
+        13.0645
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_467e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2729,
+          13.0695
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 13,
+        "name": "GOVT. ESTATE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 13
+      },
+      "bbox": [
+        80.2729,
+        13.0695,
+        80.2729,
+        13.0695
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4681",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.274,
+          13.0815
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 14,
+        "name": "CENTRAL METRO (INTER CHANGE C1 & C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 14
+      },
+      "bbox": [
+        80.274,
+        13.0815,
+        80.274,
+        13.0815
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_468a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2851,
+          13.0873
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 15,
+        "name": "HIGHCOURT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 15
+      },
+      "bbox": [
+        80.2851,
+        13.0873,
+        80.2851,
+        13.0873
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_468d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2862,
+          13.0954
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 16,
+        "name": "MANNADI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 16
+      },
+      "bbox": [
+        80.2862,
+        13.0954,
+        80.2862,
+        13.0954
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4696",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.281,
+          13.1077
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 17,
+        "name": "WASHERMENPET METRO ( C1 & 1 EXTN)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 17
+      },
+      "bbox": [
+        80.281,
+        13.1077,
+        80.281,
+        13.1077
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_469a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2849,
+          13.1162
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 18,
+        "name": "SIR THEYAGARAYA COLLEGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 18
+      },
+      "bbox": [
+        80.2849,
+        13.1162,
+        80.2849,
+        13.1162
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2885,
+          13.1241
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 19,
+        "name": "KORUKKUPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 19
+      },
+      "bbox": [
+        80.2885,
+        13.1241,
+        80.2885,
+        13.1241
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46a9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2929,
+          13.1343
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 20,
+        "name": "TONDIARPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 20
+      },
+      "bbox": [
+        80.2929,
+        13.1343,
+        80.2929,
+        13.1343
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46af",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2963,
+          13.1432
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 21,
+        "name": "TOLL GATE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 21
+      },
+      "bbox": [
+        80.2963,
+        13.1432,
+        80.2963,
+        13.1432
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46b5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2995,
+          13.1509
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 22,
+        "name": "THANGAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 22
+      },
+      "bbox": [
+        80.2995,
+        13.1509,
+        80.2995,
+        13.1509
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46b8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3024,
+          13.1598
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 23,
+        "name": "GOWRI ASHRAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 23
+      },
+      "bbox": [
+        80.3024,
+        13.1598,
+        80.3024,
+        13.1598
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46bf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3053,
+          13.1719
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 24,
+        "name": "THIRUVOTTIYUR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 24
+      },
+      "bbox": [
+        80.3053,
+        13.1719,
+        80.3053,
+        13.1719
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46c3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3074,
+          13.1793
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 25,
+        "name": "WIMCO NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 25
+      },
+      "bbox": [
+        80.3074,
+        13.1793,
+        80.3074,
+        13.1793
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46c8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3094,
+          13.1809
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 26,
+        "name": "WIMCO NAGAR DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 26
+      },
+      "bbox": [
+        80.3094,
+        13.1809,
+        80.3094,
+        13.1809
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2121,
+          13.0507
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 27,
+        "name": "VADAPALANI (C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 27
+      },
+      "bbox": [
+        80.2121,
+        13.0507,
+        80.2121,
+        13.0507
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46d6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2327,
+          13.0752
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 28,
+        "name": "PACHAYAPPAS'S COLLEGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 28
+      },
+      "bbox": [
+        80.2327,
+        13.0752,
+        80.2327,
+        13.0752
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46db",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2251,
+          13.0787
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 29,
+        "name": "SHENOY NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 29
+      },
+      "bbox": [
+        80.2251,
+        13.0787,
+        80.2251,
+        13.0787
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46e1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2188,
+          13.0845
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 30,
+        "name": "ANNA NAGAR EAST",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 30
+      },
+      "bbox": [
+        80.2188,
+        13.0845,
+        80.2188,
+        13.0845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2091,
+          13.0849
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 31,
+        "name": "ANNA NAGAR TOWER",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 31
+      },
+      "bbox": [
+        80.2091,
+        13.0849,
+        80.2091,
+        13.0849
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2035,
+          13.0851
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 32,
+        "name": "THIRUMANGALAM (C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 32
+      },
+      "bbox": [
+        80.2035,
+        13.0851,
+        80.2035,
+        13.0851
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46f4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1914,
+          13.071
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 33,
+        "name": "KOYAMBEDU DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 33
+      },
+      "bbox": [
+        80.1914,
+        13.071,
+        80.1914,
+        13.071
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_46fa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2609,
+          13.079
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 34,
+        "name": "EGMORE METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 34
+      },
+      "bbox": [
+        80.2609,
+        13.079,
+        80.2609,
+        13.079
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4700",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2503,
+          13.0785
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 35,
+        "name": "NEHRU PARK",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 35
+      },
+      "bbox": [
+        80.2503,
+        13.0785,
+        80.2503,
+        13.0785
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4704",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2426,
+          13.0775
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 36,
+        "name": "KMC (C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 36
+      },
+      "bbox": [
+        80.2426,
+        13.0775,
+        80.2426,
+        13.0775
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_470b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2052,
+          13.0165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 37,
+        "name": "EKKATTUTHANGAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 37
+      },
+      "bbox": [
+        80.2052,
+        13.0165,
+        80.2052,
+        13.0165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4710",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2111,
+          13.0354
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 38,
+        "name": "ASHOK NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 38
+      },
+      "bbox": [
+        80.2111,
+        13.0354,
+        80.2111,
+        13.0354
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4717",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2117,
+          13.062
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 39,
+        "name": "ARUMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 39
+      },
+      "bbox": [
+        80.2117,
+        13.062,
+        80.2117,
+        13.062
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2038,
+          13.0686
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 40,
+        "name": "CMBT (C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 40
+      },
+      "bbox": [
+        80.2038,
+        13.0686,
+        80.2038,
+        13.0686
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_472a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1949,
+          13.0735
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 41,
+        "name": "KOYAMBEDU",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 41
+      },
+      "bbox": [
+        80.1949,
+        13.0735,
+        80.1949,
+        13.0735
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_472e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1974,
+          12.9946
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 42,
+        "name": "ST.THOMAS MOUNT  (C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 42
+      },
+      "bbox": [
+        80.1974,
+        12.9946,
+        80.1974,
+        12.9946
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4734",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2015,
+          13.0043
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 43,
+        "name": "ALANDUR (C1&C2) INTERCHANGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 43
+      },
+      "bbox": [
+        80.2015,
+        13.0043,
+        80.2015,
+        13.0043
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_473b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.274,
+          13.0815
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 44,
+        "name": "CENTRAL METRO (INTER CHANGE C1 & C2)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 44
+      },
+      "bbox": [
+        80.274,
+        13.0815,
+        80.274,
+        13.0815
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4741",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1987,
+          13.0804
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 45,
+        "name": "KENDRIYA VIDHYALAYA",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 45
+      },
+      "bbox": [
+        80.1987,
+        13.0804,
+        80.1987,
+        13.0804
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4746",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2677,
+          13.0368
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 46,
+        "name": "THIRUMAYILAI METRO (C3 & C4)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 46
+      },
+      "bbox": [
+        80.2677,
+        13.0368,
+        80.2677,
+        13.0368
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_474b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2233,
+          12.8201
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 47,
+        "name": "SIRUSERI DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 47
+      },
+      "bbox": [
+        80.2233,
+        12.8201,
+        80.2233,
+        12.8201
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4752",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2194,
+          12.8228
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 48,
+        "name": "SIPCOT 2",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 48
+      },
+      "bbox": [
+        80.2194,
+        12.8228,
+        80.2194,
+        12.8228
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4758",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2214,
+          12.831
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 49,
+        "name": "SIPCOT 1",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 49
+      },
+      "bbox": [
+        80.2214,
+        12.831,
+        80.2214,
+        12.831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_475c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2286,
+          12.8342
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 50,
+        "name": "SIRUSERI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 50
+      },
+      "bbox": [
+        80.2286,
+        12.8342,
+        80.2286,
+        12.8342
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4763",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2266,
+          12.8439
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 51,
+        "name": "NAVALLUR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 51
+      },
+      "bbox": [
+        80.2266,
+        12.8439,
+        80.2266,
+        12.8439
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4767",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2266,
+          12.8506
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 52,
+        "name": "GANDHI NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 52
+      },
+      "bbox": [
+        80.2266,
+        12.8506,
+        80.2266,
+        12.8506
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_476d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2265,
+          12.861
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 53,
+        "name": "SEMMANCHERI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 53
+      },
+      "bbox": [
+        80.2265,
+        12.861,
+        80.2265,
+        12.861
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4772",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2263,
+          12.8681
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 54,
+        "name": "ST JOSEPH'S COLLEGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 54
+      },
+      "bbox": [
+        80.2263,
+        12.8681,
+        80.2263,
+        12.8681
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_477a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2269,
+          12.8756
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 55,
+        "name": "SATHYABAMA UNIVERSITY",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 55
+      },
+      "bbox": [
+        80.2269,
+        12.8756,
+        80.2269,
+        12.8756
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4780",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2266,
+          12.8835
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 56,
+        "name": "SRI PONNIAMMAN TEMPLE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 56
+      },
+      "bbox": [
+        80.2266,
+        12.8835,
+        80.2266,
+        12.8835
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4785",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2273,
+          12.8907
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 57,
+        "name": "SHOLINGANALLUR LAKE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 57
+      },
+      "bbox": [
+        80.2273,
+        12.8907,
+        80.2273,
+        12.8907
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_478c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2666,
+          13.0457
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 58,
+        "name": "RADHAKRISHNAN SALAI JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 58
+      },
+      "bbox": [
+        80.2666,
+        13.0457,
+        80.2666,
+        13.0457
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4790",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2643,
+          13.0547
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 59,
+        "name": "ROYAPETTAH GOVT HOSPITAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 59
+      },
+      "bbox": [
+        80.2643,
+        13.0547,
+        80.2643,
+        13.0547
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4797",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2575,
+          13.0565
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 60,
+        "name": "THOUSAND LIGHT EAST (C3)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 60
+      },
+      "bbox": [
+        80.2575,
+        13.0565,
+        80.2575,
+        13.0565
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_479c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2497,
+          13.0859
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 61,
+        "name": "PURASAIWAKKAM HIGH ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 61
+      },
+      "bbox": [
+        80.2497,
+        13.0859,
+        80.2497,
+        13.0859
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47a2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2444,
+          13.084
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 62,
+        "name": "KELLYS",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 62
+      },
+      "bbox": [
+        80.2444,
+        13.084,
+        80.2444,
+        13.084
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.0654
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 63,
+        "name": "STERLING ROAD JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 63
+      },
+      "bbox": [
+        80.2436,
+        13.0654,
+        80.2436,
+        13.0654
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47ad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2444,
+          13.0787
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 64,
+        "name": "KMC (C3)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 64
+      },
+      "bbox": [
+        80.2444,
+        13.0787,
+        80.2444,
+        13.0787
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47b3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2415,
+          13.0727
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 65,
+        "name": "CHETPET METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 65
+      },
+      "bbox": [
+        80.2415,
+        13.0727,
+        80.2415,
+        13.0727
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47b8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2473,
+          13.0607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 66,
+        "name": "NUNGAMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 66
+      },
+      "bbox": [
+        80.2473,
+        13.0607,
+        80.2473,
+        13.0607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47be",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2498,
+          13.0977
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 67,
+        "name": "OTTERI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 67
+      },
+      "bbox": [
+        80.2498,
+        13.0977,
+        80.2498,
+        13.0977
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47c3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2561,
+          13.0976
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 68,
+        "name": "PATTALAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 68
+      },
+      "bbox": [
+        80.2561,
+        13.0976,
+        80.2561,
+        13.0976
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47c9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2278,
+          12.8999
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 69,
+        "name": "SHOLINGANALLUR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 69
+      },
+      "bbox": [
+        80.2278,
+        12.8999,
+        80.2278,
+        12.8999
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47cf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2286,
+          12.9092
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 70,
+        "name": "OKKIYAM THORAIPAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 70
+      },
+      "bbox": [
+        80.2286,
+        12.9092,
+        80.2286,
+        12.9092
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47d3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2298,
+          12.9176
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 71,
+        "name": "KARAPAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 71
+      },
+      "bbox": [
+        80.2298,
+        12.9176,
+        80.2298,
+        12.9176
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47da",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2309,
+          12.9255
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 72,
+        "name": "OKKIYAMPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 72
+      },
+      "bbox": [
+        80.2309,
+        12.9255,
+        80.2309,
+        12.9255
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47e2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2325,
+          12.9328
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 73,
+        "name": "PTC COLONY",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 73
+      },
+      "bbox": [
+        80.2325,
+        12.9328,
+        80.2325,
+        12.9328
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47e6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2361,
+          12.941
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 74,
+        "name": "METTUKUPPAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 74
+      },
+      "bbox": [
+        80.2361,
+        12.941,
+        80.2361,
+        12.941
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47ec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2403,
+          12.9479
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 75,
+        "name": "THORAIPAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 75
+      },
+      "bbox": [
+        80.2403,
+        12.9479,
+        80.2403,
+        12.9479
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47f0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2425,
+          12.9538
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 76,
+        "name": "PERUNGUDI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 76
+      },
+      "bbox": [
+        80.2425,
+        12.9538,
+        80.2425,
+        12.9538
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.247,
+          12.9642
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 77,
+        "name": "KANDANCHAVADI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 77
+      },
+      "bbox": [
+        80.247,
+        12.9642,
+        80.247,
+        12.9642
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_47fc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2498,
+          12.9716
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 78,
+        "name": "NEHRU NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 78
+      },
+      "bbox": [
+        80.2498,
+        12.9716,
+        80.2498,
+        12.9716
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4800",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2526,
+          12.9816
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 79,
+        "name": "THARAMANI LINK ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 79
+      },
+      "bbox": [
+        80.2526,
+        12.9816,
+        80.2526,
+        12.9816
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4806",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2509,
+          12.9898
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 80,
+        "name": "THIRUVANMIYUR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 80
+      },
+      "bbox": [
+        80.2509,
+        12.9898,
+        80.2509,
+        12.9898
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_480f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2565,
+          13.0015
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 81,
+        "name": "ADYAR DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 81
+      },
+      "bbox": [
+        80.2565,
+        13.0015,
+        80.2565,
+        13.0015
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4814",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2588,
+          13.008
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 82,
+        "name": "ADYAR JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 82
+      },
+      "bbox": [
+        80.2588,
+        13.008,
+        80.2588,
+        13.008
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_481a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2623,
+          13.0195
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 83,
+        "name": "GREENWAYS ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 83
+      },
+      "bbox": [
+        80.2623,
+        13.0195,
+        80.2623,
+        13.0195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2661,
+          13.0267
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 84,
+        "name": "MANDAIVELI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 84
+      },
+      "bbox": [
+        80.2661,
+        13.0267,
+        80.2661,
+        13.0267
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4825",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2554,
+          13.086
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 85,
+        "name": "DOVETON JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 85
+      },
+      "bbox": [
+        80.2554,
+        13.086,
+        80.2554,
+        13.086
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_482b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2588,
+          13.0919
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 86,
+        "name": "PERAMBUR BARRACKS ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 86
+      },
+      "bbox": [
+        80.2588,
+        13.0919,
+        80.2588,
+        13.0919
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4830",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2427,
+          13.0996
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 87,
+        "name": "AYANAVARAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 87
+      },
+      "bbox": [
+        80.2427,
+        13.0996,
+        80.2427,
+        13.0996
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4834",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2441,
+          13.1085
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 88,
+        "name": "PERAMBUR METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 88
+      },
+      "bbox": [
+        80.2441,
+        13.1085,
+        80.2441,
+        13.1085
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_483c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2446,
+          13.1175
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 89,
+        "name": "PERAMBUR MARKET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 89
+      },
+      "bbox": [
+        80.2446,
+        13.1175,
+        80.2446,
+        13.1175
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_483f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2424,
+          13.1224
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 90,
+        "name": "SEMBIYAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 90
+      },
+      "bbox": [
+        80.2424,
+        13.1224,
+        80.2424,
+        13.1224
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4846",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2414,
+          13.1284
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 91,
+        "name": "MOOLAKADAI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 91
+      },
+      "bbox": [
+        80.2414,
+        13.1284,
+        80.2414,
+        13.1284
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_484c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2381,
+          13.1369
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 92,
+        "name": "MURARI HOSPITAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 92
+      },
+      "bbox": [
+        80.2381,
+        13.1369,
+        80.2381,
+        13.1369
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4850",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.237,
+          13.1429
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 93,
+        "name": "THAPALPETTI (C3)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 93
+      },
+      "bbox": [
+        80.237,
+        13.1429,
+        80.237,
+        13.1429
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4856",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2416,
+          13.1499
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 94,
+        "name": "MADHAVARAM MILK COLONY (C3 & C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 94
+      },
+      "bbox": [
+        80.2416,
+        13.1499,
+        80.2416,
+        13.1499
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_485a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2509,
+          13.0535
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 95,
+        "name": "GEMINI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 95
+      },
+      "bbox": [
+        80.2509,
+        13.0535,
+        80.2509,
+        13.0535
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4860",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2528,
+          12.9952
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 96,
+        "name": "INDIRA NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 96
+      },
+      "bbox": [
+        80.2528,
+        12.9952,
+        80.2528,
+        12.9952
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4868",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2677,
+          13.0368
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 97,
+        "name": "THIRUMAYILAI METRO (C3 & C4)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 97
+      },
+      "bbox": [
+        80.2677,
+        13.0368,
+        80.2677,
+        13.0368
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_486c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.26,
+          13.038
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 98,
+        "name": "ALWARPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 98
+      },
+      "bbox": [
+        80.26,
+        13.038,
+        80.26,
+        13.038
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4873",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2543,
+          13.0349
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 99,
+        "name": "BHARATHIDASAN ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 99
+      },
+      "bbox": [
+        80.2543,
+        13.0349,
+        80.2543,
+        13.0349
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4878",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2393,
+          13.0319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 100,
+        "name": "NANDANAM(UG) (C4)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 100
+      },
+      "bbox": [
+        80.2393,
+        13.0319,
+        80.2393,
+        13.0319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_487e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2479,
+          13.0293
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 101,
+        "name": "ADYAR GATE JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 101
+      },
+      "bbox": [
+        80.2479,
+        13.0293,
+        80.2479,
+        13.0293
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4884",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2734,
+          13.0343
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 102,
+        "name": "KUTCHERY ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 102
+      },
+      "bbox": [
+        80.2734,
+        13.0343,
+        80.2734,
+        13.0343
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_488a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.28,
+          13.0364
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 103,
+        "name": "FORESHORE ESTATE ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 103
+      },
+      "bbox": [
+        80.28,
+        13.0364,
+        80.28,
+        13.0364
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4890",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2802,
+          13.0458
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 104,
+        "name": "LIGHTHOUSE   (CORRIDOR 4)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 104
+      },
+      "bbox": [
+        80.2802,
+        13.0458,
+        80.2802,
+        13.0458
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4896",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2176,
+          13.0516
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 105,
+        "name": "POWER HOUSE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 105
+      },
+      "bbox": [
+        80.2176,
+        13.0516,
+        80.2176,
+        13.0516
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_489b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2269,
+          13.0539
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 106,
+        "name": "MEENAKSHI COLLEGE",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 106
+      },
+      "bbox": [
+        80.2269,
+        13.0539,
+        80.2269,
+        13.0539
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48a1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2308,
+          13.0499
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 107,
+        "name": "KODAMBAKKAM METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 107
+      },
+      "bbox": [
+        80.2308,
+        13.0499,
+        80.2308,
+        13.0499
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48aa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2333,
+          13.0415
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 108,
+        "name": "PANAGAL PARK",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 108
+      },
+      "bbox": [
+        80.2333,
+        13.0415,
+        80.2333,
+        13.0415
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48af",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2362,
+          13.0366
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 109,
+        "name": "NATESAN PARK",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 109
+      },
+      "bbox": [
+        80.2362,
+        13.0366,
+        80.2362,
+        13.0366
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48b6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1964,
+          13.0474
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 110,
+        "name": "AVICHI SCHOOL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 110
+      },
+      "bbox": [
+        80.1964,
+        13.0474,
+        80.1964,
+        13.0474
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48ba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2049,
+          13.0483
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 111,
+        "name": "SALIGRAMAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 111
+      },
+      "bbox": [
+        80.2049,
+        13.0483,
+        80.2049,
+        13.0483
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48bf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1804,
+          13.0423
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 112,
+        "name": "VALASARAVAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 112
+      },
+      "bbox": [
+        80.1804,
+        13.0423,
+        80.1804,
+        13.0423
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48c5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1878,
+          13.046
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 113,
+        "name": "ALWARTIRUNAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 113
+      },
+      "bbox": [
+        80.1878,
+        13.046,
+        80.1878,
+        13.046
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48ca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1705,
+          13.0398
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 114,
+        "name": "KARABAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 114
+      },
+      "bbox": [
+        80.1705,
+        13.0398,
+        80.1705,
+        13.0398
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48d0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0852,
+          13.0484
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 115,
+        "name": "POONAMALLEE BYPASS",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 115
+      },
+      "bbox": [
+        80.0852,
+        13.0484,
+        80.0852,
+        13.0484
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0946,
+          13.0509
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 116,
+        "name": "POONAMALLEE BUS TERMINUS",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 116
+      },
+      "bbox": [
+        80.0946,
+        13.0509,
+        80.0946,
+        13.0509
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48de",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1025,
+          13.0498
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 117,
+        "name": "MULLAITHOTTAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 117
+      },
+      "bbox": [
+        80.1025,
+        13.0498,
+        80.1025,
+        13.0498
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48e3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1106,
+          13.0468
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 118,
+        "name": "KARYANCHAVADI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 118
+      },
+      "bbox": [
+        80.1106,
+        13.0468,
+        80.1106,
+        13.0468
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48e9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1183,
+          13.0449
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 119,
+        "name": "KUMANANCHAVADI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 119
+      },
+      "bbox": [
+        80.1183,
+        13.0449,
+        80.1183,
+        13.0449
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48f0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1252,
+          13.0421
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 120,
+        "name": "KATTUPAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 120
+      },
+      "bbox": [
+        80.1252,
+        13.0421,
+        80.1252,
+        13.0421
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48f4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1347,
+          13.0383
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 121,
+        "name": "IYAPPANTHANGAL BUS DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 121
+      },
+      "bbox": [
+        80.1347,
+        13.0383,
+        80.1347,
+        13.0383
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1416,
+          13.0369
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 122,
+        "name": "RAMCHANDRA HOSPITAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 122
+      },
+      "bbox": [
+        80.1416,
+        13.0369,
+        80.1416,
+        13.0369
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_48fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1502,
+          13.0362
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 123,
+        "name": "CHENNAI BYPASS CROSSING",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 123
+      },
+      "bbox": [
+        80.1502,
+        13.0362,
+        80.1502,
+        13.0362
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4906",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1569,
+          13.0361
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 124,
+        "name": "PORUR JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 124
+      },
+      "bbox": [
+        80.1569,
+        13.0361,
+        80.1569,
+        13.0361
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_490c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1639,
+          13.0382
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 125,
+        "name": "ALAPAKKAM JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 125
+      },
+      "bbox": [
+        80.1639,
+        13.0382,
+        80.1639,
+        13.0382
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4910",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2107,
+          13.0497
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 126,
+        "name": "VADAPALANI (C4)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 126
+      },
+      "bbox": [
+        80.2107,
+        13.0497,
+        80.2107,
+        13.0497
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1921,
+          13.0512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 127,
+        "name": "ELANGO NAGAR BUS STOP",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 127
+      },
+      "bbox": [
+        80.1921,
+        13.0512,
+        80.1921,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_491d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1949,
+          13.0587
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 128,
+        "name": "SAI NAGAR BUS STOP",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 128
+      },
+      "bbox": [
+        80.1949,
+        13.0587,
+        80.1949,
+        13.0587
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4921",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1982,
+          13.065
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 129,
+        "name": "KOYAMBEDU MARKET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 129
+      },
+      "bbox": [
+        80.1982,
+        13.065,
+        80.1982,
+        13.065
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4928",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1804,
+          13.0423
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 130,
+        "name": "VALASARAVAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 130
+      },
+      "bbox": [
+        80.1804,
+        13.0423,
+        80.1804,
+        13.0423
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_492d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1878,
+          13.046
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 131,
+        "name": "ALWARTIRUNAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 131
+      },
+      "bbox": [
+        80.1878,
+        13.046,
+        80.1878,
+        13.046
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4935",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1705,
+          13.0398
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 132,
+        "name": "KARABAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 132
+      },
+      "bbox": [
+        80.1705,
+        13.0398,
+        80.1705,
+        13.0398
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4939",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1569,
+          13.0361
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 133,
+        "name": "PORUR JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 133
+      },
+      "bbox": [
+        80.1569,
+        13.0361,
+        80.1569,
+        13.0361
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4942",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1639,
+          13.0382
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 134,
+        "name": "ALAPAKKAM JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 134
+      },
+      "bbox": [
+        80.1639,
+        13.0382,
+        80.1639,
+        13.0382
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_494a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2016,
+          13.0038
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 135,
+        "name": "ALANDUR (C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 135
+      },
+      "bbox": [
+        80.2016,
+        13.0038,
+        80.2016,
+        13.0038
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_494e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1981,
+          13.0087
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 136,
+        "name": "BUTT ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 136
+      },
+      "bbox": [
+        80.1981,
+        13.0087,
+        80.1981,
+        13.0087
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4956",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1913,
+          13.0157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 137,
+        "name": "CTC",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 137
+      },
+      "bbox": [
+        80.1913,
+        13.0157,
+        80.1913,
+        13.0157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_495a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1825,
+          13.0217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 138,
+        "name": "SATHYA NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 138
+      },
+      "bbox": [
+        80.1825,
+        13.0217,
+        80.1825,
+        13.0217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4962",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1739,
+          13.0265
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 139,
+        "name": "DLF IT SEZ",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 139
+      },
+      "bbox": [
+        80.1739,
+        13.0265,
+        80.1739,
+        13.0265
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4966",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1643,
+          13.0319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 140,
+        "name": "MUGALIVAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 140
+      },
+      "bbox": [
+        80.1643,
+        13.0319,
+        80.1643,
+        13.0319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_496d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.219,
+          12.9016
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 141,
+        "name": "ELCOT (C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 141
+      },
+      "bbox": [
+        80.219,
+        12.9016,
+        80.219,
+        12.9016
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4972",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2085,
+          12.9052
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 142,
+        "name": "GLOBAL HOSPITAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 142
+      },
+      "bbox": [
+        80.2085,
+        12.9052,
+        80.2085,
+        12.9052
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4978",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2001,
+          12.9076
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 143,
+        "name": "PERUMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 143
+      },
+      "bbox": [
+        80.2001,
+        12.9076,
+        80.2001,
+        12.9076
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_497d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1959,
+          12.9114
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 144,
+        "name": "MEDAVAKKAM JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 144
+      },
+      "bbox": [
+        80.1959,
+        12.9114,
+        80.1959,
+        12.9114
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4986",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.191,
+          12.9172
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 145,
+        "name": "KAMARAJ GARDEN STREET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 145
+      },
+      "bbox": [
+        80.191,
+        12.9172,
+        80.191,
+        12.9172
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_498a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1834,
+          12.9217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 146,
+        "name": "MEDAVAKKAM KOOT ROAD",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 146
+      },
+      "bbox": [
+        80.1834,
+        12.9217,
+        80.1834,
+        12.9217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_498f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1816,
+          12.9318
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 147,
+        "name": "VELLAKKAL",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 147
+      },
+      "bbox": [
+        80.1816,
+        12.9318,
+        80.1816,
+        12.9318
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4995",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1828,
+          12.9412
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 148,
+        "name": "KOVILAMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 148
+      },
+      "bbox": [
+        80.1828,
+        12.9412,
+        80.1828,
+        12.9412
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_499a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1856,
+          12.9501
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 149,
+        "name": "ECHANGADU",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 149
+      },
+      "bbox": [
+        80.1856,
+        12.9501,
+        80.1856,
+        12.9501
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1869,
+          12.9583
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 150,
+        "name": "KILKATTALAI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 150
+      },
+      "bbox": [
+        80.1869,
+        12.9583,
+        80.1869,
+        12.9583
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49a6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1886,
+          12.966
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 151,
+        "name": "MADIPAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 151
+      },
+      "bbox": [
+        80.1886,
+        12.966,
+        80.1886,
+        12.966
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49ae",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1919,
+          12.9739
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 152,
+        "name": "PUZHUTHIVAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 152
+      },
+      "bbox": [
+        80.1919,
+        12.9739,
+        80.1919,
+        12.9739
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49b1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1953,
+          12.9809
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 153,
+        "name": "VANUVAMPET",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 153
+      },
+      "bbox": [
+        80.1953,
+        12.9809,
+        80.1953,
+        12.9809
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49b9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.196,
+          12.987
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 154,
+        "name": "ADAMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 154
+      },
+      "bbox": [
+        80.196,
+        12.987,
+        80.196,
+        12.987
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49bf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1977,
+          12.9952
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 155,
+        "name": "ST.THOMAS MOUNT (C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 155
+      },
+      "bbox": [
+        80.1977,
+        12.9952,
+        80.1977,
+        12.9952
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49c4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2373,
+          13.1604
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 156,
+        "name": "MADHAVARAM DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 156
+      },
+      "bbox": [
+        80.2373,
+        13.1604,
+        80.2373,
+        13.1604
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49ca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1987,
+          13.0804
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 157,
+        "name": "KENDRIYA VIDHYALAYA",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 157
+      },
+      "bbox": [
+        80.1987,
+        13.0804,
+        80.1987,
+        13.0804
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49d0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1986,
+          13.0878
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 158,
+        "name": "THIRUMANGALAM (C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 158
+      },
+      "bbox": [
+        80.1986,
+        13.0878,
+        80.1986,
+        13.0878
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49d5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1986,
+          13.0963
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 159,
+        "name": "ANNA NAGAR DEPOT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 159
+      },
+      "bbox": [
+        80.1986,
+        13.0963,
+        80.1986,
+        13.0963
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2018,
+          13.1034
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 160,
+        "name": "NATHAMUNI",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 160
+      },
+      "bbox": [
+        80.2018,
+        13.1034,
+        80.2018,
+        13.1034
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49e5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.208,
+          13.105
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 161,
+        "name": "VILLIVAKKAM BUS TERMINUS",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 161
+      },
+      "bbox": [
+        80.208,
+        13.105,
+        80.208,
+        13.105
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49ed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2107,
+          13.1108
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 162,
+        "name": "VILLIVAKKAM METRO",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 162
+      },
+      "bbox": [
+        80.2107,
+        13.1108,
+        80.2107,
+        13.1108
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49f1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2092,
+          13.1181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 163,
+        "name": "SRINIVASA NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 163
+      },
+      "bbox": [
+        80.2092,
+        13.1181,
+        80.2092,
+        13.1181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49f7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2063,
+          13.1257
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 164,
+        "name": "KOLATHUR JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 164
+      },
+      "bbox": [
+        80.2063,
+        13.1257,
+        80.2063,
+        13.1257
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_49ff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2146,
+          13.1315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 165,
+        "name": "RETTERI JUNCTION",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 165
+      },
+      "bbox": [
+        80.2146,
+        13.1315,
+        80.2146,
+        13.1315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2177,
+          13.1387
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 166,
+        "name": "SHASTRI NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 166
+      },
+      "bbox": [
+        80.2177,
+        13.1387,
+        80.2177,
+        13.1387
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a0a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2209,
+          13.1459
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 167,
+        "name": "MMBT",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 167
+      },
+      "bbox": [
+        80.2209,
+        13.1459,
+        80.2209,
+        13.1459
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2238,
+          13.1533
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 168,
+        "name": "VELUMURUGAN NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 168
+      },
+      "bbox": [
+        80.2238,
+        13.1533,
+        80.2238,
+        13.1533
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2265,
+          13.1598
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 169,
+        "name": "MANJAMBAKKAM",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 169
+      },
+      "bbox": [
+        80.2265,
+        13.1598,
+        80.2265,
+        13.1598
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a1b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2317,
+          13.161
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 170,
+        "name": "ASSISSI NAGAR",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 170
+      },
+      "bbox": [
+        80.2317,
+        13.161,
+        80.2317,
+        13.161
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2386,
+          13.156
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 171,
+        "name": "VENUGOPAL NAGAR (C5)",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 171
+      },
+      "bbox": [
+        80.2386,
+        13.156,
+        80.2386,
+        13.156
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_cmrl_metro_stations.fid--21a93b3a_1a269df456d_4a26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1953,
+          13.0729
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "gid": 172,
+        "name": "KOYAMBEDU",
+        "layer_id": 1607,
+        "tngis_id": null,
+        "object_id": 172
+      },
+      "bbox": [
+        80.1953,
+        13.0729,
+        80.1953,
+        13.0729
+      ]
+    }
+  ],
+  "totalFeatures": 172,
+  "numberMatched": 172,
+  "numberReturned": 172,
+  "timeStamp": "2026-12-12T10:49:30.054Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.0852,
+    12.8201,
+    80.3094,
+    13.1809
+  ]
+}

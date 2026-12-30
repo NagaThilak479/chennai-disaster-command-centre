@@ -1,0 +1,731 @@
+{
+ "type": "FeatureCollection",
+ "name": "chennai_flood_prone_localities",
+ "source_note": "Curated from widely reported Greater Chennai Corporation advisories and news coverage of the 2015, 2021 and 2023 (Cyclone Michaung) floods. Centroids are approximate. This is NOT an official GCC/TNSDMA hazard map.",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2209,
+     12.9791
+    ]
+   },
+   "properties": {
+    "name": "Velachery",
+    "latitude": 12.9791,
+    "longitude": 80.2209,
+    "zone": "Zone XIII - ADYAR",
+    "flood_event_years": [
+     2015,
+     2021,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.2,
+    "water_source": "Velachery lake / Pallikaranai marsh catchment",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2137,
+     12.9349
+    ]
+   },
+   "properties": {
+    "name": "Pallikaranai",
+    "latitude": 12.9349,
+    "longitude": 80.2137,
+    "zone": "Zone XIV - PERUNGUDI",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.2,
+    "water_source": "Pallikaranai marshland",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1986,
+     12.9647
+    ]
+   },
+   "properties": {
+    "name": "Madipakkam",
+    "latitude": 12.9647,
+    "longitude": 80.1986,
+    "zone": "Zone XIV - PERUNGUDI",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Low-lying residential catchment",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2362,
+     12.9416
+    ]
+   },
+   "properties": {
+    "name": "Thoraipakkam",
+    "latitude": 12.9416,
+    "longitude": 80.2362,
+    "zone": "Zone XV - SHOZHINGANALLUR",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 0.9,
+    "water_source": "Okkiyam Maduvu / Buckingham Canal",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2461,
+     12.9654
+    ]
+   },
+   "properties": {
+    "name": "Perungudi",
+    "latitude": 12.9654,
+    "longitude": 80.2461,
+    "zone": "Zone XIV - PERUNGUDI",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.7,
+    "water_source": "Pallikaranai marsh outflow",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2244,
+     12.8679
+    ]
+   },
+   "properties": {
+    "name": "Semmencherry",
+    "latitude": 12.8679,
+    "longitude": 80.2244,
+    "zone": "Zone XV - SHOZHINGANALLUR",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Low-lying resettlement area",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.205,
+     12.8996
+    ]
+   },
+   "properties": {
+    "name": "Perumbakkam",
+    "latitude": 12.8996,
+    "longitude": 80.205,
+    "zone": "CMA (outside GCC)",
+    "flood_event_years": [
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Marsh fringe",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.0728,
+     12.9156
+    ]
+   },
+   "properties": {
+    "name": "Mudichur",
+    "latitude": 12.9156,
+    "longitude": 80.0728,
+    "zone": "CMA (outside GCC)",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.5,
+    "water_source": "Adyar river upstream / Chembarambakkam release path",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1,
+     12.9249
+    ]
+   },
+   "properties": {
+    "name": "Tambaram West",
+    "latitude": 12.9249,
+    "longitude": 80.1,
+    "zone": "CMA (outside GCC)",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Adyar tributary channels",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2231,
+     13.0213
+    ]
+   },
+   "properties": {
+    "name": "Saidapet",
+    "latitude": 13.0213,
+    "longitude": 80.2231,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.5,
+    "water_source": "Adyar river bank",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2414,
+     13.0181
+    ]
+   },
+   "properties": {
+    "name": "Kotturpuram",
+    "latitude": 13.0181,
+    "longitude": 80.2414,
+    "zone": "Zone XIII - ADYAR",
+    "flood_event_years": [
+     2015
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.5,
+    "water_source": "Adyar river bank",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.21,
+     13.031
+    ]
+   },
+   "properties": {
+    "name": "Jafferkhanpet",
+    "latitude": 13.031,
+    "longitude": 80.21,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2015
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.5,
+    "water_source": "Adyar river bank",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1996,
+     13.0413
+    ]
+   },
+   "properties": {
+    "name": "K.K. Nagar",
+    "latitude": 13.0413,
+    "longitude": 80.1996,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2015,
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.7,
+    "water_source": "Urban storm-water bottleneck",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2119,
+     13.0359
+    ]
+   },
+   "properties": {
+    "name": "Ashok Nagar",
+    "latitude": 13.0359,
+    "longitude": 80.2119,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2015,
+     2021
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.6,
+    "water_source": "Urban storm-water bottleneck",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.221,
+     13.039
+    ]
+   },
+   "properties": {
+    "name": "West Mambalam",
+    "latitude": 13.039,
+    "longitude": 80.221,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2015,
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.6,
+    "water_source": "Subway / underpass waterlogging",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.2341,
+     13.0418
+    ]
+   },
+   "properties": {
+    "name": "T. Nagar",
+    "latitude": 13.0418,
+    "longitude": 80.2341,
+    "zone": "Zone IX - TEYNAMPET",
+    "flood_event_years": [
+     2015,
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.5,
+    "water_source": "Commercial core waterlogging",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1817,
+     13.0317
+    ]
+   },
+   "properties": {
+    "name": "Ramapuram",
+    "latitude": 13.0317,
+    "longitude": 80.1817,
+    "zone": "Zone XI - VALASARAVAKKAM",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Manapakkam canal / Adyar",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1722,
+     13.04
+    ]
+   },
+   "properties": {
+    "name": "Valasaravakkam",
+    "latitude": 13.04,
+    "longitude": 80.1722,
+    "zone": "Zone XI - VALASARAVAKKAM",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.7,
+    "water_source": "Low-lying residential",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.1612,
+     13.0213
+    ]
+   },
+   "properties": {
+    "name": "Mugalivakkam",
+    "latitude": 13.0213,
+    "longitude": 80.1612,
+    "zone": "Zone XI - VALASARAVAKKAM",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Adyar river bank",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.194,
+     13.053
+    ]
+   },
+   "properties": {
+    "name": "Virugambakkam",
+    "latitude": 13.053,
+    "longitude": 80.194,
+    "zone": "Zone X - KODAMBAKKAM",
+    "flood_event_years": [
+     2021
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.6,
+    "water_source": "Virugambakkam canal",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.27,
+     13.072
+    ]
+   },
+   "properties": {
+    "name": "Chintadripet",
+    "latitude": 13.072,
+    "longitude": 80.27,
+    "zone": "Zone V - ROYAPURAM",
+    "flood_event_years": [
+     2015
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Cooum river bank",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.264,
+     13.097
+    ]
+   },
+   "properties": {
+    "name": "Pulianthope",
+    "latitude": 13.097,
+    "longitude": 80.264,
+    "zone": "Zone VI - THIRU VI KA NAGAR",
+    "flood_event_years": [
+     2021,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 0.9,
+    "water_source": "Otteri Nullah / Buckingham Canal",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.256,
+     13.117
+    ]
+   },
+   "properties": {
+    "name": "Vyasarpadi",
+    "latitude": 13.117,
+    "longitude": 80.256,
+    "zone": "Zone IV - TONDIARPET",
+    "flood_event_years": [
+     2015,
+     2021,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Captain Cotton Canal",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.249,
+     13.0915
+    ]
+   },
+   "properties": {
+    "name": "Otteri / Pattalam",
+    "latitude": 13.0915,
+    "longitude": 80.249,
+    "zone": "Zone VI - THIRU VI KA NAGAR",
+    "flood_event_years": [
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Otteri Nullah",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.213,
+     13.123
+    ]
+   },
+   "properties": {
+    "name": "Kolathur",
+    "latitude": 13.123,
+    "longitude": 80.213,
+    "zone": "Zone VI - THIRU VI KA NAGAR",
+    "flood_event_years": [
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Retteri lake catchment",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.233,
+     13.118
+    ]
+   },
+   "properties": {
+    "name": "Perambur",
+    "latitude": 13.118,
+    "longitude": 80.233,
+    "zone": "Zone VI - THIRU VI KA NAGAR",
+    "flood_event_years": [
+     2021,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.7,
+    "water_source": "Railway underpass waterlogging",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.184,
+     13.11
+    ]
+   },
+   "properties": {
+    "name": "Korattur",
+    "latitude": 13.11,
+    "longitude": 80.184,
+    "zone": "Zone VII - AMBATTUR",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "MODERATE",
+    "typical_inundation_depth_m": 0.8,
+    "water_source": "Korattur lake",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.263,
+     13.167
+    ]
+   },
+   "properties": {
+    "name": "Manali",
+    "latitude": 13.167,
+    "longitude": 80.263,
+    "zone": "Zone II - MANALI",
+    "flood_event_years": [
+     2015,
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Kosasthalaiyar river",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     80.32,
+     13.216
+    ]
+   },
+   "properties": {
+    "name": "Ennore",
+    "latitude": 13.216,
+    "longitude": 80.32,
+    "zone": "Zone I - THIRUVOTTIYUR",
+    "flood_event_years": [
+     2023
+    ],
+    "hazard_level": "HIGH",
+    "typical_inundation_depth_m": 1.0,
+    "water_source": "Kosasthalaiyar estuary / backwaters",
+    "data_classification": "CURATED_PUBLIC_REPORTS",
+    "verification_status": "APPROXIMATE_CENTROID_UNVERIFIED"
+   }
+  }
+ ]
+}

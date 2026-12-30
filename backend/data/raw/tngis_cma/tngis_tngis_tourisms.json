@@ -1,0 +1,885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3869",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2419,
+          12.7634,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 23,
+        "tourism_spot_name": "Nityakalyana Perumal Temple, Thiruvidanthai",
+        "district_name": "Chengalpattu",
+        "district_code": "35"
+      },
+      "bbox": [
+        80.2419,
+        12.7634,
+        80.2419,
+        12.7634
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-385d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7583,
+          12.6154,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 25,
+        "tourism_spot_name": "Uthiramerur Inscriptions",
+        "district_name": "Chengalpattu",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.7583,
+        12.6154,
+        79.7583,
+        12.6154
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3855",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2538,
+          12.7897,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 27,
+        "tourism_spot_name": "Kovalam (Covelong) Beach",
+        "district_name": "Chengalpattu",
+        "district_code": "35"
+      },
+      "bbox": [
+        80.2538,
+        12.7897,
+        80.2538,
+        12.7897
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-384e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2016,
+          12.6351,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 28,
+        "tourism_spot_name": "Beach Resort Complex, Mamallapuram",
+        "district_name": "Chengalpattu",
+        "district_code": "35"
+      },
+      "bbox": [
+        80.2016,
+        12.6351,
+        80.2016,
+        12.6351
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3847",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.193,
+          12.6175,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 29,
+        "tourism_spot_name": "Sthalasayana Perumal Temple, Mamallapuram",
+        "district_name": "Chengalpattu",
+        "district_code": "35"
+      },
+      "bbox": [
+        80.193,
+        12.6175,
+        80.193,
+        12.6175
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3841",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0591,
+          12.61,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 30,
+        "tourism_spot_name": "Thirukazhukundram",
+        "district_name": "Chengalpattu",
+        "district_code": "35"
+      },
+      "bbox": [
+        80.0591,
+        12.61,
+        80.0591,
+        12.61
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-383a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2849,
+          13.0632,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 31,
+        "tourism_spot_name": "Marina Beach",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2849,
+        13.0632,
+        80.2849,
+        13.0632
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3833",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2578,
+          13.0712,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 32,
+        "tourism_spot_name": "Egmore Museum",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2578,
+        13.0712,
+        80.2578,
+        13.0712
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-382c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2842,
+          13.0742,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 33,
+        "tourism_spot_name": "Drive-inn Restaurant, Island Grounds",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2842,
+        13.0742,
+        80.2842,
+        13.0742
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3825",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2769,
+          13.054,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 34,
+        "tourism_spot_name": "Arulmigu Sri Parthasarathyswamy Temple, Thiruvallikeni",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2769,
+        13.054,
+        80.2769,
+        13.054
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-381d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.26,
+          12.9849,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 35,
+        "tourism_spot_name": "Marundeeshwarar Temple, Thiruvanmiyur",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.26,
+        12.9849,
+        80.26,
+        12.9849
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3817",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2703,
+          12.9926,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 36,
+        "tourism_spot_name": "Ashtalakshmi (Mahalakshmi) Temple, Besant Nagar",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2703,
+        12.9926,
+        80.2703,
+        12.9926
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3811",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2695,
+          13.0338,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 37,
+        "tourism_spot_name": "Arulmigu Kapaleeshwarar Temple, Mylapore",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2695,
+        13.0338,
+        80.2695,
+        13.0338
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3809",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2053,
+          13.1641,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 38,
+        "tourism_spot_name": "Kesarwadi Jain Temple (Puzhal Kesarvadi Tirth)",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2053,
+        13.1641,
+        80.2053,
+        13.1641
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37ff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          13.1647,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 39,
+        "tourism_spot_name": "Tirumoolanathar Temple, Puzhal",
+        "district_name": "Chennai",
+        "district_code": "02"
+      },
+      "bbox": [
+        80.2083,
+        13.1647,
+        80.2083,
+        13.1647
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37f7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8605,
+          12.7628,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 75,
+        "tourism_spot_name": "Thiru Mukkoodal Appan Venketesa Perumal Temple",
+        "district_name": "Kanchipuram",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.8605,
+        12.7628,
+        79.8605,
+        12.7628
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7249,
+          12.8191,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 80,
+        "tourism_spot_name": "Sri Varadharaja Perumal Temple,Tirukkachi",
+        "district_name": "Kanchipuram",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.7249,
+        12.8191,
+        79.7249,
+        12.8191
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37e9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9332,
+          12.883,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 81,
+        "tourism_spot_name": "Vallakottai Murugan Temple, Sriperumbudur",
+        "district_name": "Kanchipuram",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.9332,
+        12.883,
+        79.9332,
+        12.883
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37e0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9484,
+          12.9682,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 83,
+        "tourism_spot_name": "Ramanujar temple - Sriperumpudur",
+        "district_name": "Kanchipuram",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.9484,
+        12.9682,
+        79.9484,
+        12.9682
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37d7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7222,
+          12.8377,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 87,
+        "tourism_spot_name": "Bodhidharma Buddhist Worship Center, Vaiyavoor, Kanchipuram",
+        "district_name": "Kanchipuram",
+        "district_code": "03"
+      },
+      "bbox": [
+        79.7222,
+        12.8377,
+        79.7222,
+        12.8377
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9068,
+          13.1433,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 190,
+        "tourism_spot_name": "Arulmigu Veeraraghava Swamy Temple,Tiruvallur",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        79.9068,
+        13.1433,
+        79.9068,
+        13.1433
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37c7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1191,
+          13.3213,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 191,
+        "tourism_spot_name": "Siruvapuri Murugan Temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.1191,
+        13.3213,
+        80.1191,
+        13.3213
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37c0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1602,
+          13.3099,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 192,
+        "tourism_spot_name": "Andal Kuppam Murugan temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.1602,
+        13.3099,
+        80.1602,
+        13.3099
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37b5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1149,
+          13.0716,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 193,
+        "tourism_spot_name": "Vedhapureeswarar Temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.1149,
+        13.0716,
+        80.1149,
+        13.0716
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37ad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1241,
+          13.072,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 194,
+        "tourism_spot_name": "Thiruverkadu Amman Temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.1241,
+        13.072,
+        80.1241,
+        13.072
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37a7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0614,
+          13.0523,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 195,
+        "tourism_spot_name": "Thirumazhisai Temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.0614,
+        13.0523,
+        80.0614,
+        13.0523
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-37a1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0442,
+          13.3105,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 196,
+        "tourism_spot_name": "Periyapalayathamman Temple",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.0442,
+        13.3105,
+        80.0442,
+        13.3105
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-379b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0974,
+          13.0511,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 197,
+        "tourism_spot_name": "Varadaraja Perumal Temple,Poonamallee",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.0974,
+        13.0511,
+        80.0974,
+        13.0511
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3792",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1323,
+          13.1366,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 198,
+        "tourism_spot_name": "Masilamaneeswarar temple - Thirumullaivayil",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.1323,
+        13.1366,
+        80.1323,
+        13.1366
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-378e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1101,
+          13.0299,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 199,
+        "tourism_spot_name": "Mangadu Amman temple",
+        "district_name": "Tiruvallur",
+        "district_code": "03"
+      },
+      "bbox": [
+        80.1101,
+        13.0299,
+        80.1101,
+        13.0299
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-3785",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0263,
+          13.1125,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 200,
+        "tourism_spot_name": "Arulmigu Bhaktavatsala Perumal Temple, Thiruninravur",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        80.0263,
+        13.1125,
+        80.0263,
+        13.1125
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tourisms.fid--21a93b3a_1a269df5071_-377e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8075,
+          13.2896,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1197,
+        "tngis_id": null,
+        "object_id": 202,
+        "tourism_spot_name": "Gudiyam Caves",
+        "district_name": "Tiruvallur",
+        "district_code": "01"
+      },
+      "bbox": [
+        79.8075,
+        13.2896,
+        79.8075,
+        13.2896
+      ]
+    }
+  ],
+  "totalFeatures": 32,
+  "numberMatched": 32,
+  "numberReturned": 32,
+  "timeStamp": "2026-12-12T10:49:32.627Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7222,
+    12.61,
+    80.2849,
+    13.3213
+  ]
+}

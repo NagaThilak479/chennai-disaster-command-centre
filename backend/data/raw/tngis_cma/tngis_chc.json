@@ -1,0 +1,1045 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "chc.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0623,
+          12.8451
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "KATTANKOLATHUR",
+        "facility_n": "Nandivaram",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1252542624,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 7,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0623,
+        12.8451,
+        80.0623,
+        12.8451
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1939,
+          12.9141
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Medavakkam",
+        "health_fac": "Community Health Centre",
+        "nin_no": 3334347725,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 12,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1939,
+        12.9141,
+        80.1939,
+        12.9141
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0779,
+          12.8735
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "THIRUPORUR",
+        "facility_n": "Kelambakkam",
+        "health_fac": "Community Health Centre",
+        "nin_no": 7251251455,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 14,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0779,
+        12.8735,
+        80.0779,
+        12.8735
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ADYAR CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116163856,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 15,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ALANDUR CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164185,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 16,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AYANAVARAM CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164367,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 17,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MIRSAHIBPET CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164334,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 18,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VADAPALANI CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164276,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 19,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PADI CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164425,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 20,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PORUR CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116164243,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 21,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MADHAVARAM CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116163377,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 22,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PULIANTHOPE CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 4357724675,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 23,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "R.K. NAGAR CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 3646583850,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 24,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SANJEEVARAYANPET CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 7824324631,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 25,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "INJEMBAKKAM CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116163765,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 26,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERUNGUDI CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116163823,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 27,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MANALI CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 2444743625,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 28,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "THIRUVOTTRIYUR CHC",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1116163286,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 29,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7402,
+          12.9336
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "WALAJABAD",
+        "facility_n": "Parandur",
+        "health_fac": "Community Health Centre",
+        "nin_no": 8727486519,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 100,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7402,
+        12.9336,
+        79.7402,
+        12.9336
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0976,
+          12.9983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KUNNATTUR",
+        "facility_n": "Kundrathur",
+        "health_fac": "Community Health Centre",
+        "nin_no": 1111217483,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 102,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0976,
+        12.9983,
+        80.0976,
+        12.9983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8141,
+          12.9543
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "SRIPERUMBUDUR",
+        "facility_n": "Maduramangalam",
+        "health_fac": "Community Health Centre",
+        "nin_no": 3562153555,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 103,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8141,
+        12.9543,
+        79.8141,
+        12.9543
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.274",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0807,
+          13.1606
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "VILLIVAKKAM",
+        "facility_n": "Kollumedu",
+        "health_fac": "Community Health Centre",
+        "nin_no": 3671784662,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 274,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0807,
+        13.1606,
+        80.0807,
+        13.1606
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.275",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1843,
+          13.1877
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "PULAL",
+        "facility_n": "NARAVARIKUPPAM",
+        "health_fac": "Community Health Centre",
+        "nin_no": 5465721115,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 275,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1843,
+        13.1877,
+        80.1843,
+        13.1877
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.276",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.06,
+          13.436
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "EGUVARPALAYAM",
+        "health_fac": "Community Health Centre",
+        "nin_no": 2687717468,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 276,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.06,
+        13.436,
+        80.06,
+        13.436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.279",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.207,
+          13.2344
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "SHOLAVARAM",
+        "facility_n": "BUDUR",
+        "health_fac": "Community Health Centre",
+        "nin_no": 2156124147,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 279,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.207,
+        13.2344,
+        80.207,
+        13.2344
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.280",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2593,
+          13.2768
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "MINJUR",
+        "facility_n": "MINJUR",
+        "health_fac": "Community Health Centre",
+        "nin_no": 7656327785,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 280,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2593,
+        13.2768,
+        80.2593,
+        13.2768
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0203,
+          13.0745
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "NEMAM",
+        "health_fac": "Community Health Centre",
+        "nin_no": 7828137724,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 281,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0203,
+        13.0745,
+        80.0203,
+        13.0745
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.282",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8116,
+          13.0355
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "KADAMBATHUR",
+        "facility_n": "PERAMBAKKAM",
+        "health_fac": "Community Health Centre",
+        "nin_no": 4381437575,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 282,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8116,
+        13.0355,
+        79.8116,
+        13.0355
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.283",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.012,
+          13.2181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVALLUR",
+        "facility_n": "VELLIYUR",
+        "health_fac": "Community Health Centre",
+        "nin_no": 8165886337,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 283,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.012,
+        13.2181,
+        80.012,
+        13.2181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7801,
+          13.1315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVELANGADU",
+        "facility_n": "THIRUVALANKADU",
+        "health_fac": "Community Health Centre",
+        "nin_no": 7188661743,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 285,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7801,
+        13.1315,
+        79.7801,
+        13.1315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8873,
+          13.2912
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONDI",
+        "facility_n": "KATCHUR",
+        "health_fac": "Community Health Centre",
+        "nin_no": 6875233865,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 286,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8873,
+        13.2912,
+        79.8873,
+        13.2912
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "chc.287",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0432,
+          13.3117
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "ELLAPURAM",
+        "facility_n": "PERIAPALAYAM",
+        "health_fac": "Community Health Centre",
+        "nin_no": 6334112213,
+        "layer_id": 1450,
+        "tngis_id": 0,
+        "object_id": 287,
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0432,
+        13.3117,
+        80.0432,
+        13.3117
+      ]
+    }
+  ],
+  "totalFeatures": 32,
+  "numberMatched": 32,
+  "numberReturned": 32,
+  "timeStamp": "2026-12-12T10:24:52.069Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7402,
+    12.8451,
+    80.2593,
+    13.436
+  ]
+}

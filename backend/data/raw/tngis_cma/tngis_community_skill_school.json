@@ -1,0 +1,3857 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_14e4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9778,
+          12.618
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 13,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "PV Kalathur",
+        "cfs_code_name": "CPT07-037-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.9778,
+        12.618,
+        79.9778,
+        12.618
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_152b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0506,
+          12.6679
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Amoor",
+        "cfs_code_name": "CPT08-002-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0506,
+        12.6679,
+        80.0506,
+        12.6679
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1547",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1659,
+          12.5841
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 14,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manamai",
+        "cfs_code_name": "CPT07-041-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.1659,
+        12.5841,
+        80.1659,
+        12.5841
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1564",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0347,
+          12.5753
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 15,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Thathalur",
+        "cfs_code_name": "CPT07-029-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.0347,
+        12.5753,
+        80.0347,
+        12.5753
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_157e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1417,
+          12.6027
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 16,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Kadambadi",
+        "cfs_code_name": "CPT07-012-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.1417,
+        12.6027,
+        80.1417,
+        12.6027
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_159a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9615,
+          12.6419
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 17,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manapakkam",
+        "cfs_code_name": "CPT07-040-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.9615,
+        12.6419,
+        79.9615,
+        12.6419
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_15b2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9781,
+          12.5741
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 18,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Salur",
+        "cfs_code_name": "CPT07-018-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.9781,
+        12.5741,
+        79.9781,
+        12.5741
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_15cb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0901,
+          12.7904
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 21,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Pandur",
+        "cfs_code_name": "CPT07-033- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0901,
+        12.7904,
+        80.0901,
+        12.7904
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_15e1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0969,
+          12.569
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 23,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Pattikadu",
+        "cfs_code_name": "CPT07-032-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0969,
+        12.569,
+        80.0969,
+        12.569
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1604",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0214,
+          12.6665
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 27,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Sogandi",
+        "cfs_code_name": "CPT07-019-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0214,
+        12.6665,
+        80.0214,
+        12.6665
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1627",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9743,
+          12.5801
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 28,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Anoor",
+        "cfs_code_name": "CPT07-004-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.9743,
+        12.5801,
+        79.9743,
+        12.5801
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1658",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0966,
+          12.577
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 30,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Muliikulathur",
+        "cfs_code_name": "CPT07-043-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0966,
+        12.577,
+        80.0966,
+        12.577
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1679",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.152,
+          12.6157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 31,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Vadakadambadi",
+        "cfs_code_name": "CPT07-048- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.152,
+        12.6157,
+        80.152,
+        12.6157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_16a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0381,
+          12.6749
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 32,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Pulleri",
+        "cfs_code_name": "CPT07-038- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0381,
+        12.6749,
+        80.0381,
+        12.6749
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_16d4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0347,
+          12.5753
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 36,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Thathalur",
+        "cfs_code_name": "CPT07-029-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0347,
+        12.5753,
+        80.0347,
+        12.5753
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_16f0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1659,
+          12.5841
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 38,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manamai",
+        "cfs_code_name": "CPT07-041-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1659,
+        12.5841,
+        80.1659,
+        12.5841
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1701",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9615,
+          12.6419
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 40,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manapakkam",
+        "cfs_code_name": "CPT07-040-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.9615,
+        12.6419,
+        79.9615,
+        12.6419
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1719",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1051,
+          12.7814
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 41,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Othivakkam",
+        "cfs_code_name": "CPT07-011- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1051,
+        12.7814,
+        80.1051,
+        12.7814
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1732",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1417,
+          12.6027
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 42,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Kadampadi",
+        "cfs_code_name": "CPT07-012-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1417,
+        12.6027,
+        80.1417,
+        12.6027
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1749",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9835,
+          12.675
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 43,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ammanambakkam",
+        "cfs_code_name": "CPT07-003-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.9835,
+        12.675,
+        79.9835,
+        12.675
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1769",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1297,
+          12.6309
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 44,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Kuzhipanthandalam",
+        "cfs_code_name": "CPT07-015-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1297,
+        12.6309,
+        80.1297,
+        12.6309
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1782",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9802,
+          12.5838
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 46,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ponpathirkoodam",
+        "cfs_code_name": "CPT07- 036- SNAK-CFS001",
+        "crop_name": "SnakeGuard"
+      },
+      "bbox": [
+        79.9802,
+        12.5838,
+        79.9802,
+        12.5838
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1794",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9615,
+          12.6419
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 47,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manapakkam",
+        "cfs_code_name": "CPT07-040-SNAK-CFS003",
+        "crop_name": "SnakeGuard"
+      },
+      "bbox": [
+        79.9615,
+        12.6419,
+        79.9615,
+        12.6419
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_17a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1051,
+          12.7814
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 48,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Othivakkam",
+        "cfs_code_name": "CPT07-011-LADI- CFS002",
+        "crop_name": "LadiesFinger"
+      },
+      "bbox": [
+        80.1051,
+        12.7814,
+        80.1051,
+        12.7814
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_17c2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1051,
+          12.7814
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 49,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Othivakkam",
+        "cfs_code_name": "CPT07-011-BITT- CFS003",
+        "crop_name": "BitterGuard"
+      },
+      "bbox": [
+        80.1051,
+        12.7814,
+        80.1051,
+        12.7814
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_17dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9778,
+          12.618
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 50,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "P V Kalathur",
+        "cfs_code_name": "CPT07-037-BITT-CFS002",
+        "crop_name": "BitterGuard"
+      },
+      "bbox": [
+        79.9778,
+        12.618,
+        79.9778,
+        12.618
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_17f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9802,
+          12.5838
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 51,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ponpathirkoodam",
+        "cfs_code_name": "CPT07- 036- LADI-CFS002",
+        "crop_name": "LadiesFinger"
+      },
+      "bbox": [
+        79.9802,
+        12.5838,
+        79.9802,
+        12.5838
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1810",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0347,
+          12.5753
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 52,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Thathalur",
+        "cfs_code_name": "CPT07-029-DAIR-CFS003",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0347,
+        12.5753,
+        80.0347,
+        12.5753
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_182c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9743,
+          12.5801
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 54,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Anur",
+        "cfs_code_name": "CPT07-004-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9743,
+        12.5801,
+        79.9743,
+        12.5801
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1845",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9781,
+          12.5741
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 55,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Salur",
+        "cfs_code_name": "CPT07-018-DAIR-CFS002",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9781,
+        12.5741,
+        79.9781,
+        12.5741
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_185b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9615,
+          12.6419
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 56,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Manapakkam",
+        "cfs_code_name": "CPT07-040-DAIR-CFS004",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9615,
+        12.6419,
+        79.9615,
+        12.6419
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1870",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9835,
+          12.675
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 57,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ammanambakkam",
+        "cfs_code_name": "CPT07-003-DAIR-CFS002",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9835,
+        12.675,
+        79.9835,
+        12.675
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_188b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9778,
+          12.618
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 58,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "P V Kalathur",
+        "cfs_code_name": "CPT07-037-DAIR-CFS002",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9778,
+        12.618,
+        79.9778,
+        12.618
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_18a3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9943,
+          12.632
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 59,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Mosivakkam",
+        "cfs_code_name": "CPT07-045-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9943,
+        12.632,
+        79.9943,
+        12.632
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_18b7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1051,
+          12.7814
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 61,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Othivakkam",
+        "cfs_code_name": "CPT07-011-DAIR-CFS004",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.1051,
+        12.7814,
+        80.1051,
+        12.7814
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_18cd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0424,
+          12.6427
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 63,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Thazhambedu",
+        "cfs_code_name": "CPT07-030-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0424,
+        12.6427,
+        80.0424,
+        12.6427
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_18e6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9802,
+          12.5838
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 65,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ponpathirkoodam",
+        "cfs_code_name": "CPT07-036-DAIR-CFS003",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.9802,
+        12.5838,
+        79.9802,
+        12.5838
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_18fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.152,
+          12.6157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 66,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Vadakadampadi",
+        "cfs_code_name": "CPT07-048-DAIR-CFS002",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.152,
+        12.6157,
+        80.152,
+        12.6157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_191b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0112,
+          12.5771
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 67,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Narapakkam",
+        "cfs_code_name": "CPT07-025-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0112,
+        12.5771,
+        80.0112,
+        12.5771
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_193b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9802,
+          12.5838
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 69,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Ponpathirkoodam",
+        "cfs_code_name": "CPT07-036-DAIR-CFS004",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.9802,
+        12.5838,
+        79.9802,
+        12.5838
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1953",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1912,
+          12.7096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 72,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thandalam",
+        "cfs_code_name": "CPT08- 043-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.1912,
+        12.7096,
+        80.1912,
+        12.7096
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1974",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1373,
+          12.6449
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 73,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kunnapattu",
+        "cfs_code_name": "CPT08-013-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.1373,
+        12.6449,
+        80.1373,
+        12.6449
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_198e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0814,
+          12.7206
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 74,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Sirukundram",
+        "cfs_code_name": "CPT08-039-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.0814,
+        12.7206,
+        80.0814,
+        12.7206
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_19b0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0637,
+          12.6803
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 75,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Periya Irumbedu",
+        "cfs_code_name": "CPT08-032-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        80.0637,
+        12.6803,
+        80.0637,
+        12.6803
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_19dd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1385,
+          12.6275
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 76,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Karanai",
+        "cfs_code_name": "CPT08-007-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1385,
+        12.6275,
+        80.1385,
+        12.6275
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_19fd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1912,
+          12.7096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 77,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thandalam",
+        "cfs_code_name": "CPT08- 043-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1912,
+        12.7096,
+        80.1912,
+        12.7096
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1589,
+          12.7353
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 78,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Illalur",
+        "cfs_code_name": "CPT08-005-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1589,
+        12.7353,
+        80.1589,
+        12.7353
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1468,
+          12.7041
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 79,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Madaiyathur",
+        "cfs_code_name": "CPT08-016-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1468,
+        12.7041,
+        80.1468,
+        12.7041
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0577,
+          12.7385
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 80,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Hanumanthapuram",
+        "cfs_code_name": "CPT08-004-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0577,
+        12.7385,
+        80.0577,
+        12.7385
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a5b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0681,
+          12.6467
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 81,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Orakadam",
+        "cfs_code_name": "CPT08-027-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0681,
+        12.6467,
+        80.0681,
+        12.6467
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a6f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0907,
+          12.6536
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 82,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thirunilai",
+        "cfs_code_name": "CPT08- 046- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0907,
+        12.6536,
+        80.0907,
+        12.6536
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1052,
+          12.6438
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 83,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Arunkumdram",
+        "cfs_code_name": "CPT08-003-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1052,
+        12.6438,
+        80.1052,
+        12.6438
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1a9c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1756,
+          12.6493
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 84,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Paiyanur",
+        "cfs_code_name": "CPT08-029-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1756,
+        12.6493,
+        80.1756,
+        12.6493
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ab2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1468,
+          12.7041
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 85,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Madaiyathur",
+        "cfs_code_name": "CPT08-016-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1468,
+        12.7041,
+        80.1468,
+        12.7041
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ac3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1389,
+          12.6448
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 86,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kunnapattu",
+        "cfs_code_name": "CPT08-013-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1389,
+        12.6448,
+        80.1389,
+        12.6448
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ade",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1289,
+          12.7045
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 87,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Sembakkam",
+        "cfs_code_name": "CPT08- 037- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1289,
+        12.7045,
+        80.1289,
+        12.7045
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1af2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.144,
+          12.666
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 88,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Amoor",
+        "cfs_code_name": "CPT08-002-LADI-CFS001",
+        "crop_name": "Ladies Finger"
+      },
+      "bbox": [
+        80.144,
+        12.666,
+        80.144,
+        12.666
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1763,
+          12.6493
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 89,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Paiyanur",
+        "cfs_code_name": "CPT08-029-LADI-CFS001",
+        "crop_name": "Ladies Finger"
+      },
+      "bbox": [
+        80.1763,
+        12.6493,
+        80.1763,
+        12.6493
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0681,
+          12.6467
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 90,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Orakadam",
+        "cfs_code_name": "CPT08-027-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0681,
+        12.6467,
+        80.0681,
+        12.6467
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0506,
+          12.6679
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 91,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Thandarai",
+        "cfs_code_name": "CPT08- 044- DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0506,
+        12.6679,
+        80.0506,
+        12.6679
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.088,
+          12.722
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 92,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Perunthandalm",
+        "cfs_code_name": "CPT08-034-DAIR-CFS001",
+        "crop_name": "Daiy"
+      },
+      "bbox": [
+        80.088,
+        12.722,
+        80.088,
+        12.722
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b5e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1138,
+          12.7215
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 93,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kottamedu",
+        "cfs_code_name": "CPT08-011-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.1138,
+        12.7215,
+        80.1138,
+        12.7215
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0577,
+          12.7385
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 94,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Hanumanthapuram",
+        "cfs_code_name": "CPT08-004-DAIR-CFS001",
+        "crop_name": "Daiy"
+      },
+      "bbox": [
+        80.0577,
+        12.7385,
+        80.0577,
+        12.7385
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b8a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0577,
+          12.7385
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 96,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Hanumanthapuram",
+        "cfs_code_name": "CPT08-004-LADI-CFS001",
+        "crop_name": "LadiesFinger"
+      },
+      "bbox": [
+        80.0577,
+        12.7385,
+        80.0577,
+        12.7385
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1b9f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.14,
+          12.8106
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 97,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Panangattupakkam",
+        "cfs_code_name": "CPT08-030-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.14,
+        12.8106,
+        80.14,
+        12.8106
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1bb2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0678,
+          12.6769
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 98,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Periya Irumbedu",
+        "cfs_code_name": "CPT08-032-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0678,
+        12.6769,
+        80.0678,
+        12.6769
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1bc6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1096,
+          12.7353
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 99,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Keezhur",
+        "cfs_code_name": "CPT08-015-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1096,
+        12.7353,
+        80.1096,
+        12.7353
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1bdb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2924,
+          13.0939
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 100,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Perunthandalm",
+        "cfs_code_name": "CPT08-034- GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.2924,
+        13.0939,
+        80.2924,
+        13.0939
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1bf4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.093,
+          12.7003
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 101,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Karumbakkam",
+        "cfs_code_name": "CPT08-008-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.093,
+        12.7003,
+        80.093,
+        12.7003
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c0d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1438,
+          12.7708
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 102,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Kayar",
+        "cfs_code_name": "CPT08-009-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1438,
+        12.7708,
+        80.1438,
+        12.7708
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0814,
+          12.7206
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 103,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Sirukundram",
+        "cfs_code_name": "CPT08-039-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.0814,
+        12.7206,
+        80.0814,
+        12.7206
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c2e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1589,
+          12.7353
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 104,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Ellalur",
+        "cfs_code_name": "CPT08-005-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.1589,
+        12.7353,
+        80.1589,
+        12.7353
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c3a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.14,
+          12.8106
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 105,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Panankattupakkam",
+        "cfs_code_name": "CPT08-030-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.14,
+        12.8106,
+        80.14,
+        12.8106
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0929,
+          12.7485
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 106,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Melaiyur",
+        "cfs_code_name": "CPT08-027-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0929,
+        12.7485,
+        80.0929,
+        12.7485
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0854,
+          12.6677
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 107,
+        "district_name": "Chengalpattu",
+        "block_name": "Thiruporur",
+        "panchayat_name": "Periyavippedu",
+        "cfs_code_name": "CPT08-027-DAIR-CFS001",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        80.0854,
+        12.6677,
+        80.0854,
+        12.6677
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1029,
+          12.621
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 108,
+        "district_name": "Chengalpattu",
+        "block_name": "Thirukazhukundram",
+        "panchayat_name": "Echur",
+        "cfs_code_name": "CPT07-008-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        80.1029,
+        12.621,
+        80.1029,
+        12.621
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c6d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8162,
+          12.7726
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 386,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Avallur",
+        "cfs_code_name": "KPM01-005-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8162,
+        12.7726,
+        79.8162,
+        12.7726
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8094,
+          12.7584
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 389,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Thammanur",
+        "cfs_code_name": "KPM01-036-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8094,
+        12.7584,
+        79.8094,
+        12.7584
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8111,
+          12.7485
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 390,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Kambarajapuram",
+        "cfs_code_name": "KPM01-011-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8111,
+        12.7485,
+        79.8111,
+        12.7485
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8094,
+          12.7584
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 392,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Thammanur",
+        "cfs_code_name": "KPM01-036-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8094,
+        12.7584,
+        79.8094,
+        12.7584
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1c9a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7542,
+          12.7188
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 398,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Magaral",
+        "cfs_code_name": "KPM01-021-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7542,
+        12.7188,
+        79.7542,
+        12.7188
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ca1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7407,
+          12.7765
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 399,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Kalur",
+        "cfs_code_name": "KPM01-010-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7407,
+        12.7765,
+        79.7407,
+        12.7765
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ca6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7645,
+          12.7323
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 400,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Arpakkam",
+        "cfs_code_name": "KPM01-003-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7645,
+        12.7323,
+        79.7645,
+        12.7323
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7645,
+          12.7323
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 401,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Arpakkam",
+        "cfs_code_name": "KPM01-003-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7645,
+        12.7323,
+        79.7645,
+        12.7323
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cb2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8002,
+          12.7388
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 403,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Elayanarvellore",
+        "cfs_code_name": "KPM01-008-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8002,
+        12.7388,
+        79.8002,
+        12.7388
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cb6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7407,
+          12.7765
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 408,
+        "district_name": "Kanchipuram",
+        "block_name": "Kanchipuram",
+        "panchayat_name": "Kalur",
+        "cfs_code_name": "KPM01-010-DAIR-CFS002",
+        "crop_name": "Dairy"
+      },
+      "bbox": [
+        79.7407,
+        12.7765,
+        79.7407,
+        12.7765
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cbb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7964,
+          12.8385
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 409,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Puthagaram",
+        "cfs_code_name": "KPM05-037-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.7964,
+        12.8385,
+        79.7964,
+        12.8385
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cc1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8778,
+          12.8612
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 410,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Thiruvenkaranai",
+        "cfs_code_name": "KPM05-049-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.8778,
+        12.8612,
+        79.8778,
+        12.8612
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cc7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8644,
+          12.8494
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 411,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Agaram",
+        "cfs_code_name": "KPM05-001-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.8644,
+        12.8494,
+        79.8644,
+        12.8494
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ccc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7494,
+          12.9866
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 413,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Purasai",
+        "cfs_code_name": "KPM05-036-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.7494,
+        12.9866,
+        79.7494,
+        12.9866
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cd2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8474,
+          12.805
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 414,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Nathanallur",
+        "cfs_code_name": "KPM05-025-BRIN-CFS001",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.8474,
+        12.805,
+        79.8474,
+        12.805
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cd7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7692,
+          12.8767
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 416,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Illupapattu",
+        "cfs_code_name": "KPM05-012-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7692,
+        12.8767,
+        79.7692,
+        12.8767
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cde",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.75,
+          12.8788
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 418,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Vedal",
+        "cfs_code_name": "KPM05-058-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.75,
+        12.8788,
+        79.75,
+        12.8788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ce3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7219,
+          12.8838
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 419,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Karai",
+        "cfs_code_name": "KPM05-015-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7219,
+        12.8838,
+        79.7219,
+        12.8838
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1ceb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7836,
+          12.8771
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 420,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Attuputhur",
+        "cfs_code_name": "KPM05-005-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7836,
+        12.8771,
+        79.7836,
+        12.8771
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cf0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781,
+          12.8633
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 421,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Karur 1",
+        "cfs_code_name": "KPM05-016-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.781,
+        12.8633,
+        79.781,
+        12.8633
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cf6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7482,
+          12.8627
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 422,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "ozhaiyur",
+        "cfs_code_name": "KPM05-028-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7482,
+        12.8627,
+        79.7482,
+        12.8627
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1cff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781,
+          12.8633
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 423,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Karur 2",
+        "cfs_code_name": "KPM05-016-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.781,
+        12.8633,
+        79.781,
+        12.8633
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7931,
+          12.8128
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 424,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Kithiripettai",
+        "cfs_code_name": "KPM05-019-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7931,
+        12.8128,
+        79.7931,
+        12.8128
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d0a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7751,
+          12.7977
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 425,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Thangi",
+        "cfs_code_name": "KPM05-045-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7751,
+        12.7977,
+        79.7751,
+        12.7977
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7817,
+          12.8036
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 426,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Poosivakkam",
+        "cfs_code_name": "KPM05-033-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.7817,
+        12.8036,
+        79.7817,
+        12.8036
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.903,
+          12.8329
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 427,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Venbakkam",
+        "cfs_code_name": "KPM05-060-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.903,
+        12.8329,
+        79.903,
+        12.8329
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d1b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8346,
+          12.8802
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 428,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Alapakkam",
+        "cfs_code_name": "KPM05-002-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8346,
+        12.8802,
+        79.8346,
+        12.8802
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.79,
+          12.89
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 429,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Thodur",
+        "cfs_code_name": "KPM05-050-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.79,
+        12.89,
+        79.79,
+        12.89
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8829,
+          12.8315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 430,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Varanavasi",
+        "cfs_code_name": "KPM05-057-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8829,
+        12.8315,
+        79.8829,
+        12.8315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d2d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8474,
+          12.805
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 431,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Nathanallur",
+        "cfs_code_name": "KPM05-025-GROU-CFS002",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8474,
+        12.805,
+        79.8474,
+        12.805
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8267,
+          12.8869
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 432,
+        "district_name": "Kanchipuram",
+        "block_name": "Walajabad",
+        "panchayat_name": "Athivakkam",
+        "cfs_code_name": "KPM05-004-GROU-CFS001",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8267,
+        12.8869,
+        79.8267,
+        12.8869
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8193,
+          12.8193
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 751,
+        "district_name": "Ranipet",
+        "block_name": "Arcot",
+        "panchayat_name": "Arumbakkam",
+        "cfs_code_name": "RPT14-002-CFS02",
+        "crop_name": "Groundnut"
+      },
+      "bbox": [
+        79.8193,
+        12.8193,
+        79.8193,
+        12.8193
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d3f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.737,
+          13.0125
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 815,
+        "district_name": "Ranipet",
+        "block_name": "Nemili",
+        "panchayat_name": "Murungai",
+        "cfs_code_name": "RPT12-027-CFS01",
+        "crop_name": "Brinjal"
+      },
+      "bbox": [
+        79.737,
+        13.0125,
+        79.737,
+        13.0125
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8407,
+          12.9855
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1020,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Kannur",
+        "cfs_code_name": "TVL012-009-AARI-CSS001",
+        "crop_name": "Aari Emroidery"
+      },
+      "bbox": [
+        79.8407,
+        12.9855,
+        79.8407,
+        12.9855
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1691,
+          13.4304
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1021,
+        "district_name": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "panchayat_name": "Rettambedu",
+        "cfs_code_name": "TVL005-050-AARI-CSS002",
+        "crop_name": "Aari Emroidery"
+      },
+      "bbox": [
+        80.1691,
+        13.4304,
+        80.1691,
+        13.4304
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d4c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1401,
+          13.4394
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1022,
+        "district_name": "Thiruvallur",
+        "block_name": "Gummidipoondi",
+        "panchayat_name": "Thervazhi",
+        "cfs_code_name": "TVL005-058-MOBI-CSS003",
+        "crop_name": "Mobile repair training"
+      },
+      "bbox": [
+        80.1401,
+        13.4394,
+        80.1401,
+        13.4394
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8171,
+          13.0636
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1023,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Chitrambakkam",
+        "cfs_code_name": "TVL-012-002-SAMB-CSS006",
+        "crop_name": "Computer Samburani"
+      },
+      "bbox": [
+        79.8171,
+        13.0636,
+        79.8171,
+        13.0636
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d5b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8677,
+          13.0517
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1024,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Erayanmangalam",
+        "cfs_code_name": "TVL-012-004-SAMB-CSS004",
+        "crop_name": "Computer Samburani & Candle Making"
+      },
+      "bbox": [
+        79.8677,
+        13.0517,
+        79.8677,
+        13.0517
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8941,
+          13.0669
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1025,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Nungambakkam",
+        "cfs_code_name": "TVL-012-021-SAMB-CSS005",
+        "crop_name": "Masala Item"
+      },
+      "bbox": [
+        79.8941,
+        13.0669,
+        79.8941,
+        13.0669
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d6b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2599,
+          13.381
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1026,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Lakshmi",
+        "cfs_code_name": "TVL003-051-MASA-CSS007",
+        "crop_name": "Masala Item"
+      },
+      "bbox": [
+        80.2599,
+        13.381,
+        80.2599,
+        13.381
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1905,
+          13.3813
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1536,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Arasur",
+        "cfs_code_name": "TVL003-003-GREE-CFS001",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1905,
+        13.3813,
+        80.1905,
+        13.3813
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1685,
+          13.3723
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1537,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Sompattu",
+        "cfs_code_name": "TVL003-044-BLAC-CFS002",
+        "crop_name": "Black gram"
+      },
+      "bbox": [
+        80.1685,
+        13.3723,
+        80.1685,
+        13.3723
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d7d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.123,
+          13.223
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1538,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Old Erumai Vetti Palayam",
+        "cfs_code_name": "TVL004-009-JASM-CFS003",
+        "crop_name": "Cluster Beans/Jasmine"
+      },
+      "bbox": [
+        80.123,
+        13.223,
+        80.123,
+        13.223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2929,
+          13.3591
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1539,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Kattur",
+        "cfs_code_name": "TVL003-024-GREE-CFS014",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.2929,
+        13.3591,
+        80.2929,
+        13.3591
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d8a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2599,
+          13.381
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1540,
+        "district_name": "Thiruvallur",
+        "block_name": "Minjur",
+        "panchayat_name": "Vanjivakkam",
+        "cfs_code_name": "TVL003-051-GREE-CFS015",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.2599,
+        13.381,
+        80.2599,
+        13.381
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d8f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1334,
+          13.2697
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1541,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Bandikavanur",
+        "cfs_code_name": "TVL004-009-GREE-CFS004",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1334,
+        13.2697,
+        80.1334,
+        13.2697
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1674,
+          13.3136
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1542,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Andarkuppam",
+        "cfs_code_name": "TVL004-005-GREE-CFS005",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1674,
+        13.3136,
+        80.1674,
+        13.3136
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2589,
+          13.2562
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1543,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Seemavaram",
+        "cfs_code_name": "TVL004-031-GREE-CFS006",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.2589,
+        13.2562,
+        80.2589,
+        13.2562
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1d9f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1085,
+          13.3492
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1544,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Pondavakkam",
+        "cfs_code_name": "TVL004-030-VEGE-CFS007",
+        "crop_name": "Vegetables (Ladies Finger)"
+      },
+      "bbox": [
+        80.1085,
+        13.3492,
+        80.1085,
+        13.3492
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1da3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0914,
+          13.3432
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1545,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Pondavakkam",
+        "cfs_code_name": "TVL004-030-GREE-CFS008",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.0914,
+        13.3432,
+        80.0914,
+        13.3432
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1da9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1742,
+          13.263
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1546,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Sothuperumbedu",
+        "cfs_code_name": "TVL004-032-GREE-CFS009",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1742,
+        13.263,
+        80.1742,
+        13.263
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dae",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1779,
+          13.275
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1547,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Jaganathapuram",
+        "cfs_code_name": "TVL004-014-GREE-CFS010",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1779,
+        13.275,
+        80.1779,
+        13.275
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1db3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1353,
+          13.2852
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1548,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Natham",
+        "cfs_code_name": "TVL004-021-GREE-CFS011",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1353,
+        13.2852,
+        80.1353,
+        13.2852
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1db7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1243,
+          13.3238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1549,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Chinnambedu",
+        "cfs_code_name": "TVL004-011-GREE-CFS012",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.1243,
+        13.3238,
+        80.1243,
+        13.3238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dbd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2526,
+          13.2181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1550,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Vitchur",
+        "cfs_code_name": "TVL004-038-GREE-CFS013",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        80.2526,
+        13.2181,
+        80.2526,
+        13.2181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dc3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2224,
+          13.2735
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1551,
+        "district_name": "Thiruvallur",
+        "block_name": "Sholavaram",
+        "panchayat_name": "Gnayiru",
+        "cfs_code_name": "TVL012-041-VEGE-CFS021",
+        "crop_name": "Vegetables (Ladies Finger)"
+      },
+      "bbox": [
+        80.2224,
+        13.2735,
+        80.2224,
+        13.2735
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dc8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.828,
+          13.0875
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1552,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Senji",
+        "cfs_code_name": "TVL012-009-GREE-CFS017",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        79.828,
+        13.0875,
+        79.828,
+        13.0875
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dcf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.854,
+          12.9986
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1553,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Kottaiyur",
+        "cfs_code_name": "TVL012-017-GREE-CFS018",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        79.854,
+        12.9986,
+        79.854,
+        12.9986
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dd5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.869,
+          13.0532
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1554,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Erayamangalam",
+        "cfs_code_name": "TVL012-004-GREE-CFS016",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        79.869,
+        13.0532,
+        79.869,
+        13.0532
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1dda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8521,
+          13.0782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1555,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Pudhumavilangai",
+        "cfs_code_name": "TVL012-027-GREE-CFS019",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        79.8521,
+        13.0782,
+        79.8521,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "community_skill_school.fid--21a93b3a_1a269c8960b_1de2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8327,
+          13.1214
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1205,
+        "tngis_id": null,
+        "object_id": 1556,
+        "district_name": "Thiruvallur",
+        "block_name": "Kadambathur",
+        "panchayat_name": "Vidaiyur",
+        "cfs_code_name": "TVL012-041-GREE-CFS020",
+        "crop_name": "Green gram"
+      },
+      "bbox": [
+        79.8327,
+        13.1214,
+        79.8327,
+        13.1214
+      ]
+    }
+  ],
+  "totalFeatures": 137,
+  "numberMatched": 137,
+  "numberReturned": 137,
+  "timeStamp": "2026-12-12T10:24:43.107Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7219,
+    12.569,
+    80.2929,
+    13.4394
+  ]
+}

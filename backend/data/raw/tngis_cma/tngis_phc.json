@@ -1,0 +1,7477 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "phc.34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9753,
+          12.6847
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "CHENGALPATTU UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7718658573,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 34,
+        "name": "CHENGALPATTU UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9753,
+        12.6847,
+        79.9753,
+        12.6847
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0089,
+          12.7127
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "KATTANKOLATHUR",
+        "facility_n": "Kunnavakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1414738862,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 35,
+        "name": "Kunnavakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0089,
+        12.7127,
+        80.0089,
+        12.7127
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0333,
+          12.791
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Maraimalainagar",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4418766574,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 36,
+        "name": "Maraimalainagar",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0333,
+        12.791,
+        80.0333,
+        12.791
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0897,
+          12.7278
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "KATTANKOLATHUR",
+        "facility_n": "Othivakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6688385258,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 37,
+        "name": "Othivakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0897,
+        12.7278,
+        80.0897,
+        12.7278
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9354,
+          12.7643
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "KATTANKOLATHUR",
+        "facility_n": "Reddipalayam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7861881337,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 38,
+        "name": "Reddipalayam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9354,
+        12.7643,
+        79.9354,
+        12.7643
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0072,
+          12.7586
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "KATTANKOLATHUR",
+        "facility_n": "Singaperumalkoil",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6782352782,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 39,
+        "name": "Singaperumalkoil",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0072,
+        12.7586,
+        80.0072,
+        12.7586
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.949,
+          12.5932
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "MADURANTAKAM",
+        "facility_n": "Padalam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7746782619,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 51,
+        "name": "Padalam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.949,
+        12.5932,
+        79.949,
+        12.5932
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1297,
+          12.9824
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Anakaputhur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113425720,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 53,
+        "name": "Anakaputhur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1297,
+        12.9824,
+        80.1297,
+        12.9824
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1288,
+          12.983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Anukaputhur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4852334285,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 54,
+        "name": "Anukaputhur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1288,
+        12.983,
+        80.1288,
+        12.983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1477,
+          12.9363
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Haridosspuram",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113425548,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 55,
+        "name": "Haridosspuram",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1477,
+        12.9363,
+        80.1477,
+        12.9363
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1833,
+          12.9589
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "KEELKATTALAI UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8642148541,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 56,
+        "name": "KEELKATTALAI UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1833,
+        12.9589,
+        80.1833,
+        12.9589
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1044,
+          12.9261
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Kulakarai St UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113425639,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 57,
+        "name": "Kulakarai St UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1044,
+        12.9261,
+        80.1044,
+        12.9261
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1863,
+          12.9706
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Moovarasampet",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2177674476,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 58,
+        "name": "Moovarasampet",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1863,
+        12.9706,
+        80.1863,
+        12.9706
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1533,
+          12.9672
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "PALLAVARAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6641683864,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 59,
+        "name": "PALLAVARAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1533,
+        12.9672,
+        80.1533,
+        12.9672
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1279,
+          12.9748
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "PAMMAL",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111224687,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 60,
+        "name": "PAMMAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1279,
+        12.9748,
+        80.1279,
+        12.9748
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1362,
+          12.9882
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Pozhichalur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4311486874,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 61,
+        "name": "Pozhichalur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1362,
+        12.9882,
+        80.1362,
+        12.9882
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1152,
+          12.9613
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Thiruneermalai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111231880,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 62,
+        "name": "Thiruneermalai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1152,
+        12.9613,
+        80.1152,
+        12.9613
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1619,
+          12.8758
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Paduvancheri",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8236472372,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 63,
+        "name": "Paduvancheri",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1619,
+        12.8758,
+        80.1619,
+        12.8758
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0975,
+          12.9053
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Peerkankaranai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7428313865,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 64,
+        "name": "Peerkankaranai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0975,
+        12.9053,
+        80.0975,
+        12.9053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.65",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2098,
+          12.8966
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "ST.THOMAS MOUNT",
+        "facility_n": "Perumbakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111226781,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 65,
+        "name": "Perumbakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2098,
+        12.8966,
+        80.2098,
+        12.8966
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1306,
+          12.9208
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "POONDI BAZAAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3748726175,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 66,
+        "name": "POONDI BAZAAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1306,
+        12.9208,
+        80.1306,
+        12.9208
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1556,
+          12.9206
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Sembakkam UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113426140,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 67,
+        "name": "Sembakkam UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1556,
+        12.9206,
+        80.1556,
+        12.9206
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1168,
+          12.9307
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "SUNDARAM COLONY UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4551662515,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 68,
+        "name": "SUNDARAM COLONY UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1168,
+        12.9307,
+        80.1168,
+        12.9307
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1107,
+          12.923
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "WEST TAMBARAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8285537349,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 69,
+        "name": "WEST TAMBARAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1107,
+        12.923,
+        80.1107,
+        12.923
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1162,
+          12.657
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "THIRUPORUR",
+        "facility_n": "Manampathi",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111228738,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 72,
+        "name": "Manampathi",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1162,
+        12.657,
+        80.1162,
+        12.657
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1298,
+          12.7084
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "THIRUPORUR",
+        "facility_n": "Sembakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1127542551,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 73,
+        "name": "Sembakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1298,
+        12.7084,
+        80.1298,
+        12.7084
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.74",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0762,
+          12.7108
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENGALPATTU",
+        "block_name": "Notmapped",
+        "facility_n": "Sirunkundram",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5588544758,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 74,
+        "name": "Sirunkundram",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0762,
+        12.7108,
+        80.0762,
+        12.7108
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ADAMBAKKAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7763245748,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 75,
+        "name": "ADAMBAKKAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ADARSH  VELACHERY II UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7772664574,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 76,
+        "name": "ADARSH  VELACHERY II UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.77",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2617,
+          13.0012
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ADYAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8436457355,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 77,
+        "name": "ADYAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2617,
+        13.0012,
+        80.2617,
+        13.0012
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ALANDUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6733366774,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 78,
+        "name": "ALANDUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.79",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2181,
+          13.0686
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AMINJIKARAI EAST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4467753549,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 79,
+        "name": "AMINJIKARAI EAST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2181,
+        13.0686,
+        80.2181,
+        13.0686
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.80",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2095,
+          13.0699
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AMINJIKARAI WEST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4277356475,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 80,
+        "name": "AMINJIKARAI WEST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2095,
+        13.0699,
+        80.2095,
+        13.0699
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.81",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AMS II UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8638412281,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 81,
+        "name": "AMS II UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2023,
+          13.0374
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ASHOK  NAGAR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3753113152,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 82,
+        "name": "ASHOK  NAGAR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2023,
+        13.0374,
+        80.2023,
+        13.0374
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2305,
+          13.0994
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AYANAVARAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5184387545,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 83,
+        "name": "AYANAVARAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2305,
+        13.0994,
+        80.2305,
+        13.0994
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.257,
+          13.0352
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "BEEMANNANPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6128386387,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 84,
+        "name": "BEEMANNANPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.257,
+        13.0352,
+        80.257,
+        13.0352
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2429,
+          13.0725
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "CHETPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6665111669,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 85,
+        "name": "CHETPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2429,
+        13.0725,
+        80.2429,
+        13.0725
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.86",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2023,
+          13.0572
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "CPWD  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5813673489,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 86,
+        "name": "CPWD  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2023,
+        13.0572,
+        80.2023,
+        13.0572
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2123,
+          13.0374
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "FPAI  ASHOK NAGAR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8413447262,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 87,
+        "name": "FPAI  ASHOK NAGAR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2123,
+        13.0374,
+        80.2123,
+        13.0374
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.276,
+          13.0639
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GOVERNMENT KGH  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6584245861,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 88,
+        "name": "GOVERNMENT KGH  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.276,
+        13.0639,
+        80.276,
+        13.0639
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.89",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2209,
+          13.0786
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GOVERNMENT KMC HOSPITAL UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8817415477,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 89,
+        "name": "GOVERNMENT KMC HOSPITAL UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2209,
+        13.0786,
+        80.2209,
+        13.0786
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2166,
+          13.0199
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GUINDY WEST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5455126259,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 90,
+        "name": "GUINDY WEST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2166,
+        13.0199,
+        80.2166,
+        13.0199
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KANAMAPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3354251518,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 91,
+        "name": "KANAMAPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2707,
+        13.0827,
+        80.2707,
+        13.0827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.92",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.234,
+          13.0701
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KILPAUK UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1246468449,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 92,
+        "name": "KILPAUK UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.234,
+        13.0701,
+        80.234,
+        13.0701
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.93",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          13.0278
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KODAMBAKKAM  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5677771387,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 93,
+        "name": "KODAMBAKKAM  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        13.0278,
+        80.2083,
+        13.0278
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.94",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2418,
+          13.0235
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KOTTURPURAM  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6481864236,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 94,
+        "name": "KOTTURPURAM  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2418,
+        13.0235,
+        80.2418,
+        13.0235
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.95",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2663,
+          13.0541
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KRISHNAMPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4533574440,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 95,
+        "name": "KRISHNAMPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2663,
+        13.0541,
+        80.2663,
+        13.0541
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2209,
+          13.0383
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KUMARAN NAGAR NORTH  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5433743738,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 96,
+        "name": "KUMARAN NAGAR NORTH  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2209,
+        13.0383,
+        80.2209,
+        13.0383
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.97",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2605,
+          13.0279
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Mandaveli",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113433617,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 97,
+        "name": "Mandaveli",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2605,
+        13.0279,
+        80.2605,
+        13.0279
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.98",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2453,
+          13.0755
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MANGALAPURAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2715226524,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 98,
+        "name": "MANGALAPURAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2453,
+        13.0755,
+        80.2453,
+        13.0755
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2123,
+          13.0374
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "M G R NAGAR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5768417346,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 99,
+        "name": "M G R NAGAR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2123,
+        13.0374,
+        80.2123,
+        13.0374
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.100",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.274,
+          13.0518
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MIRSH AIBPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7548263768,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 100,
+        "name": "MIRSH AIBPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.274,
+        13.0518,
+        80.274,
+        13.0518
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.101",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2142,
+          13.0665
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "M.M.D.A.COLONY UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2777666344,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 101,
+        "name": "M.M.D.A.COLONY UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2142,
+        13.0665,
+        80.2142,
+        13.0665
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.102",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Mugalivakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111218440,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 102,
+        "name": "Mugalivakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.103",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2305,
+          13.1013
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "NAGAMMIYAR NAGAR SOUTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5315636125,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 103,
+        "name": "NAGAMMIYAR NAGAR SOUTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2305,
+        13.1013,
+        80.2305,
+        13.1013
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.104",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "NANGANALLUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1827544741,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 104,
+        "name": "NANGANALLUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.105",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "N.N.NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5743741869,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 105,
+        "name": "N.N.NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.106",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Other Public Facilities",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 0,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 106,
+        "name": "Other Public Facilities",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.107",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PALAVANTHANGAL  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5885147347,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 107,
+        "name": "PALAVANTHANGAL  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.108",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.236,
+          13.0858
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PANNER SELVAM NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5447244574,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 108,
+        "name": "PANNER SELVAM NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.236,
+        13.0858,
+        80.236,
+        13.0858
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.109",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2301,
+          13.06
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERIYAR NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6113848474,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 109,
+        "name": "PERIYAR NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2301,
+        13.06,
+        80.2301,
+        13.06
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.110",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2522,
+          13.0879
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PURASAIWALKAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4386826145,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 110,
+        "name": "PURASAIWALKAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2522,
+        13.0879,
+        80.2522,
+        13.0879
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.111",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2388,
+          13.058
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PUSHPA NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4442881175,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 111,
+        "name": "PUSHPA NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2388,
+        13.058,
+        80.2388,
+        13.058
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2673,
+          13.0213
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "R.A.PURAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4234431486,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 112,
+        "name": "R.A.PURAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2673,
+        13.0213,
+        80.2673,
+        13.0213
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.113",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2619,
+          13.0518
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ROYAPETTAH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1828742732,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 113,
+        "name": "ROYAPETTAH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2619,
+        13.0518,
+        80.2619,
+        13.0518
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.114",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SAIDAPET EOC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7566741877,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 114,
+        "name": "SAIDAPET EOC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.115",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2149,
+          13.0282
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SAIDAPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8717287711,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 115,
+        "name": "SAIDAPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2149,
+        13.0282,
+        80.2149,
+        13.0282
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.116",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.215,
+          13.0279
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SAIDAPET WEST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8733134673,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 116,
+        "name": "SAIDAPET WEST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.215,
+        13.0279,
+        80.215,
+        13.0279
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.117",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2752,
+          13.0299
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SANTHOME UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2245211632,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 117,
+        "name": "SANTHOME UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2752,
+        13.0299,
+        80.2752,
+        13.0299
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1443,
+          12.9482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SHENOY NAGAR EOC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1378628463,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 118,
+        "name": "SHENOY NAGAR EOC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1443,
+        12.9482,
+        80.1443,
+        12.9482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2248,
+          13.0754
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SHENOY NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5648475720,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 119,
+        "name": "SHENOY NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2248,
+        13.0754,
+        80.2248,
+        13.0754
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2359,
+          13.0505
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "S.M.NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8234714585,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 120,
+        "name": "S.M.NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2359,
+        13.0505,
+        80.2359,
+        13.0505
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.121",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2513,
+          12.9899
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SRKV UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4873537718,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 121,
+        "name": "SRKV UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2513,
+        12.9899,
+        80.2513,
+        12.9899
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.122",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.248,
+          13.0377
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "TEYNAMPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4667316873,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 122,
+        "name": "TEYNAMPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.248,
+        13.0377,
+        80.248,
+        13.0377
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.123",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2595,
+          12.983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "THIRUVANMIYUR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1721411542,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 123,
+        "name": "THIRUVANMIYUR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2595,
+        12.983,
+        80.2595,
+        12.983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.124",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2519,
+          13.0535
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "THOUSAND LIGHT  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3337727733,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 124,
+        "name": "THOUSAND LIGHT  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2519,
+        13.0535,
+        80.2519,
+        13.0535
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.125",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2337,
+          13.0405
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "T NAGAR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4277652840,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 125,
+        "name": "T NAGAR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2337,
+        13.0405,
+        80.2337,
+        13.0405
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.126",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2119,
+          12.991
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "TNHB Colony  Adambakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113434128,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 126,
+        "name": "TNHB Colony  Adambakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2119,
+        12.991,
+        80.2119,
+        12.991
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.127",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.278,
+          13.0512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "TRIPLICANE UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1273161651,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 127,
+        "name": "TRIPLICANE UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.278,
+        13.0512,
+        80.278,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.128",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2261,
+          13.0584
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VADAPALANI EAST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4674335825,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 128,
+        "name": "VADAPALANI EAST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2261,
+        13.0584,
+        80.2261,
+        13.0584
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.129",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2221,
+          13.0551
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VADAPALANI UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8128178731,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 129,
+        "name": "VADAPALANI UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2221,
+        13.0551,
+        80.2221,
+        13.0551
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.130",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2132,
+          13.0502
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VADAPALANI  WEST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5746348712,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 130,
+        "name": "VADAPALANI  WEST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2132,
+        13.0502,
+        80.2132,
+        13.0502
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.131",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2299,
+          12.9863
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VELACHERY  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6284172787,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 131,
+        "name": "VELACHERY  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2299,
+        12.9863,
+        80.2299,
+        12.9863
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.132",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2464,
+          13.0029
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VHS UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2834633287,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 132,
+        "name": "VHS UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2464,
+        13.0029,
+        80.2464,
+        13.0029
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.133",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2117,
+          13.1083
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Villivakkam III",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435539,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 133,
+        "name": "Villivakkam III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2117,
+        13.1083,
+        80.2117,
+        13.1083
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.134",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2002,
+          13.1009
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VILLIWAKKAM  II UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8172387428,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 134,
+        "name": "VILLIWAKKAM  II UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2002,
+        13.1009,
+        80.2002,
+        13.1009
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.135",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2002,
+          13.1009
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VILLIWAKKAM I UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3515251852,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 135,
+        "name": "VILLIWAKKAM I UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2002,
+        13.1009,
+        80.2002,
+        13.1009
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.136",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1942,
+          13.0669
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VIRUGAMBAKKAM  II UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3382287666,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 136,
+        "name": "VIRUGAMBAKKAM  II UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1942,
+        13.0669,
+        80.1942,
+        13.0669
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1964,
+          13.052
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VIRUGAMBAKKAM   I  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1748762349,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 137,
+        "name": "VIRUGAMBAKKAM   I  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1964,
+        13.052,
+        80.1964,
+        13.052
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2343,
+          13.0302
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VOC NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8436661444,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 138,
+        "name": "VOC NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2343,
+        13.0302,
+        80.2343,
+        13.0302
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.139",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2602,
+          13.0552
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ZAMBAZAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4483855328,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 139,
+        "name": "ZAMBAZAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2602,
+        13.0552,
+        80.2602,
+        13.0552
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.140",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Athipet",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113432650,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 140,
+        "name": "Athipet",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.141",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KORATTUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6321611334,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 141,
+        "name": "KORATTUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.142",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Meenabedu",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113432718,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 142,
+        "name": "Meenabedu",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MUGAPAIR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1116654235,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 143,
+        "name": "MUGAPAIR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Mugappair E",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5821321253,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 144,
+        "name": "Mugappair E",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.145",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ORAGADAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7481642341,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 145,
+        "name": "ORAGADAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PADI UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2424178834,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 146,
+        "name": "PADI UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VARADARAJAPURAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3437841459,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 147,
+        "name": "VARADARAJAPURAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1164,
+          13.1068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VENKATAPURAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3374835365,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 148,
+        "name": "VENKATAPURAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1164,
+        13.1068,
+        80.1164,
+        13.1068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Kamarajar Salai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1116654177,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 149,
+        "name": "Kamarajar Salai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Maduravoyal",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113433161,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 150,
+        "name": "Maduravoyal",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Nerkundram I",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113433252,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 151,
+        "name": "Nerkundram I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Porur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6518383747,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 152,
+        "name": "Porur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Ramapuram",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113433559,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 153,
+        "name": "Ramapuram",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.233,
+          13.1211
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AGARAM NORTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1241455318,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 154,
+        "name": "AGARAM NORTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.233,
+        13.1211,
+        80.233,
+        13.1211
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2319,
+          13.1096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AGARAM SOUTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5246155526,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 155,
+        "name": "AGARAM SOUTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2319,
+        13.1096,
+        80.2319,
+        13.1096
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2425,
+          13.0899
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AMBAL UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4455484537,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 156,
+        "name": "AMBAL UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2425,
+        13.0899,
+        80.2425,
+        13.0899
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2859,
+          13.098
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "AMMAN KOIL SOUTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3687224463,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 157,
+        "name": "AMMAN KOIL SOUTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2859,
+        13.098,
+        80.2859,
+        13.098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2049,
+          13.1091
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Anjugam Nagar UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6624438633,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 158,
+        "name": "Anjugam Nagar UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2049,
+        13.1091,
+        80.2049,
+        13.1091
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2635,
+          13.0987
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "BESANT NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2161561432,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 159,
+        "name": "BESANT NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2635,
+        13.0987,
+        80.2635,
+        13.0987
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2865,
+          13.0962
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "B.R.N.GARDEN UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2747317440,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 160,
+        "name": "B.R.N.GARDEN UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2865,
+        13.0962,
+        80.2865,
+        13.0962
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2649,
+          13.0914
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "CHOOLAI UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4487322424,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 161,
+        "name": "CHOOLAI UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2649,
+        13.0914,
+        80.2649,
+        13.0914
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2572,
+          13.0948
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "C.S.NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2415411269,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 162,
+        "name": "C.S.NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2572,
+        13.0948,
+        80.2572,
+        13.0948
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.163",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2775,
+          13.1382
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Dr R K NAGAR NORTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5376461884,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 163,
+        "name": "Dr R K NAGAR NORTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2775,
+        13.1382,
+        80.2775,
+        13.1382
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.164",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2725,
+          13.1113
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Dr.R.K.NAGAR SOUTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8514337388,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 164,
+        "name": "Dr.R.K.NAGAR SOUTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2725,
+        13.1113,
+        80.2725,
+        13.1113
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.165",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2818,
+          13.1129
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Dr.V.R.NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7368167677,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 165,
+        "name": "Dr.V.R.NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2818,
+        13.1129,
+        80.2818,
+        13.1129
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.166",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2596,
+          13.1112
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ELANGO NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3618348183,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 166,
+        "name": "ELANGO NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2596,
+        13.1112,
+        80.2596,
+        13.1112
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.167",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2836,
+          13.1118
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GOVERNMENT RSRM HOSPITAL UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6257747649,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 167,
+        "name": "GOVERNMENT RSRM HOSPITAL UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2836,
+        13.1118,
+        80.2836,
+        13.1118
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.168",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2661,
+          13.0703
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GOVERNMENT WOMEN AND CHILREN UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6737855855,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 168,
+        "name": "GOVERNMENT WOMEN AND CHILREN UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2661,
+        13.0703,
+        80.2661,
+        13.0703
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.169",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2956,
+          13.1369
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "GRACE GARDEN UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7865873611,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 169,
+        "name": "GRACE GARDEN UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2956,
+        13.1369,
+        80.2956,
+        13.1369
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.170",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2946,
+          13.1024
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "HARBOUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3637833330,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 170,
+        "name": "HARBOUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2946,
+        13.1024,
+        80.2946,
+        13.1024
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.171",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2774,
+          13.1031
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "IRCH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3416682783,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 171,
+        "name": "IRCH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2774,
+        13.1031,
+        80.2774,
+        13.1031
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.172",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2872,
+          13.1308
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "JEEVA NAGAR NORTH   UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3868714233,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 172,
+        "name": "JEEVA NAGAR NORTH   UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2872,
+        13.1308,
+        80.2872,
+        13.1308
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.173",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2885,
+          13.1246
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "JEEVA NAGAR SOUTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8417618348,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 173,
+        "name": "JEEVA NAGAR SOUTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2885,
+        13.1246,
+        80.2885,
+        13.1246
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.174",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2446,
+          13.1104
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Kannabiran",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113431751,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 174,
+        "name": "Kannabiran",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2446,
+        13.1104,
+        80.2446,
+        13.1104
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.175",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2578,
+          13.1295
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KODUNGAIYUR  II  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3881527687,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 175,
+        "name": "KODUNGAIYUR  II  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2578,
+        13.1295,
+        80.2578,
+        13.1295
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.176",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2477,
+          13.1247
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KODUNGAIYUR I UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4418533776,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 176,
+        "name": "KODUNGAIYUR I UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2477,
+        13.1247,
+        80.2477,
+        13.1247
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.177",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2035,
+          13.1171
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Kolathur II",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8733831450,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 177,
+        "name": "Kolathur II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2035,
+        13.1171,
+        80.2035,
+        13.1171
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.178",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2748,
+          13.1041
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KONDITHOPE UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4778333528,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 178,
+        "name": "KONDITHOPE UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2748,
+        13.1041,
+        80.2748,
+        13.1041
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.179",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2799,
+          13.1274
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KORUKKUPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2667374462,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 179,
+        "name": "KORUKKUPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2799,
+        13.1274,
+        80.2799,
+        13.1274
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.180",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Lakshmipuram",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113432148,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 180,
+        "name": "Lakshmipuram",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.181",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MADHAVARAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7864576629,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 181,
+        "name": "MADHAVARAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.182",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2514,
+          13.0972
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "MARAI MALAI ADIGAL NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4854876150,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 182,
+        "name": "MARAI MALAI ADIGAL NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2514,
+        13.0972,
+        80.2514,
+        13.0972
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.183",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2382,
+          13.1011
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "NAGAMMAIAR NAGAR NORTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5521561851,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 183,
+        "name": "NAGAMMAIAR NAGAR NORTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2382,
+        13.1011,
+        80.2382,
+        13.1011
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.184",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2656,
+          13.0201
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "NEHRU NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2656215569,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 184,
+        "name": "NEHRU NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2656,
+        13.0201,
+        80.2656,
+        13.0201
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.185",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "NEW WASHERMENPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8331428378,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 185,
+        "name": "NEW WASHERMENPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.186",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2504,
+          13.1165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERAMBUR EAST UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6432866827,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 186,
+        "name": "PERAMBUR EAST UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2504,
+        13.1165,
+        80.2504,
+        13.1165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.187",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2592,
+          13.1251
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERAMBUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8216116619,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 187,
+        "name": "PERAMBUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2592,
+        13.1251,
+        80.2592,
+        13.1251
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.188",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2627,
+          13.0849
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERIYAR THIDAL UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3251828889,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 188,
+        "name": "PERIYAR THIDAL UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2627,
+        13.0849,
+        80.2627,
+        13.0849
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.189",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERUMALPET EOC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7524524886,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 189,
+        "name": "PERUMALPET EOC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.190",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.257,
+          13.0886
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PERUMALPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6178136880,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 190,
+        "name": "PERUMALPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.257,
+        13.0886,
+        80.257,
+        13.0886
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.191",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2752,
+          13.0927
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "P.K.GARDEN UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2276611130,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 191,
+        "name": "P.K.GARDEN UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2752,
+        13.0927,
+        80.2752,
+        13.0927
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.192",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2609,
+          13.1012
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "PULIANTHOPE UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8772524438,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 192,
+        "name": "PULIANTHOPE UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2609,
+        13.1012,
+        80.2609,
+        13.1012
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.193",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.1607
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Puzhal",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113432569,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 193,
+        "name": "Puzhal",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.1607,
+        80.2179,
+        13.1607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.194",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2661,
+          13.1176
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SANJEEVARAYANPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8674715829,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 194,
+        "name": "SANJEEVARAYANPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2661,
+        13.1176,
+        80.2661,
+        13.1176
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.195",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2386,
+          13.1116
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SEMBIUM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6421787851,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 195,
+        "name": "SEMBIUM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2386,
+        13.1116,
+        80.2386,
+        13.1116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.196",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.281,
+          13.0983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SEVEN WELLS UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8154831872,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 196,
+        "name": "SEVEN WELLS UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.281,
+        13.0983,
+        80.281,
+        13.0983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.197",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2317,
+          13.116
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SIRUVALLUR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6362728831,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 197,
+        "name": "SIRUVALLUR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2317,
+        13.116,
+        80.2317,
+        13.116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.198",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2936,
+          13.1182
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "TONDIARPET UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1221548157,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 198,
+        "name": "TONDIARPET UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2936,
+        13.1182,
+        80.2936,
+        13.1182
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.199",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2618,
+          13.1248
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "VYASARPADI NORTH UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1447834530,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 199,
+        "name": "VYASARPADI NORTH UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2618,
+        13.1248,
+        80.2618,
+        13.1248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.200",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2529,
+          13.1047
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "WADIA NAGAR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2668242874,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 200,
+        "name": "WADIA NAGAR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2529,
+        13.1047,
+        80.2529,
+        13.1047
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.201",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Jalladayanpet UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113434219,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 201,
+        "name": "Jalladayanpet UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.202",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KANNAGI NAGAR EOC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113855629,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 202,
+        "name": "KANNAGI NAGAR EOC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.203",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Kannagi Nagar UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435356,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 203,
+        "name": "Kannagi Nagar UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.204",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Madipakkam UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435174,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 204,
+        "name": "Madipakkam UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.205",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Neelangarai UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435414,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 205,
+        "name": "Neelangarai UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.206",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2707,
+          13.0827
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Palavakkam UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435232,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 206,
+        "name": "Palavakkam UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2707,
+        13.0827,
+        80.2707,
+        13.0827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.207",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Pallikaranai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4426184430,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 207,
+        "name": "Pallikaranai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.208",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Puzhuthivakkam UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435265,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 208,
+        "name": "Puzhuthivakkam UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.209",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Semmanchery UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1833647348,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 209,
+        "name": "Semmanchery UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.210",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Shozhinganallur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1116654268,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 210,
+        "name": "Shozhinganallur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.211",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2083,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Thoraipakkam UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7462377545,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 211,
+        "name": "Thoraipakkam UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2083,
+        12.8916,
+        80.2083,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.212",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "ERNAVOOR UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8863342625,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 212,
+        "name": "ERNAVOOR UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.213",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KATHIVAKKAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3325261521,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 213,
+        "name": "KATHIVAKKAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.214",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "KUPPAM UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4213877675,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 214,
+        "name": "KUPPAM UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.215",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Mannali New Town UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4243732684,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 215,
+        "name": "Mannali New Town UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.216",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "Mannali UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8343176767,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 216,
+        "name": "Mannali UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.217",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "SATHANKADU UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4625363884,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 217,
+        "name": "SATHANKADU UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.218",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "THANGAL UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8638516388,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 218,
+        "name": "THANGAL UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.219",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "CHENNAI",
+        "block_name": "Notmapped",
+        "facility_n": "THIRUVOTTIYUR  UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4856574811,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 219,
+        "name": "THIRUVOTTIYUR  UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2436,
+        13.064,
+        80.2436,
+        13.064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.555",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8033,
+          12.7844
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KANCHIPURAM",
+        "facility_n": "Avalore",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8776646526,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 555,
+        "name": "Avalore",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8033,
+        12.7844,
+        79.8033,
+        12.7844
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.556",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7617,
+          12.8061
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "WALAJABAD",
+        "facility_n": "Ayyampettai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4445337662,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 556,
+        "name": "Ayyampettai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7617,
+        12.8061,
+        79.7617,
+        12.8061
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.558",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7581,
+          12.7645
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KANCHIPURAM",
+        "facility_n": "Keelperamanallur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8422654387,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 558,
+        "name": "Keelperamanallur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7581,
+        12.7645,
+        79.7581,
+        12.7645
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.560",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7335,
+          12.8055
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KANCHIPURAM",
+        "facility_n": "Nathapettai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113425332,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 560,
+        "name": "Nathapettai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7335,
+        12.8055,
+        79.7335,
+        12.8055
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.565",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9142,
+          12.8158
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KUNNATTUR",
+        "facility_n": "Elichur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4734815378,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 565,
+        "name": "Elichur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9142,
+        12.8158,
+        79.9142,
+        12.8158
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.566",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.11,
+          13.0305
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KUNNATTUR",
+        "facility_n": "MANGADU UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111217871,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 566,
+        "name": "MANGADU UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.11,
+        13.0305,
+        80.11,
+        13.0305
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.567",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8771,
+          12.93
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "SRIPERUMBUDUR",
+        "facility_n": "MOLACHUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7568268424,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 567,
+        "name": "MOLACHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8771,
+        12.93,
+        79.8771,
+        12.93
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.568",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0215,
+          12.8873
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KUNNATTUR",
+        "facility_n": "Padappai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111218689,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 568,
+        "name": "Padappai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0215,
+        12.8873,
+        80.0215,
+        12.8873
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.569",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9118,
+          12.8506
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "SRIPERUMBUDUR",
+        "facility_n": "Panrutti",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3162271138,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 569,
+        "name": "Panrutti",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9118,
+        12.8506,
+        79.9118,
+        12.8506
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.570",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.043,
+          12.9544
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "KUNNATTUR",
+        "facility_n": "Somangalam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111218747,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 570,
+        "name": "Somangalam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.043,
+        12.9544,
+        80.043,
+        12.9544
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.571",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9323,
+          12.8937
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "SRIPERUMBUDUR",
+        "facility_n": "Vallam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4458826262,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 571,
+        "name": "Vallam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9323,
+        12.8937,
+        79.9323,
+        12.8937
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.572",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8951,
+          12.7195
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "UTTIRAMERUR",
+        "facility_n": "Gurumancherry",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111237283,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 572,
+        "name": "Gurumancherry",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8951,
+        12.7195,
+        79.8951,
+        12.7195
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.574",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8233,
+          12.7094
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "UTTIRAMERUR",
+        "facility_n": "Padur",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5686326488,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 574,
+        "name": "Padur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8233,
+        12.7094,
+        79.8233,
+        12.7094
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.575",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8894,
+          12.6745
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "UTTIRAMERUR",
+        "facility_n": "Salavakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3227745878,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 575,
+        "name": "Salavakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8894,
+        12.6745,
+        79.8894,
+        12.6745
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.576",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7544,
+          12.617
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "UTTIRAMERUR",
+        "facility_n": "UTHIRAMERUR UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111232870,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 576,
+        "name": "UTHIRAMERUR UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7544,
+        12.617,
+        79.7544,
+        12.617
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.577",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8452,
+          12.8288
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "KANCHIPURAM",
+        "block_name": "WALAJABAD",
+        "facility_n": "Thenneri",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111233860,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 577,
+        "name": "Thenneri",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8452,
+        12.8288,
+        79.8452,
+        12.8288
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1332",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1343,
+          13.0982
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "VILLIVAKKAM",
+        "facility_n": "Ayappakkam",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8182187347,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1332,
+        "name": "Ayappakkam",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1343,
+        13.0982,
+        80.1343,
+        13.0982
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1333",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0613,
+          13.1779
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "VILLIVAKKAM",
+        "facility_n": "KADAVUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6467338718,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1333,
+        "name": "KADAVUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0613,
+        13.1779,
+        80.0613,
+        13.1779
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1334",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1233,
+          13.1436
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Mittnamallee UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8168414673,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1334,
+        "name": "Mittnamallee UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1233,
+        13.1436,
+        80.1233,
+        13.1436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1335",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0816,
+          13.173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "VILLIVAKKAM",
+        "facility_n": "Morai",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111355481,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1335,
+        "name": "Morai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0816,
+        13.173,
+        80.0816,
+        13.173
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1336",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0838,
+          13.0788
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Paruthipattu UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8486166757,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1336,
+        "name": "Paruthipattu UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0838,
+        13.0788,
+        80.0838,
+        13.0788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1337",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1141,
+          13.053
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Periyar Nagar",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113434151,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1337,
+        "name": "Periyar Nagar",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1141,
+        13.053,
+        80.1141,
+        13.053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1338",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1223,
+          13.1206
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Solambedu",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113435141,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1338,
+        "name": "Solambedu",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1223,
+        13.1206,
+        80.1223,
+        13.1206
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1339",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1233,
+          13.1436
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Thandurai UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7737578224,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1339,
+        "name": "Thandurai UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1233,
+        13.1436,
+        80.1233,
+        13.1436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1340",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1238,
+          13.107
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Thirumullaivoyal UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3326884651,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1340,
+        "name": "Thirumullaivoyal UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1238,
+        13.107,
+        80.1238,
+        13.107
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1341",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2222,
+          13.1912
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "PULAL",
+        "facility_n": "VILANGADUPAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6466872360,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1341,
+        "name": "VILANGADUPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2222,
+        13.1912,
+        80.2222,
+        13.1912
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1342",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0838,
+          13.0788
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "Notmapped",
+        "facility_n": "Vilinjiampakkam UHP",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6244427768,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1342,
+        "name": "Vilinjiampakkam UHP",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0838,
+        13.0788,
+        80.0838,
+        13.0788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1343",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0735,
+          13.534
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "AARAMBAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111326680,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1343,
+        "name": "AARAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0735,
+        13.534,
+        80.0735,
+        13.534
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1344",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9765,
+          13.3952
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "KANNANKOTTAI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8637276331,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1344,
+        "name": "KANNANKOTTAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9765,
+        13.3952,
+        79.9765,
+        13.3952
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1345",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1498,
+          13.3621
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "KAVARAPETTAI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111326748,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1345,
+        "name": "KAVARAPETTAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1498,
+        13.3621,
+        80.1498,
+        13.3621
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1346",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0025,
+          13.4476
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "MADHARPAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5233315257,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1346,
+        "name": "MADHARPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0025,
+        13.4476,
+        80.0025,
+        13.4476
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1347",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1522,
+          13.486
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "GUMMIDIPUNDI",
+        "facility_n": "SUNNAMBUKULAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111327373,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1347,
+        "name": "SUNNAMBUKULAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1522,
+        13.486,
+        80.1522,
+        13.486
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1353",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1121,
+          13.2098
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "SHOLAVARAM",
+        "facility_n": "ALAMATHI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111327829,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1353,
+        "name": "ALAMATHI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1121,
+        13.2098,
+        80.1121,
+        13.2098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1354",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0854,
+          13.3339
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "SHOLAVARAM",
+        "facility_n": "ARANI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1442584387,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1354,
+        "name": "ARANI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0854,
+        13.3339,
+        80.0854,
+        13.3339
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1355",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.294,
+          13.2616
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "MINJUR",
+        "facility_n": "ATHIPATTU",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1444454761,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1355,
+        "name": "ATHIPATTU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.294,
+        13.2616,
+        80.294,
+        13.2616
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1356",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2028,
+          13.4528
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "MINJUR",
+        "facility_n": "DEVAMPATTU",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7544465672,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1356,
+        "name": "DEVAMPATTU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2028,
+        13.4528,
+        80.2028,
+        13.4528
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1357",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.284,
+          13.3575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "MINJUR",
+        "facility_n": "KATTUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1826222216,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1357,
+        "name": "KATTUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.284,
+        13.3575,
+        80.284,
+        13.3575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1358",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.3853
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "MINJUR",
+        "facility_n": "MEDHUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111327738,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1358,
+        "name": "MEDHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.3853,
+        80.2179,
+        13.3853
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1359",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1731,
+          13.2035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "SHOLAVARAM",
+        "facility_n": "PADIANALLUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1834437814,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1359,
+        "name": "PADIANALLUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1731,
+        13.2035,
+        80.1731,
+        13.2035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1360",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1489,
+          13.2855
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "SHOLAVARAM",
+        "facility_n": "PANCHETTY",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2832185884,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1360,
+        "name": "PANCHETTY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1489,
+        13.2855,
+        80.1489,
+        13.2855
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1361",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1072,
+          13.0494
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "POONAMALLEE",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 5733376833,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1361,
+        "name": "POONAMALLEE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1072,
+        13.0494,
+        80.1072,
+        13.0494
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1362",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1072,
+          13.0494
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "POONAMALLEE UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3577534740,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1362,
+        "name": "POONAMALLEE UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1072,
+        13.0494,
+        80.1072,
+        13.0494
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1363",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0628,
+          13.0918
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "SORANCHERRY",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8331467731,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1363,
+        "name": "SORANCHERRY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0628,
+        13.0918,
+        80.0628,
+        13.0918
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1364",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0561,
+          13.0563
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "THIRUMALAZHISAI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8236143841,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1364,
+        "name": "THIRUMALAZHISAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0561,
+        13.0563,
+        80.0561,
+        13.0563
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1365",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.027,
+          13.116
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONAMALLEE",
+        "facility_n": "THIRUNINDRAVUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 6773433187,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1365,
+        "name": "THIRUNINDRAVUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.027,
+        13.116,
+        80.027,
+        13.116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1366",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8637,
+          13.1034
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "KADAMBATHUR",
+        "facility_n": "KADAMBATHUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4516782481,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1366,
+        "name": "KADAMBATHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8637,
+        13.1034,
+        79.8637,
+        13.1034
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1367",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9375,
+          13.161
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVALLUR",
+        "facility_n": "KALAYANAKUPPAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8862572586,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1367,
+        "name": "KALAYANAKUPPAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9375,
+        13.161,
+        79.9375,
+        13.161
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1368",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9588,
+          13.0547
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "KADAMBATHUR",
+        "facility_n": "PAPPARAMPAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111327670,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1368,
+        "name": "PAPPARAMPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9588,
+        13.0547,
+        79.9588,
+        13.0547
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1369",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8215,
+          13.1534
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONDI",
+        "facility_n": "PATTARAIPERUMBUDUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2456832845,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1369,
+        "name": "PATTARAIPERUMBUDUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8215,
+        13.1534,
+        79.8215,
+        13.1534
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1370",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9926,
+          13.114
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVALLUR",
+        "facility_n": "PERUMALPATTU",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2425888233,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1370,
+        "name": "PERUMALPATTU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9926,
+        13.114,
+        79.9926,
+        13.114
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1371",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8761,
+          13.2082
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "POONDI",
+        "facility_n": "POONDI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8662541880,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1371,
+        "name": "POONDI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8761,
+        13.2082,
+        79.8761,
+        13.2082
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1372",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0164,
+          13.159
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVALLUR",
+        "facility_n": "PULIYUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 2488352341,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1372,
+        "name": "PULIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0164,
+        13.159,
+        80.0164,
+        13.159
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1373",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1229,
+          13.0789
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "VILLIVAKKAM",
+        "facility_n": "THIRUVERKADU",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111332779,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1373,
+        "name": "THIRUVERKADU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1229,
+        13.0789,
+        80.1229,
+        13.0789
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1374",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.915,
+          13.1253
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVALLUR",
+        "facility_n": "Tiruvallur UPHC",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1111332472,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1374,
+        "name": "Tiruvallur UPHC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.915,
+        13.1253,
+        79.915,
+        13.1253
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1375",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9012,
+          13.0083
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "KADAMBATHUR",
+        "facility_n": "ULUNDAI",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4316883810,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1375,
+        "name": "ULUNDAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9012,
+        13.0083,
+        79.9012,
+        13.0083
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1376",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0145,
+          13.2533
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "ELLAPURAM",
+        "facility_n": "VENGAL",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4186477719,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1376,
+        "name": "VENGAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0145,
+        13.2533,
+        80.0145,
+        13.2533
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1377",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8294,
+          13.1165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "KADAMBATHUR",
+        "facility_n": "VIDAIYUR",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 3522412133,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1377,
+        "name": "VIDAIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8294,
+        13.1165,
+        79.8294,
+        13.1165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1378",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7565,
+          13.2038
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "TIRUVELANGADU",
+        "facility_n": "KANAKAMMA CHATRAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 7814578352,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1378,
+        "name": "KANAKAMMA CHATRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7565,
+        13.2038,
+        79.7565,
+        13.2038
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1383",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9808,
+          13.2784
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "ELLAPURAM",
+        "facility_n": "ENAMPAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 4662454836,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1383,
+        "name": "ENAMPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9808,
+        13.2784,
+        79.9808,
+        13.2784
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1384",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0646,
+          13.2305
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "ELLAPURAM",
+        "facility_n": "Guruvoyal",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 1113856619,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1384,
+        "name": "Guruvoyal",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0646,
+        13.2305,
+        80.0646,
+        13.2305
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "phc.1385",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9744,
+          13.3096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_n": "THIRUVALLUR",
+        "block_name": "ELLAPURAM",
+        "facility_n": "LACHIVAKKAM",
+        "health_fac": "Primary Health Centre",
+        "nin_no": 8537326863,
+        "layer_id": 1449,
+        "tngis_id": 0,
+        "object_id": 1385,
+        "name": "LACHIVAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9744,
+        13.3096,
+        79.9744,
+        13.3096
+      ]
+    }
+  ],
+  "totalFeatures": 233,
+  "numberMatched": 233,
+  "numberReturned": 233,
+  "timeStamp": "2026-12-12T10:24:50.236Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7335,
+    12.5932,
+    80.2956,
+    13.534
+  ]
+}

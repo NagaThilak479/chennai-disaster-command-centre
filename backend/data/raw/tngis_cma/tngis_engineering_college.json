@@ -1,0 +1,3741 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_75e0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.24,
+          12.9203
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 611,
+        "d_name": "Kancheepuram",
+        "name": "Thangavelu Engineering College, Karappakam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.24,
+        12.9203,
+        80.24,
+        12.9203
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_760f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.235,
+          13.0108
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 614,
+        "d_name": "Chennai",
+        "name": "College of Engineering - Guindy",
+        "type": "UNIVERSITY_DEPT",
+        "zone_": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.235,
+        13.0108,
+        80.235,
+        13.0108
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7623",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2377,
+          13.0091
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 615,
+        "d_name": "Chennai",
+        "name": "Alagappa College of Technology",
+        "type": "UNIVERSITY_DEPT",
+        "zone_": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2377,
+        13.0091,
+        80.2377,
+        13.0091
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7639",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2398,
+          13.0076
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 616,
+        "d_name": "Chennai",
+        "name": "School of Architecture and Planning",
+        "type": "UNIVERSITY_DEPT",
+        "zone_": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2398,
+        13.0076,
+        80.2398,
+        13.0076
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_765a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1402,
+          12.9475
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 617,
+        "d_name": "Kancheepuram",
+        "name": "Madras Institute of Technology",
+        "type": "UNIVERSITY_DEPT",
+        "zone_": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1402,
+        12.9475,
+        80.1402,
+        12.9475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_766c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.205,
+          13.0144
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 620,
+        "d_name": "Chennai",
+        "name": "Central Institute of Plastics Engineering and Technology",
+        "type": "GOVT_AIDED",
+        "zone_": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.205,
+        13.0144,
+        80.205,
+        13.0144
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_767d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0586,
+          13.1478
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 644,
+        "d_name": "Thiruvallur",
+        "name": "Aalim Mohammed Salegh College of Engineering, Avadi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0586,
+        13.1478,
+        80.0586,
+        13.1478
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_768f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0572,
+          13.147
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 645,
+        "d_name": "Thiruvallur",
+        "name": "Aalim Mohammed Salegh Academy of Architecture, Avadi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0572,
+        13.147,
+        80.0572,
+        13.147
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_76a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9959,
+          13.127
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 647,
+        "d_name": "Thiruvallur",
+        "name": "Bhajarang Engineering College, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9959,
+        13.127,
+        79.9959,
+        13.127
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_76b8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1474,
+          13.2118
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 648,
+        "d_name": "Thiruvallur",
+        "name": "Gojan School of Business and Technology, Alamathi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1474,
+        13.2118,
+        80.1474,
+        13.2118
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_76cf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2195,
+          13.1426
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 649,
+        "d_name": "Thiruvallur",
+        "name": "Indira Institute of Engineering and Technology, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2195,
+        13.1426,
+        80.2195,
+        13.1426
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_76e6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1084,
+          13.2623
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 650,
+        "d_name": "Thiruvallur",
+        "name": "J N N Institute of Engineering, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1084,
+        13.2623,
+        80.1084,
+        13.2623
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_76f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0453,
+          13.1354
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 651,
+        "d_name": "Thiruvallur",
+        "name": "Jaya Engineering College,Thiruninravur, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0453,
+        13.1354,
+        80.0453,
+        13.1354
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7701",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.072,
+          13.2123
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 652,
+        "d_name": "Thiruvallur",
+        "name": "Jaya Suriya Engineering College, Koduveli, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.072,
+        13.2123,
+        80.072,
+        13.2123
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7711",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9226,
+          13.1155
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 653,
+        "d_name": "Thiruvallur",
+        "name": "John Bosco Engineering College, thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9226,
+        13.1155,
+        79.9226,
+        13.1155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0449,
+          13.2131
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 655,
+        "d_name": "Thiruvallur",
+        "name": "Magna College of Engineering, Magaral, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0449,
+        13.2131,
+        80.0449,
+        13.2131
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7733",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1579,
+          13.0711
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 656,
+        "d_name": "Thiruvallur",
+        "name": "PMR Engineering College, Ambattur, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1579,
+        13.0711,
+        80.1579,
+        13.0711
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7741",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9731,
+          13.0922
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 657,
+        "d_name": "Thiruvallur",
+        "name": "Prathyusha Institute of Technology and Management, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9731,
+        13.0922,
+        79.9731,
+        13.0922
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7758",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1416,
+          13.36
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 658,
+        "d_name": "Thiruvallur",
+        "name": "R.M.D. Engineering College, Gummidipoondi, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1416,
+        13.36,
+        80.1416,
+        13.36
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_776b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1519,
+          13.3181
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 659,
+        "d_name": "Thiruvallur",
+        "name": "R.M.K. College of Engineering and Technology, Gummidipoondi, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1519,
+        13.3181,
+        80.1519,
+        13.3181
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7781",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1433,
+          13.3575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 660,
+        "d_name": "Thiruvallur",
+        "name": "R.M.K. Engineering College, Gummidipoondi, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1433,
+        13.3575,
+        80.1433,
+        13.3575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7798",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0942,
+          13.376
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 661,
+        "d_name": "Thiruvallur",
+        "name": "R.V.S. Padmavathy College of Engineering and Technology, Gummidipoondi, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0942,
+        13.376,
+        80.0942,
+        13.376
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_77ac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1107,
+          13.0654
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 662,
+        "d_name": "Thiruvallur",
+        "name": "S.A. Engineering College, Thiruverkadu post, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1107,
+        13.0654,
+        80.1107,
+        13.0654
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_77c2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0244,
+          13.096
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 663,
+        "d_name": "Thiruvallur",
+        "name": "Sakthi Engineering College, Avadi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0244,
+        13.096,
+        80.0244,
+        13.096
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_77d7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0587,
+          13.2928
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 664,
+        "d_name": "Thiruvallur",
+        "name": "Sams College of Engineering and Technology, Uthukottai, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0587,
+        13.2928,
+        80.0587,
+        13.2928
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_77ed",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0263,
+          13.262
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 665,
+        "d_name": "Thiruvallur",
+        "name": "Siva Institute of Frontier Technology, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0263,
+        13.262,
+        80.0263,
+        13.262
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8719,
+          13.139
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 667,
+        "d_name": "Thiruvallur",
+        "name": "Sri Venkateshwara College of Engineering and Technology, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8719,
+        13.139,
+        79.8719,
+        13.139
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7816",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8697,
+          13.1549
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 668,
+        "d_name": "Thiruvallur",
+        "name": "Sri Venkateshwara Institute of Science and Technology, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8697,
+        13.1549,
+        79.8697,
+        13.1549
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7829",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9923,
+          13.1167
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 669,
+        "d_name": "Thiruvallur",
+        "name": "Sriram Engineering College, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9923,
+        13.1167,
+        79.9923,
+        13.1167
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_783e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1185,
+          13.1108
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 670,
+        "d_name": "Thiruvallur",
+        "name": "St.Peter's College of Engineering and Technology, Avadi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1185,
+        13.1108,
+        80.1185,
+        13.1108
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7851",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1364,
+          13.3379
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 672,
+        "d_name": "Thiruvallur",
+        "name": "T.J.S. Engineering College, Gummidipoondi, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1364,
+        13.3379,
+        80.1364,
+        13.3379
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7861",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1018,
+          13.189
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 673,
+        "d_name": "Thiruvallur",
+        "name": "Vel Tech, Avadi, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1018,
+        13.189,
+        80.1018,
+        13.189
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7870",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1061,
+          13.188
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 674,
+        "d_name": "Thiruvallur",
+        "name": "Vel Tech High Tech Dr.Rangarajan Dr. Sakunthala Engineering College, Ambattur, C",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1061,
+        13.188,
+        80.1061,
+        13.188
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_788a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1058,
+          13.19
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 675,
+        "d_name": "Thiruvallur",
+        "name": "Vel Tech Multi Tech Dr.Rangarajan Dr. Sakunthala Engineering College, Ambattur,",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1058,
+        13.19,
+        80.1058,
+        13.19
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_789f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1921,
+          13.1496
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 676,
+        "d_name": "Thiruvallur",
+        "name": "Velammal Engineering College, Surapet, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1921,
+        13.1496,
+        80.1921,
+        13.1496
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_78b1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1929,
+          13.3378
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 677,
+        "d_name": "Thiruvallur",
+        "name": "Velammal Institute of Technology, Ponneri, Thiruvallur",
+        "type": "AFFLIATED",
+        "zone_": "I",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1929,
+        13.3378,
+        80.1929,
+        13.3378
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_78c3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0691,
+          13.0552
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 678,
+        "d_name": "Thiruvallur",
+        "name": "Alpha College Of Engineering, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0691,
+        13.0552,
+        80.0691,
+        13.0552
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_78d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0149,
+          13.0371
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 679,
+        "d_name": "Kancheepuram",
+        "name": "Apollo engineering college, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0149,
+        13.0371,
+        80.0149,
+        13.0371
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_78f7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9773,
+          12.9725
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 680,
+        "d_name": "Kancheepuram",
+        "name": "Arignar Anna Institute Of Science And Technology, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9773,
+        12.9725,
+        79.9773,
+        12.9725
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7910",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0411,
+          12.9703
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 681,
+        "d_name": "Kancheepuram",
+        "name": "Chennai Institute Of Technology, Pudupedu, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0411,
+        12.9703,
+        80.0411,
+        12.9703
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_792a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0301,
+          13.0239
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 682,
+        "d_name": "Kancheepuram",
+        "name": "D.M.I. College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0301,
+        13.0239,
+        80.0301,
+        13.0239
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_793f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8746,
+          12.8894
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 683,
+        "d_name": "Kancheepuram",
+        "name": "Jeppiar Institute Of Technology, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8746,
+        12.8894,
+        79.8746,
+        12.8894
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7950",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9589,
+          13.0274
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 684,
+        "d_name": "Kancheepuram",
+        "name": "Kalsar College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9589,
+        13.0274,
+        79.9589,
+        13.0274
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7960",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9908,
+          12.9964
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 685,
+        "d_name": "Kancheepuram",
+        "name": "Kings Engineering College, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9908,
+        12.9964,
+        79.9908,
+        12.9964
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_796f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0336,
+          13.0253
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 686,
+        "d_name": "Kancheepuram",
+        "name": "Loyola Institute Of Technology, Nazrethpet post",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0336,
+        13.0253,
+        80.0336,
+        13.0253
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7985",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8995,
+          12.962
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 687,
+        "d_name": "Kancheepuram",
+        "name": "Maamallan Institute Of Technology, Sriperumpudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8995,
+        12.962,
+        79.8995,
+        12.962
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7997",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0868,
+          12.9927
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 688,
+        "d_name": "Kancheepuram",
+        "name": "Madha Engineering College, Kundrathur, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0868,
+        12.9927,
+        80.0868,
+        12.9927
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_79ac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1225,
+          12.9883
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 689,
+        "d_name": "Kancheepuram",
+        "name": "Madha Institute Of Engineering And Technology, Thandalam post, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1225,
+        12.9883,
+        80.1225,
+        12.9883
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_79ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9863,
+          12.9848
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 690,
+        "d_name": "Kancheepuram",
+        "name": "P.B. College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9863,
+        12.9848,
+        79.9863,
+        12.9848
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_79e8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0756,
+          13.0508
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 691,
+        "d_name": "Thiruvallur",
+        "name": "Panimalar Engineering College, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0756,
+        13.0508,
+        80.0756,
+        13.0508
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0732,
+          13.0527
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 692,
+        "d_name": "Thiruvallur",
+        "name": "Panimalar Institute Of Technology, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0732,
+        13.0527,
+        80.0732,
+        13.0527
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0038,
+          13.0076
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 693,
+        "d_name": "Kancheepuram",
+        "name": "Rajalakshmi Engineering College, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0038,
+        13.0076,
+        80.0038,
+        13.0076
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a2d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0451,
+          13.0392
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 694,
+        "d_name": "Thiruvallur",
+        "name": "Rajalakshmi Institute Of Technology, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0451,
+        13.0392,
+        80.0451,
+        13.0392
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0016,
+          13.0084
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 695,
+        "d_name": "Kancheepuram",
+        "name": "Rajalakshmi School Of Architecture, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0016,
+        13.0084,
+        80.0016,
+        13.0084
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a5b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9517,
+          12.9869
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 696,
+        "d_name": "Kancheepuram",
+        "name": "Rajiv Gandhi College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9517,
+        12.9869,
+        79.9517,
+        12.9869
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0744,
+          13.0366
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 697,
+        "d_name": "Thiruvallur",
+        "name": "S.K.R Engineering College, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0744,
+        13.0366,
+        80.0744,
+        13.0366
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a84",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0069,
+          13.0171
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 698,
+        "d_name": "Kancheepuram",
+        "name": "Sakthi Mariamman Engineering College, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0069,
+        13.0171,
+        80.0069,
+        13.0171
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7a9f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0164,
+          13.0258
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 699,
+        "d_name": "Kancheepuram",
+        "name": "Saveetha Engineering College, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0164,
+        13.0258,
+        80.0164,
+        13.0258
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ab8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0538,
+          13.0375
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 700,
+        "d_name": "Thiruvallur",
+        "name": "Sree Sastha College Of Engineering, Poonamallee taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0538,
+        13.0375,
+        80.0538,
+        13.0375
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ad1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0232,
+          13.0241
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 701,
+        "d_name": "Kancheepuram",
+        "name": "Sree Sastha Institute Of Engineering And Technology, Poonamallee taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0232,
+        13.0241,
+        80.0232,
+        13.0241
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7aeb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8268,
+          13.0315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 702,
+        "d_name": "Thiruvallur",
+        "name": "Sri Kalaimagal College Of Engineering, Thiruvallur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8268,
+        13.0315,
+        79.8268,
+        13.0315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1076,
+          13.0186
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 703,
+        "d_name": "Kancheepuram",
+        "name": "Sri Muthukumaran Institute Of Technology, Near Mangadu, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1076,
+        13.0186,
+        80.1076,
+        13.0186
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b1e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.97,
+          12.97
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 704,
+        "d_name": "Kancheepuram",
+        "name": "Sri Venkateswara College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.97,
+        12.97,
+        79.97,
+        12.97
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.092,
+          13.0612
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 705,
+        "d_name": "Thiruvallur",
+        "name": "Srinivasa Institute Of Engineering And Technology, Poonamallee, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.092,
+        13.0612,
+        80.092,
+        13.0612
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.96,
+          12.9786
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 706,
+        "d_name": "Kancheepuram",
+        "name": "St.Joseph College Of Engineering, Sriperumbudur taluk",
+        "type": "AFFLIATED",
+        "zone_": "II",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.96,
+        12.9786,
+        79.96,
+        12.9786
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b6f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2465,
+          12.9983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 707,
+        "d_name": "Chennai",
+        "name": "University Departments of Anna University Of Technolory, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2465,
+        12.9983,
+        80.2465,
+        12.9983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7b88",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2305,
+          12.8177
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 708,
+        "d_name": "Kancheepuram",
+        "name": "Anand Institute Of Higher Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2305,
+        12.8177,
+        80.2305,
+        12.8177
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ba2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1994,
+          12.7068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 709,
+        "d_name": "Kancheepuram",
+        "name": "Balaji Institute Of Engineering And Technology, Thiruporur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1994,
+        12.7068,
+        80.1994,
+        12.7068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7bb5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.205,
+          13.0144
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 710,
+        "d_name": "Chennai",
+        "name": "Central Institute Of Plastics Engineering And Technology",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.205,
+        13.0144,
+        80.205,
+        13.0144
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7bd0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1809,
+          12.6207
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 711,
+        "d_name": "Kancheepuram",
+        "name": "Dhanalakshmi Srinivasan Business School, Mamallapuram",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1809,
+        12.6207,
+        80.1809,
+        12.6207
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7beb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1797,
+          12.6215
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 712,
+        "d_name": "Kancheepuram",
+        "name": "Dhanalakshmi Srinivasan College Of Engineering And Technology, Mamallapuram",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1797,
+        12.6215,
+        80.1797,
+        12.6215
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c0d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1786,
+          13.0321
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 713,
+        "d_name": "Thiruvallur",
+        "name": "Easwari Engineering College, Ramapram",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1786,
+        13.0321,
+        80.1786,
+        13.0321
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2005,
+          13.0551
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 714,
+        "d_name": "Chennai",
+        "name": "Jawahar Engineering College, Saligramam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2005,
+        13.0551,
+        80.2005,
+        13.0551
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2194,
+          12.8664
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 715,
+        "d_name": "Kancheepuram",
+        "name": "Jeppiaar Engineering College, Sholinganallur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2194,
+        12.8664,
+        80.2194,
+        12.8664
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2084,
+          12.9445
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 716,
+        "d_name": "Kancheepuram",
+        "name": "Jerusalem College Of Engineering, Pallikarani",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2084,
+        12.9445,
+        80.2084,
+        12.9445
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c4c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2404,
+          12.9211
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 717,
+        "d_name": "Kancheepuram",
+        "name": "K.C.G College Of Technology, Karapakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2404,
+        12.9211,
+        80.2404,
+        12.9211
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c5a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2256,
+          13.0508
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 718,
+        "d_name": "Chennai",
+        "name": "Loyola- ICAM College Of Engineering And Technology, Nungambakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2256,
+        13.0508,
+        80.2256,
+        13.0508
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c67",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1225,
+          12.9883
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 719,
+        "d_name": "Kancheepuram",
+        "name": "Marg Institute Of Design And Architecture, Swarnabhoomi, Cheyyur post",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1225,
+        12.9883,
+        80.1225,
+        12.9883
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2592,
+          13.0539
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 720,
+        "d_name": "Chennai",
+        "name": "Measi Academy Of Architecture, Royapettah",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2592,
+        13.0539,
+        80.2592,
+        13.0539
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1888,
+          13.042
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 721,
+        "d_name": "Chennai",
+        "name": "Meenakshi College Of Engineering, West K K nagar",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1888,
+        13.042,
+        80.1888,
+        13.042
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2265,
+          13.0559
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 722,
+        "d_name": "Chennai",
+        "name": "Meenakshi Sundararajan Engineering College, Kodampakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2265,
+        13.0559,
+        80.2265,
+        13.0559
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7c9e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2452,
+          12.9458
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 723,
+        "d_name": "Kancheepuram",
+        "name": "Misrimal Navajee Munoth Jain Engineering College, Thorapakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2452,
+        12.9458,
+        80.2452,
+        12.9458
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7cab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2232,
+          12.8356
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 724,
+        "d_name": "Kancheepuram",
+        "name": "Mohamed Sathak A.J Academy Of Architecture, siruseri",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2232,
+        12.8356,
+        80.2232,
+        12.8356
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7cb9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2189,
+          12.8362
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 725,
+        "d_name": "Kancheepuram",
+        "name": "Mohammed Sathak A.J College Of Engineering, Siruseri",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2189,
+        12.8362,
+        80.2189,
+        12.8362
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7cc4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1803,
+          12.6218
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 726,
+        "d_name": "Kancheepuram",
+        "name": "Royal Institute Of Management Studies And Computer Application, Mamallapram",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1803,
+        12.6218,
+        80.1803,
+        12.6218
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7cd2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2157,
+          12.8123
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 727,
+        "d_name": "Kancheepuram",
+        "name": "S.R.R Engineering College, Padur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2157,
+        12.8123,
+        80.2157,
+        12.8123
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ce0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2016,
+          12.764
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 728,
+        "d_name": "Kancheepuram",
+        "name": "Shree Motilal Kanhaiyalal Fomra Institute Of Technology, Kelampakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2016,
+        12.764,
+        80.2016,
+        12.764
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ced",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1954,
+          12.7488
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 730,
+        "d_name": "Kancheepuram",
+        "name": "Sri Sivasubramaniya Nadar College Of Engineering, thiruporur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1954,
+        12.7488,
+        80.1954,
+        12.7488
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7cf9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2258,
+          12.8687
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 731,
+        "d_name": "Kancheepuram",
+        "name": "St.Joseph's College Of Engineering, Sholinganallur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2258,
+        12.8687,
+        80.2258,
+        12.8687
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2184,
+          12.8692
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 732,
+        "d_name": "Kancheepuram",
+        "name": "St.Joseph's Institute Of Technology, Sholinganallur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2184,
+        12.8692,
+        80.2184,
+        12.8692
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.24,
+          12.9203
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 733,
+        "d_name": "Kancheepuram",
+        "name": "T.J. Institute Of Technology, Karapakkam",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.24,
+        12.9203,
+        80.24,
+        12.9203
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1785,
+          12.6207
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 734,
+        "d_name": "Kancheepuram",
+        "name": "The New Royal College Of Engineering And Technology, Mamallapuram",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1785,
+        12.6207,
+        80.1785,
+        12.6207
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1951,
+          12.8484
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 735,
+        "d_name": "Kancheepuram",
+        "name": "Agni College Of Technology, Navalur",
+        "type": "AFFLIATED",
+        "zone_": "III",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1951,
+        12.8484,
+        80.1951,
+        12.8484
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.862,
+          12.7984
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 736,
+        "d_name": "Kancheepuram",
+        "name": "Adhi College Of Engineering And Technology, Puliambakkam post",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.862,
+        12.7984,
+        79.862,
+        12.7984
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.914,
+          12.8396
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 737,
+        "d_name": "Kancheepuram",
+        "name": "Apollo Priyadarshanam Institute Of Technology, Walajabad",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.914,
+        12.8396,
+        79.914,
+        12.8396
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d68",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80,
+          12.8118
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 738,
+        "d_name": "Kancheepuram",
+        "name": "ARM College Of Engineering And Technology, Chengalpattu taluk",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80,
+        12.8118,
+        80,
+        12.8118
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0462,
+          12.6501
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 739,
+        "d_name": "Kancheepuram",
+        "name": "Asan Memorial College Of Engineering And technology, Chengalpattu taluk",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0462,
+        12.6501,
+        80.0462,
+        12.6501
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d82",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0145,
+          12.7808
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 740,
+        "d_name": "Kancheepuram",
+        "name": "Balamani Arunachalam Educational Charitable trust's Group Of Institutions, Cheng",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0145,
+        12.7808,
+        80.0145,
+        12.7808
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7d91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9948,
+          12.8726
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 741,
+        "d_name": "Kancheepuram",
+        "name": "Dhaanish Ahmed College Of Engineering",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9948,
+        12.8726,
+        79.9948,
+        12.8726
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7da1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0443,
+          12.9304
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 742,
+        "d_name": "Kancheepuram",
+        "name": "Dhanalakshmi College Of Engineering, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0443,
+        12.9304,
+        80.0443,
+        12.9304
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7daf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1247,
+          12.8989
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 743,
+        "d_name": "Kancheepuram",
+        "name": "G.K.M College Of Engineering And Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1247,
+        12.8989,
+        80.1247,
+        12.8989
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7dbd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9921,
+          12.9356
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 744,
+        "d_name": "Kancheepuram",
+        "name": "Galaxy Institute Of Management, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9921,
+        12.9356,
+        79.9921,
+        12.9356
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7dca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9725,
+          12.8625
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 745,
+        "d_name": "Kancheepuram",
+        "name": "Gopal Ramalingam Memorial Engineering College, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9725,
+        12.8625,
+        79.9725,
+        12.8625
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7dd9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9534,
+          12.7254
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 746,
+        "d_name": "Kancheepuram",
+        "name": "Indira Gandhi College Of Engineering And Technology For Women, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9534,
+        12.7254,
+        79.9534,
+        12.7254
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7deb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8237,
+          12.8185
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 747,
+        "d_name": "Kancheepuram",
+        "name": "Lord Ayyappa Institute Of Engineering And Technology, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8237,
+        12.8185,
+        79.8237,
+        12.8185
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7dfd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8509,
+          12.7782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 748,
+        "d_name": "Kancheepuram",
+        "name": "Lord Venkateshwaraa Engineering College, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8509,
+        12.7782,
+        79.8509,
+        12.7782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e0c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1687,
+          12.9149
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 749,
+        "d_name": "Kancheepuram",
+        "name": "New Prince Shri Bhavani College Of Engineering And Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1687,
+        12.9149,
+        80.1687,
+        12.9149
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e1c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0612,
+          12.8874
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 750,
+        "d_name": "Kancheepuram",
+        "name": "Peri Institute Of Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0612,
+        12.8874,
+        80.0612,
+        12.8874
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.174,
+          12.8534
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 751,
+        "d_name": "Kancheepuram",
+        "name": "Prince Dr. K. Vasudevan College Of Engineering And Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.174,
+        12.8534,
+        80.174,
+        12.8534
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1722,
+          12.8511
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 752,
+        "d_name": "Kancheepuram",
+        "name": "Prince Shri Venkateshwara Padmavathy Engineering College, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1722,
+        12.8511,
+        80.1722,
+        12.8511
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e4a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9974,
+          12.8773
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 753,
+        "d_name": "Kancheepuram",
+        "name": "Rrase College Of Engineering, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9974,
+        12.8773,
+        79.9974,
+        12.8773
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e60",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9786,
+          12.8506
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 755,
+        "d_name": "Kancheepuram",
+        "name": "Sri Krishna Engineering College, chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9786,
+        12.8506,
+        79.9786,
+        12.8506
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9806,
+          12.8611
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 756,
+        "d_name": "Kancheepuram",
+        "name": "Sri Krishna Institute Of Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9806,
+        12.8611,
+        79.9806,
+        12.8611
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7e90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1432,
+          12.8955
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 758,
+        "d_name": "Kancheepuram",
+        "name": "Sri Lakshmi Ammal Engineering College, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1432,
+        12.8955,
+        80.1432,
+        12.8955
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ea5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.115,
+          12.8653
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 759,
+        "d_name": "Kancheepuram",
+        "name": "Sri Ramanujar Engineering College,  Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.115,
+        12.8653,
+        80.115,
+        12.8653
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7eba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0575,
+          12.9597
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 760,
+        "d_name": "Kancheepuram",
+        "name": "Sri Sai Ram Institute Of Technology, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0575,
+        12.9597,
+        80.0575,
+        12.9597
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ed1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0584,
+          12.961
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 761,
+        "d_name": "Kancheepuram",
+        "name": "Sri Sairam Engineering College, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0584,
+        12.961,
+        80.0584,
+        12.961
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7ee5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9351,
+          12.9074
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 762,
+        "d_name": "Kancheepuram",
+        "name": "Sri Venkateswaraa College Of Technology, Sriperumbudur",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9351,
+        12.9074,
+        79.9351,
+        12.9074
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7efb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1309,
+          12.8614
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 763,
+        "d_name": "Kancheepuram",
+        "name": "Tagore Engineering College, Chennai",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1309,
+        12.8614,
+        80.1309,
+        12.8614
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7f11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0428,
+          12.8257
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 764,
+        "d_name": "Kancheepuram",
+        "name": "Valliammal Engineering College, Chengalpattu",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0428,
+        12.8257,
+        80.0428,
+        12.8257
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7f25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.051,
+          12.7003
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 765,
+        "d_name": "Kancheepuram",
+        "name": "VI Institute Of Technology, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "IV",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.051,
+        12.7003,
+        80.051,
+        12.7003
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7f3f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8304,
+          12.6223
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 767,
+        "d_name": "Kancheepuram",
+        "name": "A.C.T College of Engineering and Technology, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "V",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8304,
+        12.6223,
+        79.8304,
+        12.6223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7f55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8598,
+          12.5893
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 770,
+        "d_name": "Kancheepuram",
+        "name": "Aksheyaa College of Engineering, Kancheepuram",
+        "type": "AFFLIATED",
+        "zone_": "V",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8598,
+        12.5893,
+        79.8598,
+        12.5893
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "engineering_college.fid--21a93b3a_1a269c888bd_7f62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9139,
+          12.5908
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1113,
+        "tngis_id": null,
+        "object_id": 777,
+        "d_name": "Kancheepuram",
+        "name": "Karpaga Vinayaga College of Engineering and Technology, Maduranthagam taluk",
+        "type": "AFFLIATED",
+        "zone_": "V",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9139,
+        12.5908,
+        79.9139,
+        12.5908
+      ]
+    }
+  ],
+  "totalFeatures": 124,
+  "numberMatched": 124,
+  "numberReturned": 124,
+  "timeStamp": "2026-12-12T10:24:39.767Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.8237,
+    12.5893,
+    80.2592,
+    13.376
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "tncsc_railhead.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9808,
+          12.6931
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "sl_no": "2",
+        "region_name": "Chengalpattu",
+        "taluk_name": "Chengalpattu",
+        "railhead_name": "Rail Head Chenagalpattu",
+        "railhead_id": "CPTRH01",
+        "latitude": "12.69309",
+        "longitude": "79.98084",
+        "layer_id": 1911,
+        "object_id": 2,
+        "inside_tn": "yes"
+      },
+      "bbox": [
+        79.9808,
+        12.6931,
+        79.9808,
+        12.6931
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tncsc_railhead.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.266,
+          13.1262
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "sl_no": "3",
+        "region_name": "Chennai North",
+        "taluk_name": "Tondayarpet",
+        "railhead_name": "Crh Korukkupet",
+        "railhead_id": "CHNRH01",
+        "latitude": "13.126244",
+        "longitude": "80.265968",
+        "layer_id": 1911,
+        "object_id": 3,
+        "inside_tn": "yes"
+      },
+      "bbox": [
+        80.266,
+        13.1262,
+        80.266,
+        13.1262
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "tncsc_railhead.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2689,
+          13.1173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "sl_no": "29",
+        "region_name": "Thiruvallore",
+        "taluk_name": "Korukkupettai",
+        "railhead_name": "Thiruvallur Rh",
+        "railhead_id": "A28",
+        "latitude": "13.117342",
+        "longitude": "80.268883",
+        "layer_id": 1911,
+        "object_id": 29,
+        "inside_tn": "yes"
+      },
+      "bbox": [
+        80.2689,
+        13.1173,
+        80.2689,
+        13.1173
+      ]
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-12T10:49:30.962Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.9808,
+    12.6931,
+    80.2689,
+    13.1262
+  ]
+}

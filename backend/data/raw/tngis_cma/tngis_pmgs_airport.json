@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "sipcot_pm_gatishakthi_airport_point.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1707,
+          12.994,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "objectid": 0,
+        "name": "Chennai International Airport",
+        "location": "Meenambakkam"
+      },
+      "bbox": [
+        80.1707,
+        12.994,
+        80.1707,
+        12.994
+      ]
+    }
+  ],
+  "totalFeatures": 1,
+  "numberMatched": 1,
+  "numberReturned": 1,
+  "timeStamp": "2026-12-12T10:49:31.354Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.1707,
+    12.994,
+    80.1707,
+    12.994
+  ]
+}

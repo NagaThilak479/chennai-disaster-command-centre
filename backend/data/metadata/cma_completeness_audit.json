@@ -1,0 +1,1839 @@
+{
+  "generated_at": "2026-12-12T10:49:23.928554+00:00",
+  "coverage_envelope_bbox": [
+    12.56,
+    79.72,
+    13.56,
+    80.38
+  ],
+  "cma_taluk_count": 32,
+  "outside_cma_skipped": 999,
+  "layer_summary": {
+    "schools": {
+      "total": 7322,
+      "by_category": {
+        "school": 6637,
+        "engineering_college": 169,
+        "vocational": 129,
+        "polytechnic": 55,
+        "college": 278,
+        "university": 44,
+        "medical_college": 10
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 4813,
+        "OFFICIAL_TNGIS_VERIFIED": 1649,
+        "OFFICIAL_DIRECTORY_VERIFIED": 1,
+        "COMMUNITY_MAPPED_UNVERIFIED": 859
+      }
+    },
+    "hospitals": {
+      "total": 2933,
+      "by_category": {
+        "hospital": 1541,
+        "clinic": 737,
+        "phc": 489,
+        "chc": 33,
+        "doctors": 41,
+        "government_hospital": 50,
+        "medical_college_hospital": 15,
+        "diagnostic_centre": 27
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 450,
+        "OFFICIAL_TNGIS_VERIFIED": 533,
+        "COMMUNITY_MAPPED_UNVERIFIED": 1950
+      }
+    },
+    "fire_stations": {
+      "total": 82,
+      "by_category": {
+        "fire_station": 82
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 3,
+        "OFFICIAL_TNGIS_VERIFIED": 66,
+        "COMMUNITY_MAPPED_UNVERIFIED": 13
+      }
+    },
+    "police_stations": {
+      "total": 302,
+      "by_category": {
+        "police_station": 219,
+        "police": 83
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 19,
+        "OFFICIAL_TNGIS_VERIFIED": 165,
+        "COMMUNITY_MAPPED_UNVERIFIED": 118
+      }
+    },
+    "shelters": {
+      "total": 200,
+      "by_category": {
+        "community_centre": 70,
+        "shelter": 118,
+        "social_facility": 12
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 1,
+        "OFFICIAL_TNGIS_VERIFIED": 9,
+        "COMMUNITY_MAPPED_UNVERIFIED": 190
+      }
+    },
+    "government_buildings": {
+      "total": 2009,
+      "by_category": {
+        "municipal_office": 385,
+        "taluk_office": 47,
+        "government_office": 248,
+        "collectorate": 8,
+        "local_body_office": 835,
+        "registration_office": 66,
+        "utility": 408,
+        "court": 11,
+        "secretariat": 1
+      },
+      "by_verification_status": {
+        "MULTI_SOURCE_VERIFIED": 10,
+        "OFFICIAL_TNGIS_VERIFIED": 1798,
+        "COMMUNITY_MAPPED_UNVERIFIED": 201
+      }
+    },
+    "public_gathering_venues": {
+      "total": 3142,
+      "by_category": {
+        "stadium": 59,
+        "place_of_worship": 1600,
+        "park_beach_zoo": 991,
+        "tourist_attraction": 101,
+        "wedding_hall": 164,
+        "market": 36,
+        "convention_auditorium": 52,
+        "cinema_theatre": 110,
+        "mall": 29
+      },
+      "by_verification_status": {
+        "OFFICIAL_TNGIS_VERIFIED": 1233,
+        "MULTI_SOURCE_VERIFIED": 60,
+        "COMMUNITY_MAPPED_UNVERIFIED": 1849
+      }
+    },
+    "transport_hubs": {
+      "total": 586,
+      "by_category": {
+        "metro_station": 228,
+        "bus_terminal": 178,
+        "railway_station": 103,
+        "airport": 10,
+        "port_ferry": 12,
+        "transport_interchange": 55
+      },
+      "by_verification_status": {
+        "OFFICIAL_TNGIS_VERIFIED": 259,
+        "MULTI_SOURCE_VERIFIED": 35,
+        "COMMUNITY_MAPPED_UNVERIFIED": 292
+      }
+    },
+    "industrial_utilities": {
+      "total": 2574,
+      "by_category": {
+        "industrial_estate": 290,
+        "power_substation": 391,
+        "water_treatment": 43,
+        "reservoir_pumping": 182,
+        "factory": 1665,
+        "warehouse": 3
+      },
+      "by_verification_status": {
+        "OFFICIAL_TNGIS_VERIFIED": 2092,
+        "MULTI_SOURCE_VERIFIED": 12,
+        "COMMUNITY_MAPPED_UNVERIFIED": 470
+      }
+    }
+  },
+  "deduplication": {
+    "schools": {
+      "raw_candidates": 18539,
+      "duplicates_merged": 11217,
+      "unique_total": 7322
+    },
+    "hospitals": {
+      "raw_candidates": 6236,
+      "duplicates_merged": 3303,
+      "unique_total": 2933
+    },
+    "fire_stations": {
+      "raw_candidates": 161,
+      "duplicates_merged": 79,
+      "unique_total": 82
+    },
+    "police_stations": {
+      "raw_candidates": 605,
+      "duplicates_merged": 303,
+      "unique_total": 302
+    },
+    "shelters": {
+      "raw_candidates": 227,
+      "duplicates_merged": 27,
+      "unique_total": 200
+    },
+    "government_buildings": {
+      "raw_candidates": 3917,
+      "duplicates_merged": 1908,
+      "unique_total": 2009
+    },
+    "public_gathering_venues": {
+      "raw_candidates": 3388,
+      "duplicates_merged": 246,
+      "unique_total": 3142
+    },
+    "transport_hubs": {
+      "raw_candidates": 672,
+      "duplicates_merged": 86,
+      "unique_total": 586
+    },
+    "industrial_utilities": {
+      "raw_candidates": 2595,
+      "duplicates_merged": 21,
+      "unique_total": 2574
+    }
+  },
+  "district_wise_distribution": {
+    "Chengalpattu": {
+      "schools": 1301,
+      "hospitals": 747,
+      "fire_stations": 13,
+      "police_stations": 48,
+      "shelters": 35,
+      "government_buildings": 321,
+      "public_gathering_venues": 494,
+      "transport_hubs": 104,
+      "industrial_utilities": 478
+    },
+    "Chennai": {
+      "schools": 3202,
+      "hospitals": 1404,
+      "fire_stations": 51,
+      "police_stations": 190,
+      "shelters": 142,
+      "government_buildings": 804,
+      "public_gathering_venues": 2227,
+      "transport_hubs": 338,
+      "industrial_utilities": 609
+    },
+    "Kancheepuram": {
+      "schools": 936,
+      "hospitals": 261,
+      "fire_stations": 3,
+      "police_stations": 20,
+      "shelters": 4,
+      "government_buildings": 293,
+      "public_gathering_venues": 191,
+      "transport_hubs": 21,
+      "industrial_utilities": 784
+    },
+    "Tiruvallur": {
+      "schools": 1883,
+      "hospitals": 521,
+      "fire_stations": 15,
+      "police_stations": 44,
+      "shelters": 19,
+      "government_buildings": 591,
+      "public_gathering_venues": 230,
+      "transport_hubs": 123,
+      "industrial_utilities": 703
+    }
+  },
+  "district_wise_required_audit": {
+    "Chengalpattu": {
+      "total_schools": 1116,
+      "total_colleges": 185,
+      "total_hospitals": 747,
+      "total_emergency_facilities": 96,
+      "total_government_facilities": 321,
+      "total_public_gathering_places": 494,
+      "total_malls_and_theatres": 21,
+      "total_stadiums_and_sports": 10,
+      "total_transport_hubs": 104,
+      "total_industrial_and_utilities": 478
+    },
+    "Chennai": {
+      "total_schools": 2968,
+      "total_colleges": 234,
+      "total_hospitals": 1404,
+      "total_emergency_facilities": 383,
+      "total_government_facilities": 804,
+      "total_public_gathering_places": 2227,
+      "total_stadiums_and_sports": 45,
+      "total_malls_and_theatres": 104,
+      "total_transport_hubs": 338,
+      "total_industrial_and_utilities": 609
+    },
+    "Kancheepuram": {
+      "total_schools": 803,
+      "total_colleges": 133,
+      "total_hospitals": 261,
+      "total_emergency_facilities": 27,
+      "total_government_facilities": 293,
+      "total_public_gathering_places": 191,
+      "total_malls_and_theatres": 3,
+      "total_stadiums_and_sports": 1,
+      "total_transport_hubs": 21,
+      "total_industrial_and_utilities": 784
+    },
+    "Tiruvallur": {
+      "total_schools": 1750,
+      "total_colleges": 133,
+      "total_hospitals": 521,
+      "total_emergency_facilities": 78,
+      "total_government_facilities": 591,
+      "total_public_gathering_places": 230,
+      "total_stadiums_and_sports": 3,
+      "total_malls_and_theatres": 11,
+      "total_transport_hubs": 123,
+      "total_industrial_and_utilities": 703
+    }
+  },
+  "sources_used_by_category": {
+    "fire_stations": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "OpenStreetMap Overpass API",
+      "Tamil Nadu TNGIS / TNFRS Fire & Rescue"
+    ],
+    "government_buildings": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "Tamil Nadu TNGIS / District HQs",
+      "Tamil Nadu TNGIS / GCC Region Offices",
+      "Tamil Nadu TNGIS / GCC Ward Offices",
+      "Tamil Nadu TNGIS / GCC Zone Offices",
+      "Tamil Nadu TNGIS / Government Offices",
+      "Tamil Nadu TNGIS / PM Gati Shakti GCC Offices",
+      "Tamil Nadu TNGIS / RDPR Panchayat Offices",
+      "Tamil Nadu TNGIS / Registration Dept",
+      "Tamil Nadu TNGIS / Revenue Dept Taluk Offices",
+      "Tamil Nadu TNGIS / TANFINET Block Offices",
+      "Tamil Nadu TNGIS / TANGEDCO-TNEB Offices"
+    ],
+    "hospitals": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "OpenStreetMap Overpass API",
+      "Tamil Nadu TNGIS / Community Health Centres",
+      "Tamil Nadu TNGIS / DPH Rural & Urban PHCs",
+      "Tamil Nadu TNGIS / Health & Family Welfare (NIN)",
+      "Tamil Nadu TNGIS / Primary Health Centres"
+    ],
+    "industrial_utilities": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "Tamil Nadu TNGIS / CMWSSB Water Distribution Stations",
+      "Tamil Nadu TNGIS / CMWSSB Water Treatment Plants",
+      "Tamil Nadu TNGIS / SIPCOT Industrial Estates",
+      "Tamil Nadu TNGIS / TANGEDCO Substations",
+      "Tamil Nadu TNGIS / TNPCB Industrial Registry",
+      "Tamil Nadu TNGIS / WRD Major Reservoirs"
+    ],
+    "police_stations": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "OpenStreetMap Overpass API",
+      "Tamil Nadu TNGIS / TN Police Locations"
+    ],
+    "public_gathering_venues": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "Tamil Nadu TNGIS / Agricultural Marketing",
+      "Tamil Nadu TNGIS / GCC Community Halls",
+      "Tamil Nadu TNGIS / GCC Parks",
+      "Tamil Nadu TNGIS / SDAT Stadiums",
+      "Tamil Nadu TNGIS / State Sensitive Places Directory",
+      "Tamil Nadu TNGIS / TN Tourism Places"
+    ],
+    "schools": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "OpenStreetMap Overpass API",
+      "Tamil Nadu TNGIS / Agriculture Dept",
+      "Tamil Nadu TNGIS / DOTE Polytechnic Directory",
+      "Tamil Nadu TNGIS / DOTE-Anna University",
+      "Tamil Nadu TNGIS / Skill Development",
+      "Tamil Nadu TNGIS / State Sensitive Places Directory",
+      "Tamil Nadu TNGIS / UDISE+ School Education",
+      "UDISE+ / Official School Directory"
+    ],
+    "shelters": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "OpenStreetMap Overpass API",
+      "Tamil Nadu TNGIS / TNSDMA MPES Shelters"
+    ],
+    "transport_hubs": [
+      "OpenStreetMap Contributors (Overpass CMA)",
+      "Tamil Nadu TNGIS / CMRL Metro Stations",
+      "Tamil Nadu TNGIS / PM Gati Shakti Airport",
+      "Tamil Nadu TNGIS / PM Gati Shakti Ports",
+      "Tamil Nadu TNGIS / State Sensitive Places Directory",
+      "Tamil Nadu TNGIS / TNCSC Railheads",
+      "Tamil Nadu TNGIS / TNRD Bus Stands & Stops"
+    ]
+  },
+  "rmk_institutions": [
+    {
+      "layer": "schools",
+      "name": "R.M.K. Engineering College, Gummidipoondi, Thiruvallur",
+      "alt_names": "[\"RMKEC\", \"RMK Engineering College\", \"R.M.K. Engineering College Kavaraipettai\"]",
+      "category": "engineering_college",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.3575,
+      "longitude": 80.1433,
+      "verification_status": "MULTI_SOURCE_VERIFIED",
+      "source": "Tamil Nadu TNGIS / DOTE-Anna University"
+    },
+    {
+      "layer": "schools",
+      "name": "RMK CBSE SCHOOL",
+      "alt_names": "[\"R.M.K. Senior Secondary School Thiruverkadu\", \"RMK School Thiruverkadu\"]",
+      "category": "school",
+      "district": "Tiruvallur",
+      "taluk": "Poonamallee",
+      "latitude": 13.0779,
+      "longitude": 80.1128,
+      "verification_status": "MULTI_SOURCE_VERIFIED",
+      "source": "Tamil Nadu TNGIS / UDISE+ School Education"
+    },
+    {
+      "layer": "schools",
+      "name": "R.M.K PATASHAALA CBSE",
+      "alt_names": "[\"RMK Patashala\", \"R.M.K. Patashaala\"]",
+      "category": "school",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.3571,
+      "longitude": 80.1452,
+      "verification_status": "MULTI_SOURCE_VERIFIED",
+      "source": "Tamil Nadu TNGIS / UDISE+ School Education"
+    },
+    {
+      "layer": "schools",
+      "name": "R.M.D. Engineering College, Gummidipoondi, Thiruvallur",
+      "alt_names": "[\"RMDEC\", \"RMD Engineering College\", \"RMD College\"]",
+      "category": "engineering_college",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.36,
+      "longitude": 80.1416,
+      "verification_status": "MULTI_SOURCE_VERIFIED",
+      "source": "Tamil Nadu TNGIS / DOTE-Anna University"
+    },
+    {
+      "layer": "schools",
+      "name": "R.M.K. College of Engineering and Technology, Gummidipoondi, Thiruvallur",
+      "alt_names": "[\"RMKCET\", \"RMK College of Engineering and Technology\", \"RMK Institute of Technology\", \"R.M.K. Institute of Technology\", \"RMKIT\"]",
+      "category": "engineering_college",
+      "district": "Tiruvallur",
+      "taluk": "Ponneri",
+      "latitude": 13.3181,
+      "longitude": 80.1519,
+      "verification_status": "MULTI_SOURCE_VERIFIED",
+      "source": "Tamil Nadu TNGIS / DOTE-Anna University"
+    },
+    {
+      "layer": "schools",
+      "name": "R.M.K. Residential Senior Secondary School",
+      "alt_names": "[\"RMK Residential Senior Secondary School\", \"RMK Residential School Kavaraipettai\"]",
+      "category": "school",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.360169,
+      "longitude": 80.144612,
+      "verification_status": "OFFICIAL_DIRECTORY_VERIFIED",
+      "source": "UDISE+ / Official School Directory"
+    },
+    {
+      "layer": "schools",
+      "name": "RMK Group Of Institutions",
+      "alt_names": null,
+      "category": "college",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.358474,
+      "longitude": 80.144665,
+      "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+      "source": "OpenStreetMap Contributors (Overpass CMA)"
+    },
+    {
+      "layer": "hospitals",
+      "name": "R.M.D. Nursing Home",
+      "alt_names": null,
+      "category": "clinic",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.044005,
+      "longitude": 80.235595,
+      "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "hospitals",
+      "name": "RMK Hospital",
+      "alt_names": null,
+      "category": "hospital",
+      "district": "Tiruvallur",
+      "taluk": "Gummidipoondi",
+      "latitude": 13.361191,
+      "longitude": 80.140533,
+      "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+      "source": "OpenStreetMap Contributors (Overpass CMA)"
+    }
+  ],
+  "missing_coordinates_count": 0,
+  "missing_coordinates_sample": [],
+  "unverified_records_sample": [
+    {
+      "layer": "schools",
+      "name": "Starlight Abacus School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.007477,
+      "longitude": 80.261384,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "St.Johns English School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.0017,
+      "longitude": 80.266308,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Padma Seshadri Bala Bhavan Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.054758,
+      "longitude": 80.2412,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Diana Nursery & Primary School",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.023129,
+      "longitude": 80.218007,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Asian College of Journalism",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 12.996162,
+      "longitude": 80.24628,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "தென் இந்திய இந்தி பரப்புரை கூட்டமைப்பு",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.034893,
+      "longitude": 80.238973,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Oxford Matriculation Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.02866,
+      "longitude": 80.224341,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Target soft solution",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.037239,
+      "longitude": 80.233401,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (node/4377440093)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.037111,
+      "longitude": 80.233371,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Aathichudy Special School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.004864,
+      "longitude": 80.252718,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Gill Adarsh Matriculation Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.050216,
+      "longitude": 80.269996,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Loyola-Icam College of Engineering and Technology",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.059237,
+      "longitude": 80.233731,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "செ.தெ நாயகம் தியாகராய நகர் மேனிலைப் பள்ளி",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.036106,
+      "longitude": 80.236564,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Liba extension centre",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.059306,
+      "longitude": 80.236771,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Loyola Institute of Business Administration",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.05904,
+      "longitude": 80.236793,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ramakrishna Mission Vivekanandha College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.04071,
+      "longitude": 80.264394,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Anna University",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010584,
+      "longitude": 80.235374,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Govt.Hr secondary school",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.027815,
+      "longitude": 80.244473,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Bala Mandir Kamaraj Trust",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.049052,
+      "longitude": 80.246564,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "National Public School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.049434,
+      "longitude": 80.258139,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sri Sarada Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.049935,
+      "longitude": 80.25663,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "D.A.V Boys Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.05024,
+      "longitude": 80.256644,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Peace Academy Chennai",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.039242,
+      "longitude": 80.256357,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Satyamurthi high school",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.048298,
+      "longitude": 80.246429,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "MEASI Academy of Architecture",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.053748,
+      "longitude": 80.259193,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Institute for Energy Studies (IES)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010652,
+      "longitude": 80.232651,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Chennai Middle School",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.057665,
+      "longitude": 80.243583,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sarada Vidyalaya Girls",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.042205,
+      "longitude": 80.231573,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Vidyodaya Girls Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.05132,
+      "longitude": 80.241709,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ramakrishna Mission Matriculation Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.046936,
+      "longitude": 80.231175,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Stella Maris College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.046119,
+      "longitude": 80.25322,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Justice Basheer Ahmed Sayeed College For Women",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.036459,
+      "longitude": 80.24817,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "M. Ct. M Chidambaram Chettyar International School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.037455,
+      "longitude": 80.25902,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Vivekananda College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.040983,
+      "longitude": 80.262938,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "St Ebbas Girls HS School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.043918,
+      "longitude": 80.262658,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "The New College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.053505,
+      "longitude": 80.259627,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Williams High School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.053034,
+      "longitude": 80.267831,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Lady Willingdon High School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.049101,
+      "longitude": 80.279312,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Queen Marys College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.044667,
+      "longitude": 80.278267,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Anna Institute of Management",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.018522,
+      "longitude": 80.253367,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Vidya Mandir SSS",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.037656,
+      "longitude": 80.26877,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Bede's Anglo Indian Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.033813,
+      "longitude": 80.27844,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Rosary Matriculation HSS",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.035272,
+      "longitude": 80.276232,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "CSI School for Deaf",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.036549,
+      "longitude": 80.277484,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "P. S. Senior Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.03132,
+      "longitude": 80.266177,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Santhome HSS",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.031714,
+      "longitude": 80.276958,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Raja Muthiah School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.022591,
+      "longitude": 80.261104,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Harishri Vidyalayam",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.022464,
+      "longitude": 80.262743,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Loyola College",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.061761,
+      "longitude": 80.235043,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "MOP Vaishnav College for Women",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.055439,
+      "longitude": 80.250341,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Good Shepherd Convent",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.065417,
+      "longitude": 80.244799,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ethiraj College for Women",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.063444,
+      "longitude": 80.258022,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Quaid-E-Millath College for Women",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.064291,
+      "longitude": 80.262464,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "College of Engineering, Guindy",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.013208,
+      "longitude": 80.235707,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Kodambakkam HSS",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.052377,
+      "longitude": 80.223246,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "SRM NIGHTINGALE MATRICULATION HIGHER SECONDARY SCHOOL",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.041831,
+      "longitude": 80.224448,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Anna High School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.000818,
+      "longitude": 80.268379,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Corporation School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.038623,
+      "longitude": 80.251104,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Reserve Bank Staff College",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.044919,
+      "longitude": 80.249361,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/27642526)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.033022,
+      "longitude": 80.25401,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Francis Xavier",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.029484,
+      "longitude": 80.250705,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Holy Angels Convent",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.041114,
+      "longitude": 80.241325,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Kesari Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.040298,
+      "longitude": 80.245881,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ramakrishna Mission HSS",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.040737,
+      "longitude": 80.234218,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "T Nagar Boys Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.036201,
+      "longitude": 80.236895,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ramakrishna Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.034778,
+      "longitude": 80.234022,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/28085986)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.03861,
+      "longitude": 80.251478,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sacred Heart Matric",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.053619,
+      "longitude": 80.254927,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/28234120)",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.000906,
+      "longitude": 80.245587,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "The School Krishnamurti Foundation India",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.004848,
+      "longitude": 80.26338,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sanskrit College",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.040181,
+      "longitude": 80.268554,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Savithri Ammal HSS",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.04024,
+      "longitude": 80.269163,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ladies Sivasamy School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.031993,
+      "longitude": 80.271478,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sir Sivasamy Kalyana",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.032575,
+      "longitude": 80.272187,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "The Hindu Senior Secondary School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 12.99758,
+      "longitude": 80.253557,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Asan Memorial HSS",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.062346,
+      "longitude": 80.254227,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Little Flower School for the Blind and Deaf",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.050624,
+      "longitude": 80.247592,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sri Sankara Senior Secondary School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.009959,
+      "longitude": 80.261076,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Avvai Home",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.009087,
+      "longitude": 80.26118,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Bala Mandir School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.049618,
+      "longitude": 80.246541,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Vanavani Matriculation Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 12.998201,
+      "longitude": 80.238548,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/30026139)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 12.999338,
+      "longitude": 80.238467,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Patrician College of Arts & Science",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.0136,
+      "longitude": 80.249551,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Louis School for the Deaf and Blind",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.012054,
+      "longitude": 80.249505,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Michaels Academy",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010597,
+      "longitude": 80.250344,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Patricks HSS",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.012497,
+      "longitude": 80.250835,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "KRMM School and Kumararani Meena Mutthaiah College",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010874,
+      "longitude": 80.251669,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Bala Vidya Mandir",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.01012,
+      "longitude": 80.25117,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Rani Meyammai School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.010039,
+      "longitude": 80.257427,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Corporation High School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.001868,
+      "longitude": 80.253839,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Corporation Primary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.004969,
+      "longitude": 80.256159,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Bharath HSS",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.001729,
+      "longitude": 80.255902,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Corporation Middle School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 13.002822,
+      "longitude": 80.262637,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Chellammal College",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.013841,
+      "longitude": 80.220943,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Saint Lazarus School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.029177,
+      "longitude": 80.273779,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Bon Secours Convent",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.029934,
+      "longitude": 80.251111,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Government Arts College for Men",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.029713,
+      "longitude": 80.239129,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Government HSS",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.027366,
+      "longitude": 80.244078,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Boston Matriculation",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.027405,
+      "longitude": 80.243285,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Hindi Prachar Sabha",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.03477,
+      "longitude": 80.238949,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Tamil Nadu Government College of Classical Music",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.016416,
+      "longitude": 80.262743,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ambedkar Law University - School of Excellence",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.016668,
+      "longitude": 80.26404,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "AMM School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.019043,
+      "longitude": 80.241827,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Chennai Boys Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.025519,
+      "longitude": 80.219364,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Vidya Vinaya Vinoda Matriculation Hr. Sec. School",
+      "district": "Chennai",
+      "taluk": "Velacheri",
+      "latitude": 12.998908,
+      "longitude": 80.26594,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/39398169)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.039691,
+      "longitude": 80.270431,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Kesari High School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.043388,
+      "longitude": 80.266027,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "The Children's Garden Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.045548,
+      "longitude": 80.269317,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47474028)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.04708,
+      "longitude": 80.271865,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47474044)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.048757,
+      "longitude": 80.275108,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47497700)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.055511,
+      "longitude": 80.27101,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47497705)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.055729,
+      "longitude": 80.275125,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47497714)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.057657,
+      "longitude": 80.275345,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47498761)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.059992,
+      "longitude": 80.275197,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/47498772)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.063948,
+      "longitude": 80.276167,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Teacher Training College",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.022091,
+      "longitude": 80.227064,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Ethiraj Annex",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.063478,
+      "longitude": 80.257118,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/104677233)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.015343,
+      "longitude": 80.223731,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "St. Johns Matriculation School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.024861,
+      "longitude": 80.267191,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "St.Johns Senior Secondary School",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.025402,
+      "longitude": 80.267683,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sri Narayana Mission School",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.035902,
+      "longitude": 80.226849,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "University of Madras, Guindy Campus",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.009412,
+      "longitude": 80.239094,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/185317256)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.00965,
+      "longitude": 80.232465,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/208569732)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.028446,
+      "longitude": 80.273916,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/208570719)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.033928,
+      "longitude": 80.277132,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/208570720)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.032837,
+      "longitude": 80.270789,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/208570721)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.034941,
+      "longitude": 80.277056,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/208587952)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.038497,
+      "longitude": 80.270749,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/211531361)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.025581,
+      "longitude": 80.260316,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Anna GEM Science Park Matriculation Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.016209,
+      "longitude": 80.239019,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Central Leather Research Institute",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.008194,
+      "longitude": 80.243317,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/211900080)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010666,
+      "longitude": 80.245922,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/214202947)",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.035222,
+      "longitude": 80.218485,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Annai Velankanni College",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.019243,
+      "longitude": 80.214773,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/214375582)",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.055234,
+      "longitude": 80.25276,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/214599859)",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.028612,
+      "longitude": 80.224766,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/214599861)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.013119,
+      "longitude": 80.225297,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/214599871)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.010677,
+      "longitude": 80.231684,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/215526716)",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.05148,
+      "longitude": 80.221197,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/215526717)",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.047106,
+      "longitude": 80.217772,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/215526719)",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.043067,
+      "longitude": 80.217804,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Jawahar Senior Secondary School",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.041214,
+      "longitude": 80.215299,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/215762564)",
+      "district": "Chennai",
+      "taluk": "Mambalam",
+      "latitude": 13.032469,
+      "longitude": 80.21702,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/217657447)",
+      "district": "Chennai",
+      "taluk": "Mylapore",
+      "latitude": 13.050017,
+      "longitude": 80.270032,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Unnamed school (way/217691748)",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.034957,
+      "longitude": 80.236868,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Sri Ramakrishna Mission Sarada Vidyalaya Model Higher Secondary School For Girls",
+      "district": "Chennai",
+      "taluk": "Guindy",
+      "latitude": 13.035121,
+      "longitude": 80.23221,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Corporation Boys Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.062147,
+      "longitude": 80.230666,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Government Girls Higher Secondary School",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.059907,
+      "longitude": 80.230886,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Kendriya Vidyalaya, Gill Nagar",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.063575,
+      "longitude": 80.224704,
+      "source": "OpenStreetMap Overpass API"
+    },
+    {
+      "layer": "schools",
+      "name": "Kidzee School",
+      "district": "Chennai",
+      "taluk": "Egmore",
+      "latitude": 13.06356,
+      "longitude": 80.228214,
+      "source": "OpenStreetMap Overpass API"
+    }
+  ]
+}

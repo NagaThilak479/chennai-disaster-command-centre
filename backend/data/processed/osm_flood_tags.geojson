@@ -1,0 +1,105 @@
+{
+  "type": "FeatureCollection",
+  "name": "chennai_osm_flood_tags",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.226447,
+          13.038459
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/25459322",
+        "layer": "osm_flood_tags",
+        "name": "Station Road",
+        "address": null,
+        "latitude": 13.038459,
+        "longitude": 80.226447,
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 135",
+        "boundary_scope": "GCC",
+        "category": "residential",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "UNVERIFIED_DATA",
+        "data_classification": "COMMUNITY_MAPPED_FLOOD_TAG",
+        "verification_status": "UNVERIFIED_FLOOD_TAG",
+        "raw_source_file": "osm_osm_flood_tags_chennai.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.225269,
+          13.147434
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/838086311",
+        "layer": "osm_flood_tags",
+        "name": "Unnamed osm_flood_tag (way/838086311)",
+        "address": null,
+        "latitude": 13.147434,
+        "longitude": 80.225269,
+        "zone": "Zone III - MADHAVARAM",
+        "ward": "Ward 26",
+        "boundary_scope": "GCC",
+        "category": "residential",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "UNVERIFIED_DATA",
+        "data_classification": "COMMUNITY_MAPPED_FLOOD_TAG",
+        "verification_status": "UNVERIFIED_FLOOD_TAG",
+        "raw_source_file": "osm_osm_flood_tags_chennai.json"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.224248,
+          13.149091
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/838421880",
+        "layer": "osm_flood_tags",
+        "name": "Unnamed osm_flood_tag (way/838421880)",
+        "address": null,
+        "latitude": 13.149091,
+        "longitude": 80.224248,
+        "zone": "Zone III - MADHAVARAM",
+        "ward": "Ward 26",
+        "boundary_scope": "GCC",
+        "category": "service",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "UNVERIFIED_DATA",
+        "data_classification": "COMMUNITY_MAPPED_FLOOD_TAG",
+        "verification_status": "UNVERIFIED_FLOOD_TAG",
+        "raw_source_file": "osm_osm_flood_tags_chennai.json"
+      }
+    }
+  ]
+}

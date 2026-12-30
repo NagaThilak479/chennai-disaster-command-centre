@@ -1,0 +1,5466 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cb0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2927,
+          13.0957
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 6,
+        "offcname1": "Collector Office",
+        "offclocn1": null,
+        "distname1": "Chennai",
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "179",
+        "description": "Collector Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "COLLECTOR"
+      },
+      "bbox": [
+        80.2927,
+        13.0957,
+        80.2927,
+        13.0957
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cb9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8946,
+          13.1427
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 12,
+        "offcname1": "Thiruvallur Collectorate",
+        "offclocn1": null,
+        "distname1": "Tiruvallur",
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "179",
+        "description": "Thiruvallur Collectorate",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "COLLECTOR"
+      },
+      "bbox": [
+        79.8946,
+        13.1427,
+        79.8946,
+        13.1427
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cc1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9777,
+          12.6963
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 308,
+        "offcname1": "Chengalpattu Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Chengalpattu Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        79.9777,
+        12.6963,
+        79.9777,
+        12.6963
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cc8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9787,
+          12.7
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 309,
+        "offcname1": "Chengalpattu Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Chengalpattu Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        79.9787,
+        12.7,
+        79.9787,
+        12.7
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ccd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0601,
+          12.8471
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 310,
+        "offcname1": "Guduvancheri Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Guduvancheri Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0601,
+        12.8471,
+        80.0601,
+        12.8471
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cd2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0293,
+          12.8085
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 311,
+        "offcname1": "Kattankolathur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Kattankolathur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0293,
+        12.8085,
+        80.0293,
+        12.8085
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cd6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.026,
+          12.8017
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 312,
+        "offcname1": "Maraimalai Nagar Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Maraimalai Nagar Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.026,
+        12.8017,
+        80.026,
+        12.8017
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cda",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1947,
+          12.6205
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 313,
+        "offcname1": "Mamallapuram Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Mamallapuram Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1947,
+        12.6205,
+        80.1947,
+        12.6205
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ce0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1872,
+          12.7217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 314,
+        "offcname1": "Thiruporur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Thiruporur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1872,
+        12.7217,
+        80.1872,
+        12.7217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ce5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1854,
+          12.7203
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 315,
+        "offcname1": "Thiruporur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Thiruporur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.1854,
+        12.7203,
+        80.1854,
+        12.7203
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cea",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0567,
+          12.6117
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 316,
+        "offcname1": "Thirukazhukundram Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Thirukazhukundram Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0567,
+        12.6117,
+        80.0567,
+        12.6117
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0562,
+          12.6155
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 317,
+        "offcname1": "Thirukazhikundram Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Thirukazhikundram Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0562,
+        12.6155,
+        80.0562,
+        12.6155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cf7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0574,
+          12.6165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 318,
+        "offcname1": "Thirukalukundram Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Thirukalukundram Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.0574,
+        12.6165,
+        80.0574,
+        12.6165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6cfc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.138,
+          12.9516
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 322,
+        "offcname1": "Pallavaram Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Pallavaram Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.138,
+        12.9516,
+        80.138,
+        12.9516
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d00",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1734,
+          12.9873
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 323,
+        "offcname1": "Meenambakam Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Meenambakam Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1734,
+        12.9873,
+        80.1734,
+        12.9873
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1355,
+          12.975
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 324,
+        "offcname1": "Pammal Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Pammal Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1355,
+        12.975,
+        80.1355,
+        12.975
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d0a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1135,
+          12.962
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 325,
+        "offcname1": "CTown Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "CTown Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1135,
+        12.962,
+        80.1135,
+        12.962
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1282,
+          12.9797
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 326,
+        "offcname1": "Anagaputhur Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Anagaputhur Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1282,
+        12.9797,
+        80.1282,
+        12.9797
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2029,
+          13.0051
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 327,
+        "offcname1": "Alandur Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Alandur Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.2029,
+        13.0051,
+        80.2029,
+        13.0051
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d1a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9768,
+          12.6737
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 328,
+        "offcname1": "RDO office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "185",
+        "description": "RDO office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RDO"
+      },
+      "bbox": [
+        79.9768,
+        12.6737,
+        79.9768,
+        12.6737
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d1f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0978,
+          12.9994
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 332,
+        "offcname1": "Kundrathur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Kundrathur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0978,
+        12.9994,
+        80.0978,
+        12.9994
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d23",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1108,
+          13.0298
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 333,
+        "offcname1": "Mangadu Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Mangadu Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1108,
+        13.0298,
+        80.1108,
+        13.0298
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0215,
+          12.8891
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 334,
+        "offcname1": "Kundrathur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Kundrathur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0215,
+        12.8891,
+        80.0215,
+        12.8891
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d2c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9432,
+          12.9674
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 335,
+        "offcname1": "Sriperumputhur Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "192",
+        "description": "Sriperumputhur Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RIPE"
+      },
+      "bbox": [
+        79.9432,
+        12.9674,
+        79.9432,
+        12.9674
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9507,
+          12.968
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 336,
+        "offcname1": "SriPerumputhur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "192",
+        "description": "SriPerumputhur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RIPE"
+      },
+      "bbox": [
+        79.9507,
+        12.968,
+        79.9507,
+        12.968
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9439,
+          12.9557
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 337,
+        "offcname1": "Sriperumputhur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "192",
+        "description": "Sriperumputhur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RIPE"
+      },
+      "bbox": [
+        79.9439,
+        12.9557,
+        79.9439,
+        12.9557
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d3b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.756,
+          12.6149
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 347,
+        "offcname1": "Uthiramerur Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Uthiramerur Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        79.756,
+        12.6149,
+        79.756,
+        12.6149
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7552,
+          12.6162
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 348,
+        "offcname1": "Uthiramerur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Uthiramerur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        79.7552,
+        12.6162,
+        79.7552,
+        12.6162
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7781,
+          12.6116
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 349,
+        "offcname1": "Uthiramerur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Uthiramerur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.7781,
+        12.6116,
+        79.7781,
+        12.6116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8356,
+          12.7324
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 350,
+        "offcname1": "Chitlampakam Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Chitlampakam Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.8356,
+        12.7324,
+        79.8356,
+        12.7324
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d4e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.818,
+          12.7986
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 351,
+        "offcname1": "Walajabad Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Walajabad Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.818,
+        12.7986,
+        79.818,
+        12.7986
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0858,
+          12.9173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 352,
+        "offcname1": "Perungalathur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Perungalathur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0858,
+        12.9173,
+        80.0858,
+        12.9173
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1176,
+          12.9277
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 353,
+        "offcname1": "Tambaram Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Tambaram Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1176,
+        12.9277,
+        80.1176,
+        12.9277
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d61",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1267,
+          12.9351
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 354,
+        "offcname1": "Tambaram Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Tambaram Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.1267,
+        12.9351,
+        80.1267,
+        12.9351
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0941,
+          12.9078
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 355,
+        "offcname1": "Peerkankaranai Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Peerkankaranai Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0941,
+        12.9078,
+        80.0941,
+        12.9078
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d6c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.139,
+          12.9371
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 356,
+        "offcname1": "Chitlampakam Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Chitlampakam Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.139,
+        12.9371,
+        80.139,
+        12.9371
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1548,
+          12.9231
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 357,
+        "offcname1": "Sembakkam Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Sembakkam Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1548,
+        12.9231,
+        80.1548,
+        12.9231
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d7a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1603,
+          12.8975
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 358,
+        "offcname1": "Madambakkam Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Madambakkam Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1603,
+        12.8975,
+        80.1603,
+        12.8975
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d7f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1938,
+          12.9726
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 359,
+        "offcname1": "Ullagaram Puzhithivallam Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Ullagaram Puzhithivallam Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1938,
+        12.9726,
+        80.1938,
+        12.9726
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d85",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2041,
+          12.9329
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 360,
+        "offcname1": "Pallikaranai Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Pallikaranai Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2041,
+        12.9329,
+        80.2041,
+        12.9329
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d8b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2396,
+          12.96
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 361,
+        "offcname1": "Perungudi Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Perungudi Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2396,
+        12.96,
+        80.2396,
+        12.96
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2585,
+          12.9744
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 362,
+        "offcname1": "Kottivakkam Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Kottivakkam Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.2585,
+        12.9744,
+        80.2585,
+        12.9744
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2275,
+          12.8964
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 363,
+        "offcname1": "Shozhlnganallur Town Panchayat Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Shozhlnganallur Town Panchayat Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2275,
+        12.8964,
+        80.2275,
+        12.8964
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6d99",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.238,
+          13.0762
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 622,
+        "offcname1": "Kilpauk Zonal office-V",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Kilpauk Zonal office-V",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.238,
+        13.0762,
+        80.238,
+        13.0762
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6da3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2394,
+          13.0551
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 623,
+        "offcname1": "Nungambakkam Zonal office-VII",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Nungambakkam Zonal office-VII",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2394,
+        13.0551,
+        80.2394,
+        13.0551
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6da7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2779,
+          13.0512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 624,
+        "offcname1": "Ice House Zonal office-VI",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Ice House Zonal office-VI",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2779,
+        13.0512,
+        80.2779,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2514,
+          13.0718
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 625,
+        "offcname1": "Egmore-Nungambakkam Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Egmore-Nungambakkam Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.2514,
+        13.0718,
+        80.2514,
+        13.0718
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6db0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.243,
+          13.1084
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 626,
+        "offcname1": "Perambur-Purasawakkam Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Perambur-Purasawakkam Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.243,
+        13.1084,
+        80.243,
+        13.1084
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6db4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2602,
+          13.1016
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 627,
+        "offcname1": "Pulianthope Zonal office-III",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Pulianthope Zonal office-III",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2602,
+        13.1016,
+        80.2602,
+        13.1016
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6db9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2432,
+          13.0994
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 628,
+        "offcname1": "Ayanavaram Zonal office-IV",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Ayanavaram Zonal office-IV",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2432,
+        13.0994,
+        80.2432,
+        13.0994
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dbe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2864,
+          13.1208
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 629,
+        "offcname1": "Tondiarpet Zonal office-I",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Tondiarpet Zonal office-I",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2864,
+        13.1208,
+        80.2864,
+        13.1208
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dc2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2743,
+          13.1038
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 630,
+        "offcname1": "Basin Bridge Zonal office-II",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Basin Bridge Zonal office-II",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2743,
+        13.1038,
+        80.2743,
+        13.1038
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dc7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702,
+          13.0869
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 631,
+        "offcname1": "Fort-Tondiarpet Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Fort-Tondiarpet Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.2702,
+        13.0869,
+        80.2702,
+        13.0869
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dcb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2253,
+          13.0204
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 632,
+        "offcname1": "Saidapet Zonal office-IX",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Saidapet Zonal office-IX",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2253,
+        13.0204,
+        80.2253,
+        13.0204
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dd0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2094,
+          13.0322
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 633,
+        "offcname1": "Mambalam-Guindy Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Mambalam-Guindy Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.2094,
+        13.0322,
+        80.2094,
+        13.0322
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dd4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2524,
+          13.023
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 634,
+        "offcname1": "Mylapore-TriplicaneTaluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Mylapore-TriplicaneTaluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.2524,
+        13.023,
+        80.2524,
+        13.023
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dd9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.257,
+          13.0053
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 635,
+        "offcname1": "Adayar Zonal office-X",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Adayar Zonal office-X",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.257,
+        13.0053,
+        80.257,
+        13.0053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ddc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2199,
+          13.0519
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 636,
+        "offcname1": "Kodambakam Zonal office-VIII",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "186",
+        "description": "Kodambakam Zonal office-VIII",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "ZONAL"
+      },
+      "bbox": [
+        80.2199,
+        13.0519,
+        80.2199,
+        13.0519
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6de0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7333,
+          13.0156
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 753,
+        "offcname1": "Thakkolam Town Panchayat",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Thakkolam Town Panchayat",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        79.7333,
+        13.0156,
+        79.7333,
+        13.0156
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6de3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8959,
+          13.333
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 842,
+        "offcname1": "Uthukottai Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Uthukottai Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        79.8959,
+        13.333,
+        79.8959,
+        13.333
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6de7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8949,
+          13.3344
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 843,
+        "offcname1": "Uthukottai Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Uthukottai Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        79.8949,
+        13.3344,
+        79.8949,
+        13.3344
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0427,
+          13.3115
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 844,
+        "offcname1": "Ellapuram Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Ellapuram Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0427,
+        13.3115,
+        80.0427,
+        13.3115
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6df0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0831,
+          13.3329
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 845,
+        "offcname1": "Arani Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Arani Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.0831,
+        13.3329,
+        80.0831,
+        13.3329
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6df5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1332,
+          13.4146
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 846,
+        "offcname1": "Gummidipoondi Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Gummidipoondi Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1332,
+        13.4146,
+        80.1332,
+        13.4146
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6df8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1286,
+          13.4173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 847,
+        "offcname1": "Gummidipoondi Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Gummidipoondi Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.1286,
+        13.4173,
+        80.1286,
+        13.4173
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6dfe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1147,
+          13.4261
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 848,
+        "offcname1": "Gummidipoondi Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Gummidipoondi Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.1147,
+        13.4261,
+        80.1147,
+        13.4261
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1953,
+          13.3318
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 849,
+        "offcname1": "Ponneri RDO Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "185",
+        "description": "Ponneri RDO Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RDO"
+      },
+      "bbox": [
+        80.1953,
+        13.3318,
+        80.1953,
+        13.3318
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1956,
+          13.3319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 850,
+        "offcname1": "Ponneri Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Ponneri Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.1956,
+        13.3319,
+        80.1956,
+        13.3319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e0b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1904,
+          13.3356
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 851,
+        "offcname1": "Ponneri Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Ponneri Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1904,
+        13.3356,
+        80.1904,
+        13.3356
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2647,
+          13.2675
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 852,
+        "offcname1": "Minjur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Minjur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.2647,
+        13.2675,
+        80.2647,
+        13.2675
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2594,
+          13.2774
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 853,
+        "offcname1": "Minjur Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Minjur Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2594,
+        13.2774,
+        80.2594,
+        13.2774
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3201,
+          13.2172
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 854,
+        "offcname1": "Kathivakkam Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Kathivakkam Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.3201,
+        13.2172,
+        80.3201,
+        13.2172
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e1d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.302,
+          13.1563
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 855,
+        "offcname1": "Thiruvottriyur Munic. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Thiruvottriyur Munic. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.302,
+        13.1563,
+        80.302,
+        13.1563
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2586,
+          13.1668
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 856,
+        "offcname1": "Manali Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Manali Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.2586,
+        13.1668,
+        80.2586,
+        13.1668
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e2a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2607,
+          13.1592
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 857,
+        "offcname1": "Chinna Sekkadu Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Chinna Sekkadu Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2607,
+        13.1592,
+        80.2607,
+        13.1592
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2306,
+          13.1478
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 858,
+        "offcname1": "Madhavaram Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Madhavaram Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.2306,
+        13.1478,
+        80.2306,
+        13.1478
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2026,
+          13.1642
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 859,
+        "offcname1": "Pulal Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Pulal Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.2026,
+        13.1642,
+        80.2026,
+        13.1642
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2027,
+          13.1646
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 860,
+        "offcname1": "Pulal Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Pulal Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.2027,
+        13.1646,
+        80.2027,
+        13.1646
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e3b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1853,
+          13.1915
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 861,
+        "offcname1": "Naravarikuppam Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Naravarikuppam Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1853,
+        13.1915,
+        80.1853,
+        13.1915
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e3f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1599,
+          13.2435
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 862,
+        "offcname1": "Sholavaram Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Sholavaram Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.1599,
+        13.2435,
+        80.1599,
+        13.2435
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1474,
+          13.1137
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 863,
+        "offcname1": "Ambathur Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Ambathur Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.1474,
+        13.1137,
+        80.1474,
+        13.1137
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1526,
+          13.1076
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 864,
+        "offcname1": "Villivakkam Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Villivakkam Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.1526,
+        13.1076,
+        80.1526,
+        13.1076
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1527,
+          13.1063
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 865,
+        "offcname1": "Ambattur Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Ambattur Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1527,
+        13.1063,
+        80.1527,
+        13.1063
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e4c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1051,
+          13.1157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 866,
+        "offcname1": "Avadi Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Avadi Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1051,
+        13.1157,
+        80.1051,
+        13.1157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e4f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1208,
+          13.0705
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 867,
+        "offcname1": "Tiruverkadu Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Tiruverkadu Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1208,
+        13.0705,
+        80.1208,
+        13.0705
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e54",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1664,
+          13.0627
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 868,
+        "offcname1": "Maduravoyal Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Maduravoyal Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1664,
+        13.0627,
+        80.1664,
+        13.0627
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1635,
+          13.0308
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 869,
+        "offcname1": "Porur Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Porur Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.1635,
+        13.0308,
+        80.1635,
+        13.0308
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e5b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1854,
+          13.0474
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 870,
+        "offcname1": "Valasaravakam Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Valasaravakam Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1854,
+        13.0474,
+        80.1854,
+        13.0474
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e5e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9089,
+          13.1339
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 871,
+        "offcname1": "Thiruvallur Municipality",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Thiruvallur Municipality",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        79.9089,
+        13.1339,
+        79.9089,
+        13.1339
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9076,
+          13.1384
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 872,
+        "offcname1": "Thiruvallur Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Thiruvallur Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        79.9076,
+        13.1384,
+        79.9076,
+        13.1384
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8947,
+          13.1427
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 873,
+        "offcname1": "Thiruvallur DRO Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "178",
+        "description": "Thiruvallur DRO Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "DRO"
+      },
+      "bbox": [
+        79.8947,
+        13.1427,
+        79.8947,
+        13.1427
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e69",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8624,
+          13.1022
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 874,
+        "offcname1": "Kadambathur Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Kadambathur Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.8624,
+        13.1022,
+        79.8624,
+        13.1022
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e6d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8775,
+          13.208
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 875,
+        "offcname1": "Poondi Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Poondi Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.8775,
+        13.208,
+        79.8775,
+        13.208
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e71",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9173,
+          13.1562
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 876,
+        "offcname1": "Thiruvallur Union office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Thiruvallur Union office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.9173,
+        13.1562,
+        79.9173,
+        13.1562
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e75",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.909,
+          13.1329
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 877,
+        "offcname1": "Thiruvallur RDO Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "185",
+        "description": "Thiruvallur RDO Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "RDO"
+      },
+      "bbox": [
+        79.909,
+        13.1329,
+        79.909,
+        13.1329
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e78",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.78,
+          13.131
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 886,
+        "offcname1": "Tiruvelangadu Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Tiruvelangadu Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        79.78,
+        13.131,
+        79.78,
+        13.131
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e7e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0292,
+          13.125
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 887,
+        "offcname1": "Thirunindravur Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Thirunindravur Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0292,
+        13.125,
+        80.0292,
+        13.125
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1059,
+          13.0493
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 888,
+        "offcname1": "Ponamallee Municipality Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "184",
+        "description": "Ponamallee Municipality Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "MU"
+      },
+      "bbox": [
+        80.1059,
+        13.0493,
+        80.1059,
+        13.0493
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0902,
+          13.0509
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 889,
+        "offcname1": "Poonamallee Taluk Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "182",
+        "description": "Poonamallee Taluk Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TALUK"
+      },
+      "bbox": [
+        80.0902,
+        13.0509,
+        80.0902,
+        13.0509
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e8a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0905,
+          13.05
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 890,
+        "offcname1": "Poonamallee Union Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "183",
+        "description": "Poonamallee Union Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "PU"
+      },
+      "bbox": [
+        80.0905,
+        13.05,
+        80.0905,
+        13.05
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e8e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.058,
+          13.053
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 891,
+        "offcname1": "Thirumazhisai Town Pnct. Office",
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": "1",
+        "utilityid": "33",
+        "utility_subtypeid": "177",
+        "description": "Thirumazhisai Town Pnct. Office",
+        "drddcode": null,
+        "remarks": null,
+        "office_category": "TP"
+      },
+      "bbox": [
+        80.058,
+        13.053,
+        80.058,
+        13.053
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e91",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0291,
+          12.8077
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1575,
+        "offcname1": "BRC Office",
+        "offclocn1": "Kattankolathur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.0291,
+        12.8077,
+        80.0291,
+        12.8077
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e96",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0296,
+          12.807
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1576,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Kattankolathur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.0296,
+        12.807,
+        80.0296,
+        12.807
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e9a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0217,
+          12.8889
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1583,
+        "offcname1": "BRC Office",
+        "offclocn1": "Kundrathur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.0217,
+        12.8889,
+        80.0217,
+        12.8889
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6e9d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0219,
+          12.8898
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1584,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Kundrathur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.0219,
+        12.8898,
+        80.0219,
+        12.8898
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ea3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9353,
+          12.9551
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1589,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Sriperumbudur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.9353,
+        12.9551,
+        79.9353,
+        12.9551
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ea7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9438,
+          12.9549
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1590,
+        "offcname1": "BRC Office",
+        "offclocn1": "Sriperumbudur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.9438,
+        12.9549,
+        79.9438,
+        12.9549
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1379,
+          12.94
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1591,
+        "offcname1": "BRC Office (Rural)Chitlapakkam",
+        "offclocn1": "St.Thomas Mount",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office (Rural)Chitlapakkam",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1379,
+        12.94,
+        80.1379,
+        12.94
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eb0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1379,
+          12.9413
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1592,
+        "offcname1": "AEEO Office(Rural) & (URBAN)",
+        "offclocn1": "St.Thomas Mount",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office(Rural) & (URBAN)",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.1379,
+        12.9413,
+        80.1379,
+        12.9413
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eb4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1494,
+          12.9673
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1593,
+        "offcname1": "BRC Office (URBAN)",
+        "offclocn1": "St.Thomas Mount",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office (URBAN)",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1494,
+        12.9673,
+        80.1494,
+        12.9673
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eb9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0569,
+          12.6168
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1594,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Thirukazhikundram",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.0569,
+        12.6168,
+        80.0569,
+        12.6168
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ebe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0569,
+          12.6169
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1595,
+        "offcname1": "BRC Office",
+        "offclocn1": "Thirukazhikundram",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.0569,
+        12.6169,
+        80.0569,
+        12.6169
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ec1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1847,
+          12.72
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1596,
+        "offcname1": "BRC Office",
+        "offclocn1": "Thiruporur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1847,
+        12.72,
+        80.1847,
+        12.72
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ec6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.184,
+          12.7192
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1597,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Thiruporur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.184,
+        12.7192,
+        80.184,
+        12.7192
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ec9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7785,
+          12.6107
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1598,
+        "offcname1": "BRC Office",
+        "offclocn1": "Uthiramerur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.7785,
+        12.6107,
+        79.7785,
+        12.6107
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ece",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7777,
+          12.6108
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1599,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Uthiramerur",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.7777,
+        12.6108,
+        79.7777,
+        12.6108
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ed1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8173,
+          12.7991
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1600,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Walajabad",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.8173,
+        12.7991,
+        79.8173,
+        12.7991
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ed8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8183,
+          12.7989
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1601,
+        "offcname1": "BRC Office",
+        "offclocn1": "Walajabad",
+        "distname1": "Kancheepuram",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "1",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.8183,
+        12.7989,
+        79.8183,
+        12.7989
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6edd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2588,
+          13.0223
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1751,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "ADYAR",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2588,
+        13.0223,
+        80.2588,
+        13.0223
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ee3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2772,
+          13.0238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1752,
+        "offcname1": "AEEO OFFICE",
+        "offclocn1": "ADYAR",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2772,
+        13.0238,
+        80.2772,
+        13.0238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ee7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2335,
+          13.1217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1753,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "AYANAVARAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2335,
+        13.1217,
+        80.2335,
+        13.1217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2937,
+          13.1132
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1754,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "BASIN BRIDEGE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2937,
+        13.1132,
+        80.2937,
+        13.1132
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6eef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2854,
+          13.0926
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1755,
+        "offcname1": "AEEO OFFICE",
+        "offclocn1": "BASIN BRIDEGE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2854,
+        13.0926,
+        80.2854,
+        13.0926
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ef3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2762,
+          13.0639
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1756,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "ICE HOUSE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2762,
+        13.0639,
+        80.2762,
+        13.0639
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6ef9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2719,
+          13.0576
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1757,
+        "offcname1": "AEEO OFFICE",
+        "offclocn1": "ICE HOUSE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2719,
+        13.0576,
+        80.2719,
+        13.0576
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6efc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2376,
+          13.0521
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1758,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "KODAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2376,
+        13.0521,
+        80.2376,
+        13.0521
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f01",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2141,
+          13.0675
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1759,
+        "offcname1": "BRC Office",
+        "offclocn1": "Kilpauk",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2141,
+        13.0675,
+        80.2141,
+        13.0675
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2427,
+          13.0575
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1760,
+        "offcname1": "BRC Office",
+        "offclocn1": "NUNGAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2427,
+        13.0575,
+        80.2427,
+        13.0575
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2542,
+          13.0901
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1761,
+        "offcname1": "AEEO Office",
+        "offclocn1": "NUNGAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2542,
+        13.0901,
+        80.2542,
+        13.0901
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f0d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2519,
+          13.069
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1762,
+        "offcname1": "RIPE Office (MENS)",
+        "offclocn1": "NUNGAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "192",
+        "description": "RIPE Office (MENS)",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "RIPE"
+      },
+      "bbox": [
+        80.2519,
+        13.069,
+        80.2519,
+        13.069
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2507,
+          13.0698
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1763,
+        "offcname1": "DEEO Office",
+        "offclocn1": "NUNGAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "191",
+        "description": "DEEO Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "DEEO"
+      },
+      "bbox": [
+        80.2507,
+        13.0698,
+        80.2507,
+        13.0698
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f4e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2655,
+          13.0786
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1764,
+        "offcname1": "IMS Office",
+        "offclocn1": "NUNGAMBAKKAM",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "193",
+        "description": "IMS Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "IMS"
+      },
+      "bbox": [
+        80.2655,
+        13.0786,
+        80.2655,
+        13.0786
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2652,
+          13.0897
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1765,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "PULIANTHOPE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2652,
+        13.0897,
+        80.2652,
+        13.0897
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2716,
+          13.0827
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1766,
+        "offcname1": "CEO OFFICE (SSA)",
+        "offclocn1": "PULIANTHOPE",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "190",
+        "description": "CEO OFFICE (SSA)",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "CEO"
+      },
+      "bbox": [
+        80.2716,
+        13.0827,
+        80.2716,
+        13.0827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f5c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.234,
+          13.0296
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1767,
+        "offcname1": "BRC Office",
+        "offclocn1": "SAIDAPET",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.234,
+        13.0296,
+        80.234,
+        13.0296
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f5f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2245,
+          13.0199
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1768,
+        "offcname1": "CEO Office (REGULAR)",
+        "offclocn1": "SAIDAPET",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "190",
+        "description": "CEO Office (REGULAR)",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "CEO"
+      },
+      "bbox": [
+        80.2245,
+        13.0199,
+        80.2245,
+        13.0199
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2262,
+          13.0227
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1769,
+        "offcname1": "AEEO Office",
+        "offclocn1": "SAIDAPET",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2262,
+        13.0227,
+        80.2262,
+        13.0227
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.289,
+          13.1369
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1770,
+        "offcname1": "BRC OFFICE",
+        "offclocn1": "TONDIARPET",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.289,
+        13.1369,
+        80.289,
+        13.1369
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f6a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2851,
+          13.093
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1771,
+        "offcname1": "AEEO OFFICE",
+        "offclocn1": "TONDIARPET",
+        "distname1": "Chennai",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO OFFICE",
+        "drddcode": "29",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2851,
+        13.093,
+        80.2851,
+        13.093
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f6f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0438,
+          13.3097
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1943,
+        "offcname1": "BRC Office",
+        "offclocn1": "Ellapuarm",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.0438,
+        13.3097,
+        80.0438,
+        13.3097
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f73",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0421,
+          13.3102
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1944,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Ellapuarm",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.0421,
+        13.3102,
+        80.0421,
+        13.3102
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f76",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1363,
+          13.4153
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1945,
+        "offcname1": "BRC Office",
+        "offclocn1": "Gummidipoondi",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1363,
+        13.4153,
+        80.1363,
+        13.4153
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f7a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1291,
+          13.4175
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1946,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Gummidipoondi",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.1291,
+        13.4175,
+        80.1291,
+        13.4175
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f7d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8594,
+          13.097
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1947,
+        "offcname1": "BRC Office",
+        "offclocn1": "Kadambathur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.8594,
+        13.097,
+        79.8594,
+        13.097
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f83",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8618,
+          13.1027
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1948,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Kadambathur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.8618,
+        13.1027,
+        79.8618,
+        13.1027
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f87",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2,
+          13.3282
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1949,
+        "offcname1": "BRC Office",
+        "offclocn1": "Ponneri",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2,
+        13.3282,
+        80.2,
+        13.3282
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f8c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2641,
+          13.2686
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1950,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Minjur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2641,
+        13.2686,
+        80.2641,
+        13.2686
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6f90",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8779,
+          13.208
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1953,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Poondi",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.8779,
+        13.208,
+        79.8779,
+        13.208
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8786,
+          13.2076
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1954,
+        "offcname1": "BRC Office",
+        "offclocn1": "Poondi",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.8786,
+        13.2076,
+        79.8786,
+        13.2076
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fb1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1079,
+          13.0504
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1955,
+        "offcname1": "BRC Office",
+        "offclocn1": "Poonamallee",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1079,
+        13.0504,
+        80.1079,
+        13.0504
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fb4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0967,
+          13.0492
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1956,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Poonamallee",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.0967,
+        13.0492,
+        80.0967,
+        13.0492
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fb8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2025,
+          13.1576
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1957,
+        "offcname1": "BRC Office",
+        "offclocn1": "Pulal",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.2025,
+        13.1576,
+        80.2025,
+        13.1576
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fbb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2036,
+          13.1647
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1958,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Pulal",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.2036,
+        13.1647,
+        80.2036,
+        13.1647
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fbf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.161,
+          13.2424
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1961,
+        "offcname1": "BRC Office",
+        "offclocn1": "Sholavaram",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.161,
+        13.2424,
+        80.161,
+        13.2424
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fc2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1608,
+          13.2426
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1962,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Sholavaram",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.1608,
+        13.2426,
+        80.1608,
+        13.2426
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fc5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7808,
+          13.1306
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1963,
+        "offcname1": "BRC Office",
+        "offclocn1": "Tiruvelankadu",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.7808,
+        13.1306,
+        79.7808,
+        13.1306
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fc9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.781,
+          13.1313
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1964,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Tiruvelankadu",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.781,
+        13.1313,
+        79.781,
+        13.1313
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fcb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9169,
+          13.1554
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1967,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Tiruvallur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        79.9169,
+        13.1554,
+        79.9169,
+        13.1554
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9107,
+          13.1331
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1968,
+        "offcname1": "BRC Office",
+        "offclocn1": "Tiruvallur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.9107,
+        13.1331,
+        79.9107,
+        13.1331
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fd1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9106,
+          13.1329
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1969,
+        "offcname1": "CEO Office (SSA)",
+        "offclocn1": "Tiruvallur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "190",
+        "description": "CEO Office (SSA)",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "CEO"
+      },
+      "bbox": [
+        79.9106,
+        13.1329,
+        79.9106,
+        13.1329
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fd5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9128,
+          13.1219
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1970,
+        "offcname1": "DEEO Office",
+        "offclocn1": "Tiruvallur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "191",
+        "description": "DEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "DEEO"
+      },
+      "bbox": [
+        79.9128,
+        13.1219,
+        79.9128,
+        13.1219
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fd8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9057,
+          13.1405
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1971,
+        "offcname1": "CEO Office (Regular)",
+        "offclocn1": "Tiruvallur",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "190",
+        "description": "CEO Office (Regular)",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "CEO"
+      },
+      "bbox": [
+        79.9057,
+        13.1405,
+        79.9057,
+        13.1405
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fdb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1552,
+          13.1185
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1972,
+        "offcname1": "BRC Office",
+        "offclocn1": "Villivakkam",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "BRC Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        80.1552,
+        13.1185,
+        80.1552,
+        13.1185
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fdf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1523,
+          13.1091
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 1973,
+        "offcname1": "AEEO Office",
+        "offclocn1": "Villivakkam",
+        "distname1": "Tiruvallur",
+        "tbl": "2",
+        "utilityid": "33",
+        "utility_subtypeid": "187",
+        "description": "AEEO Office",
+        "drddcode": "2",
+        "remarks": null,
+        "office_category": "AEEO"
+      },
+      "bbox": [
+        80.1523,
+        13.1091,
+        80.1523,
+        13.1091
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "government_offices_location.fid--21a93b3a_1a269c8d570_6fe1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9142,
+          12.6761
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1127,
+        "tngis_id": null,
+        "object_id": 2307,
+        "offcname1": null,
+        "offclocn1": null,
+        "distname1": null,
+        "tbl": null,
+        "utilityid": "33",
+        "utility_subtypeid": "188",
+        "description": "test",
+        "drddcode": "1",
+        "remarks": "tt",
+        "office_category": "BRCO"
+      },
+      "bbox": [
+        79.9142,
+        12.6761,
+        79.9142,
+        12.6761
+      ]
+    }
+  ],
+  "totalFeatures": 165,
+  "numberMatched": 165,
+  "numberReturned": 165,
+  "timeStamp": "2026-12-12T10:24:59.996Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7333,
+    12.6107,
+    80.3201,
+    13.4261
+  ]
+}

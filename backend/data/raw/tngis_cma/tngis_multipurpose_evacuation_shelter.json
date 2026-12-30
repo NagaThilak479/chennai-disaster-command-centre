@@ -1,0 +1,273 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1501,
+          13.2408
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 13.240796,
+        "longitude": 80.150093,
+        "location": "Thirupalaivanam II (Pulicat [Jameelabath] )",
+        "buildings": "C.Hall\n(1000)",
+        "address": "MPES Community Hall ,Thirupalaivanam Village, Ponneri Taluk",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 1
+      },
+      "bbox": [
+        80.1501,
+        13.2408,
+        80.1501,
+        13.2408
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1816,
+          13.1501
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 13.150093,
+        "longitude": 80.181635,
+        "location": "Andarmadam (Pulicat [Kottaikuppam])",
+        "buildings": "C.Hall\n(2000)",
+        "address": "MPES Community Hall ,Andarmadam Village, Ponneri Taluk",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 2
+      },
+      "bbox": [
+        80.1816,
+        13.1501,
+        80.1816,
+        13.1501
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1205,
+          13.2729
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 13.272937,
+        "longitude": 80.120453,
+        "location": "Pallipalayam (Annamalaichery)",
+        "buildings": "School\n(500)",
+        "address": "Govt.Middle School,Pallipalayam Village, Ponneri Taluk",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 3
+      },
+      "bbox": [
+        80.1205,
+        13.2729,
+        80.1205,
+        13.2729
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0859,
+          13.2913
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 13.29129,
+        "longitude": 80.085941,
+        "location": "Elavoor - 1 (Sunnambukulam)",
+        "buildings": "School\n(500)",
+        "address": "Govt. School ,Elavoor - 1, Sunnambukulam Village, Gummidipoondi Taluk.",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 4
+      },
+      "bbox": [
+        80.0859,
+        13.2913,
+        80.0859,
+        13.2913
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0719,
+          13.294
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 13.293991,
+        "longitude": 80.071882,
+        "location": "Elavoor - 2 (Methipalayam )",
+        "buildings": "C.Hall\n(1000)",
+        "address": "MPES Community Hall ,Elavoor - 2, Methipalayam Villagae, Gummidipoondi Taluk.",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 5
+      },
+      "bbox": [
+        80.0719,
+        13.294,
+        80.0719,
+        13.294
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2458,
+          12.8696
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 12.869588,
+        "longitude": 80.245756,
+        "location": "Uthandi",
+        "buildings": "School\n(500)",
+        "address": "(GOVT. HIGH SCHOOL CAMPUS) MAHAVEER STREET, VGP LAYOUT, UTHANDI.",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 6
+      },
+      "bbox": [
+        80.2458,
+        12.8696,
+        80.2458,
+        12.8696
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2443,
+          12.8878
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 12.887822,
+        "longitude": 80.244287,
+        "location": "Sholinganallur",
+        "buildings": "School\n(1000)",
+        "address": "(GOVT. HR.SEC SCHOOL CAMPUS) KUDIMIYANDI THOPPU SCHOOL STREET, KUDIMIYANDI THOPPU, SHOLINGANALLUR.",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 7
+      },
+      "bbox": [
+        80.2443,
+        12.8878,
+        80.2443,
+        12.8878
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2285,
+          12.7222
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 12.722234,
+        "longitude": 80.228534,
+        "location": "Nemmeli",
+        "buildings": "School\n(1000)",
+        "address": "No.24, Nemmeli Village,Near Nemmeli VAO Office, ECR,Thiruporur Taluk, Kancheepuram District,Pin code - 603104",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 8
+      },
+      "bbox": [
+        80.2285,
+        12.7222,
+        80.2285,
+        12.7222
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "multipurpose_evacuation_shelter.9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2151,
+          12.6884
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "latitude": 12.688374,
+        "longitude": 80.215099,
+        "location": "Pattipulam",
+        "buildings": "School\n(500)",
+        "address": "No.52, Pattipulam Village, Near ADW School, ECR, Thiruporur Taluk, Kancheepuram District, Pin code-603104",
+        "layer_id": 1537,
+        "tngis_id": null,
+        "object_id": 9
+      },
+      "bbox": [
+        80.2151,
+        12.6884,
+        80.2151,
+        12.6884
+      ]
+    }
+  ],
+  "totalFeatures": 9,
+  "numberMatched": 9,
+  "numberReturned": 9,
+  "timeStamp": "2026-12-12T10:24:58.725Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.0719,
+    12.6884,
+    80.2458,
+    13.294
+  ]
+}

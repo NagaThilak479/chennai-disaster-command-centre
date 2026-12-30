@@ -1,0 +1,99 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-10T18:08:30Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 25459322,
+  "center": {
+    "lat": 13.0384588,
+    "lon": 80.2264471
+  },
+  "nodes": [
+    277434538,
+    2167071719,
+    277499000,
+    277434541
+  ],
+  "tags": {
+    "flood_prone": "yes",
+    "highway": "residential",
+    "name": "Station Road",
+    "surface": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 838086311,
+  "center": {
+    "lat": 13.1474340,
+    "lon": 80.2252694
+  },
+  "nodes": [
+    3913263059,
+    7822120143,
+    7822120142,
+    7822120141,
+    7822120140,
+    7822120139,
+    7822120132,
+    7822120119,
+    7822120120,
+    7822120133,
+    7822120134,
+    7822120137,
+    7822120135,
+    7822120136,
+    3926087702
+  ],
+  "tags": {
+    "flood_prone": "yes",
+    "highway": "residential",
+    "source": "digitalglobe"
+  }
+},
+{
+  "type": "way",
+  "id": 838421880,
+  "center": {
+    "lat": 13.1490912,
+    "lon": 80.2242482
+  },
+  "nodes": [
+    7824881345,
+    10836795904,
+    7824881346,
+    7824881347,
+    7824881348,
+    7824881349,
+    7824881350,
+    7824881351,
+    7824881352,
+    7824881353,
+    7824881354,
+    7824881355,
+    7824881356,
+    7824881357,
+    7824881358,
+    11801446405,
+    11801446406,
+    11801446407,
+    11801446408,
+    11801446410,
+    11801446409
+  ],
+  "tags": {
+    "access": "private",
+    "flood_prone": "yes",
+    "highway": "service",
+    "source": "digitalglobe"
+  }
+}
+
+  ]
+}

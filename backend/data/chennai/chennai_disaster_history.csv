@@ -1,0 +1,38 @@
+event_id,year,month,disaster_type,event_name,relevance,total_deaths,total_affected,location_text,source
+2000-0785-IND,2000,11,Storm,03B,CHENNAI_METRO_DISTRICT,,30000,"Nagappattinam, Thanjavur, Sirkali, Papanasam, Tiruvallur, Tiruvarur areas (Cuddalore district, Tamil Nadu province), Andhra Pradesh province",EM-DAT (CRED/UCLouvain) public export
+2002-0729-IND,2002,10,Flood,Flood (General),DIRECT_CHENNAI,20,200,"Chennai, Coimbatore, Cuddalore districts (Tamil Nadu province",EM-DAT (CRED/UCLouvain) public export
+2004-0659-IND,2004,12,Earthquake,Tsunami,DIRECT_CHENNAI,16389,654512,"Kancheepuram, Villupuram, Nagapattinam, Thoothukudi, Tirunelveli Kattabo, Kanniyakumari, Chennai, Thiruvallur, Cuddalore, Pudukkottai, Ramanathapuram, Sivaganga, Thanjavur districts (Tamil Nadu province), Vishakhapatnam, East Godavari, West Godavari, Krishna, Guntur, Prakasam, Nellore districts (And",EM-DAT (CRED/UCLouvain) public export
+2005-0627-IND,2005,10,Flood,Riverine flood,DIRECT_CHENNAI,162,2000000,"Salem, Namakkal, Karur, Erode, Tiruchchirappalli, Vellore, Perambalur, Nagapattinam, Kanniyakumari, Dharmapuri, Madurai, Villupuram, Chennai, Cuddalore districts (Tamil Nadu province), Karaikal district (Puducherry province), Bangalore Rural, Bangalore Urban, Mysore districts (Karnataka province), N",EM-DAT (CRED/UCLouvain) public export
+2005-0677-IND,2005,12,Flood,Riverine flood,TAMIL_NADU_REGIONAL,30,200000,Tamil Nadu province,EM-DAT (CRED/UCLouvain) public export
+2005-0692-IND,2005,12,Miscellaneous accident (General),Panic movement in a refugee camp,DIRECT_CHENNAI,45,,Chennai,EM-DAT (CRED/UCLouvain) public export
+2006-0601-IND,2006,10,Flood,Riverine flood,TAMIL_NADU_REGIONAL,47,225000,"Tamil Nadu, Andhra Pradesh provinces",EM-DAT (CRED/UCLouvain) public export
+2007-0524-IND,2007,10,Flood,Riverine flood,TAMIL_NADU_REGIONAL,29,50000,"Andhra Pradesh, Tamil Nadu province",EM-DAT (CRED/UCLouvain) public export
+2008-0130-IND,2008,3,Flood,Flood (General),TAMIL_NADU_REGIONAL,37,10278,"Tamil Nadu, Karnataka provinces",EM-DAT (CRED/UCLouvain) public export
+2008-0246-IND,2008,6,Flood,Flash flood,TAMIL_NADU_REGIONAL,1063,7900000,"Lakhimpu, Dhemaji, Sonitpur districts (Assam province), West Bengal, Orissa, Bihar, Gujarat, Goa, Haryana, Kerala, Karnataka, Maharastra, Madhya Pradesh, Punjab, Rajasthan, Uttar Pradesh, Tamil Nadu, Arunachal Pradesh, Uttarakhand, Jharkhand provinces",EM-DAT (CRED/UCLouvain) public export
+2008-0285-IND,2008,7,Flood,Riverine flood,TAMIL_NADU_REGIONAL,,50000,"Assam, Bihar, Gujarat, Goa, Haryana, Jharkhand, Kerala, Karnataka, Maharashtra, Madhya Pradesh, Punjab, Orissa, Rajasthan, Uttarakhand, Uttar Pradesh, Tamil Nadu, West Bengal provinces",EM-DAT (CRED/UCLouvain) public export
+2008-0560-IND,2008,11,Flood,Flash flood,DIRECT_CHENNAI,54,803740,"Thiruvallur, Thoothukudi, Villupuram, Ramanathapuram, Tirunelveli Kattabo, Pudukkottai, Kanniyakumari, Nagapattinam, Cuddalore, Chennai districts (Tamil Nadu province), Puducherry, Karaikal districts (Puducherry province)",EM-DAT (CRED/UCLouvain) public export
+2009-0483-IND,2009,11,Flood,Riverine flood,TAMIL_NADU_REGIONAL,70,8,"Ooty, Coonoor cities (Nilgiris district, Tamil Nadu)",EM-DAT (CRED/UCLouvain) public export
+2010-0198-IND,2010,5,Storm,"Cyclone ""Laila""",TAMIL_NADU_REGIONAL,32,,"Krishna, Prakasam, Nellore, Guntur districts (Andhra Pradesh province), Tamil Nadu province",EM-DAT (CRED/UCLouvain) public export
+2010-0629-IND,2010,11,Flood,Riverine flood,DIRECT_CHENNAI,203,,"Chennai, Cuddalore, Nagapattinam, Pudukottai, Ramanthapuram, Thanjavur, Thiruvallur, Villupuram, Thoothukudi, Tirunelveli Kattabo districts (Tamil Nadu province)",EM-DAT (CRED/UCLouvain) public export
+2011-0659-IND,2011,9,Rail,Rail,DIRECT_CHENNAI,10,52,Chennai,EM-DAT (CRED/UCLouvain) public export
+2011-0566-IND,2011,12,Storm,Cyclone Thane,TAMIL_NADU_REGIONAL,47,250000,"Cuddalore district (Tamil Nadu province), Puducherry district (Puducherry province)",EM-DAT (CRED/UCLouvain) public export
+2012-0425-IND,2012,11,Storm,Cyclone Nilam,TAMIL_NADU_REGIONAL,40,70000,"Andhra Pradesh, Tamil Nadu provinces",EM-DAT (CRED/UCLouvain) public export
+2014-0201-IND,2014,6,Collapse (Industrial),Building in construction,DIRECT_CHENNAI,61,27,Chennai (Tamil Nadu),EM-DAT (CRED/UCLouvain) public export
+2015-0207-IND,2015,5,Flood,Flash flood,TAMIL_NADU_REGIONAL,8,200,"Bhadrairuppu village (Virudhunagar district, Tamil Nadu province)",EM-DAT (CRED/UCLouvain) public export
+2015-0504-IND,2015,11,Flood,Flood (General),DIRECT_CHENNAI,325,1801000,"Chittoor, Cuddapah, Prakasam, Nellore districts (Andhra Pradesh province), Chennai, Cuddalore, Nagapattinam, Kancheepuram, Thiruvallur, Villupuram districts (Tamil Nadu province), Puducherry province",EM-DAT (CRED/UCLouvain) public export
+2016-0485-IND,2016,12,Storm,Cyclone 'Vardah',DIRECT_CHENNAI,24,,Chennai district (Tamil Nadu province); Andhra Pradesh,EM-DAT (CRED/UCLouvain) public export
+CURATED-001,2017,5,Fire,Chennai Silks building fire,DIRECT_CHENNAI,,,"T. Nagar, Chennai",Curated from public news/government reports (figures left blank where unverified)
+2017-0495-IND,2017,10,Flood,Flash flood,DIRECT_CHENNAI,21,4000,Chenai (Tamil Nadu),EM-DAT (CRED/UCLouvain) public export
+2017-0508-IND,2017,12,Storm,Cyclone 'Ockhi',TAMIL_NADU_REGIONAL,884,60000,"Kerala (Thiruvananthapuram, Kozhikode,Ernakulam),Tamil Nadu (Kanyakumari-Munchirai, Thiruvattar,Killiyur, Kurunthancode, Rajakkamangalam-, Tirunelveli, Tuticorin districts), Andhra Pradesh (Chittoor and Nellore), Lakshadweep Islands",EM-DAT (CRED/UCLouvain) public export
+2018-0431-IND,2018,11,Storm,Cyclone 'Gaja',DIRECT_CHENNAI,45,500000,"Tamil Nadu, Nagapattinam, Tiruvarur, Thanjavur, Pudukottai, Dindigul and Ramnad, Chennai, Sivaganga, Theni, Madurai districts",EM-DAT (CRED/UCLouvain) public export
+2019-0499-IND,2019,10,Flood,Flood (General),TAMIL_NADU_REGIONAL,12,27500,"Belagavi, Gadag, Koppal districts (Karnataka); Kerala, Tamil Nadu states",EM-DAT (CRED/UCLouvain) public export
+2019-0574-IND,2019,11,Flood,Flood (General),TAMIL_NADU_REGIONAL,27,25000,"Coimbatore, Cuddalore, Nagapattinam, Thoothukkudi Districts (Tamil Nadu); Pudducherry",EM-DAT (CRED/UCLouvain) public export
+2020-0524-IND,2020,11,Storm,Cyclone Nivar,TAMIL_NADU_REGIONAL,14,,Tamil Nadu and Puducherry,EM-DAT (CRED/UCLouvain) public export
+CURATED-002,2020,11,Storm,"Cyclone Nivar (heavy rain, Chembarambakkam release)",DIRECT_CHENNAI,,,"Chennai, Chengalpattu, Kancheepuram",Curated from public news/government reports (figures left blank where unverified)
+2021-0722-IND,2021,11,Flood,Flood (General),TAMIL_NADU_REGIONAL,14,11000,Tamil Nadu,EM-DAT (CRED/UCLouvain) public export
+2022-0798-IND,2022,12,Storm,Cyclone 'Mandous',TAMIL_NADU_REGIONAL,,,Tamil Nadu,EM-DAT (CRED/UCLouvain) public export
+CURATED-003,2022,12,Storm,Cyclone Mandous (landfall near Mamallapuram),DIRECT_CHENNAI,,,"Chennai, Chengalpattu",Curated from public news/government reports (figures left blank where unverified)
+2023-0792-IND,2023,12,Storm,Tropical storm 'Michaung',TAMIL_NADU_REGIONAL,20,4390000," Andra Pradesh, Telangana, Tamil Nadu States ",EM-DAT (CRED/UCLouvain) public export
+2023-0846-IND,2023,12,Flood,Flood (General),TAMIL_NADU_REGIONAL,10,,"Thoothukudi, Tirunelveli, Kanniyakumari and Tenkasi Districts (Tamil Nadu state)",EM-DAT (CRED/UCLouvain) public export
+CURATED-004,2023,12,Flood,Cyclone Michaung extreme rainfall flooding,DIRECT_CHENNAI,,,"Chennai, Tiruvallur, Kancheepuram, Chengalpattu",Curated from public news/government reports (figures left blank where unverified)
+CURATED-005,2024,11,Storm,Cyclone Fengal (landfall near Puducherry),DIRECT_CHENNAI,,,"Chennai, Chengalpattu, Villupuram",Curated from public news/government reports (figures left blank where unverified)

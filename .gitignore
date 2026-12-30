@@ -1,0 +1,39 @@
+# Dependencies & virtual environments
+node_modules/
+.venv/
+venv/
+
+# Frontend build outputs
+dist/
+dist-ssr/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+
+# SQLite databases & journals
+*.db
+*.db-*
+
+# Complaint photo uploads (configured via UPLOAD_DIR in backend/app/config.py -> backend/uploads/complaints/)
+backend/uploads/
+
+# Oversized raw TNGIS file (94.79 MB); not needed for normal DB setup and auto-downloaded by build_cma_infrastructure.py
+backend/data/raw/tngis_cma/tngis_industry_cad.json
+
+# Logs, OS & editor metadata
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/

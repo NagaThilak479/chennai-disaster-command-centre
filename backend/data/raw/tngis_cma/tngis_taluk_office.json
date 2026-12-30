@@ -1,0 +1,889 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "taluk_office.112",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1858,
+          12.7194
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Thirupporur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 112
+      },
+      "bbox": [
+        80.1858,
+        12.7194,
+        80.1858,
+        12.7194
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.118",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0992,
+          13.0029
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "KANCHEEPURAM",
+        "name": "Kundrathur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 118
+      },
+      "bbox": [
+        80.0992,
+        13.0029,
+        80.0992,
+        13.0029
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.119",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7561,
+          12.6153
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "KANCHEEPURAM",
+        "name": "Uthiramerur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 119
+      },
+      "bbox": [
+        79.7561,
+        12.6153,
+        79.7561,
+        12.6153
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.120",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9436,
+          12.9677
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "KANCHEEPURAM",
+        "name": "Sriperumbudur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 120
+      },
+      "bbox": [
+        79.9436,
+        12.9677,
+        79.9436,
+        12.9677
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.137",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2702,
+          13.0873
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Purasaivakkam",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 137
+      },
+      "bbox": [
+        80.2702,
+        13.0873,
+        80.2702,
+        13.0873
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.138",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2154,
+          13.1697
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Madhavaram",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 138
+      },
+      "bbox": [
+        80.2154,
+        13.1697,
+        80.2154,
+        13.1697
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.143",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0569,
+          12.6165
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Thirukkalukundram",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 143
+      },
+      "bbox": [
+        80.0569,
+        12.6165,
+        80.0569,
+        12.6165
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.144",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9774,
+          12.6742
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Chengalpattu",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 144
+      },
+      "bbox": [
+        79.9774,
+        12.6742,
+        79.9774,
+        12.6742
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.146",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1268,
+          12.9353
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Tambaram",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 146
+      },
+      "bbox": [
+        80.1268,
+        12.9353,
+        80.1268,
+        12.9353
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.147",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1581,
+          12.9512
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Pallavaram",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 147
+      },
+      "bbox": [
+        80.1581,
+        12.9512,
+        80.1581,
+        12.9512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.148",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0811,
+          12.8809
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENGALPATTU",
+        "name": "Vandalur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 148
+      },
+      "bbox": [
+        80.0811,
+        12.8809,
+        80.0811,
+        12.8809
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.149",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2497,
+          13.0717
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Egmore",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 149
+      },
+      "bbox": [
+        80.2497,
+        13.0717,
+        80.2497,
+        13.0717
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.150",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2435,
+          13.1086
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Perambur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 150
+      },
+      "bbox": [
+        80.2435,
+        13.1086,
+        80.2435,
+        13.1086
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.151",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.173,
+          13.0779
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Maduravoyal",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 151
+      },
+      "bbox": [
+        80.173,
+        13.0779,
+        80.173,
+        13.0779
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.152",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2315,
+          13.0882
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Ayanavaram",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 152
+      },
+      "bbox": [
+        80.2315,
+        13.0882,
+        80.2315,
+        13.0882
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.153",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2231,
+          13.0778
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Aminjikarai",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 153
+      },
+      "bbox": [
+        80.2231,
+        13.0778,
+        80.2231,
+        13.0778
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.154",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2094,
+          13.0321
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Mambalam",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 154
+      },
+      "bbox": [
+        80.2094,
+        13.0321,
+        80.2094,
+        13.0321
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.155",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2175,
+          13.01
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Guindy",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 155
+      },
+      "bbox": [
+        80.2175,
+        13.01,
+        80.2175,
+        13.01
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.156",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2299,
+          12.9866
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Velacheri",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 156
+      },
+      "bbox": [
+        80.2299,
+        12.9866,
+        80.2299,
+        12.9866
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.157",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2272,
+          12.8773
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Sholinganallur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 157
+      },
+      "bbox": [
+        80.2272,
+        12.8773,
+        80.2272,
+        12.8773
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.158",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2861,
+          13.1242
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Tondiarpet",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 158
+      },
+      "bbox": [
+        80.2861,
+        13.1242,
+        80.2861,
+        13.1242
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.159",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3018,
+          13.1574
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Thiruvottiyur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 159
+      },
+      "bbox": [
+        80.3018,
+        13.1574,
+        80.3018,
+        13.1574
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.160",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2526,
+          13.0229
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Mylapore",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 160
+      },
+      "bbox": [
+        80.2526,
+        13.0229,
+        80.2526,
+        13.0229
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.161",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1955,
+          12.9984
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Alandur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 161
+      },
+      "bbox": [
+        80.1955,
+        12.9984,
+        80.1955,
+        12.9984
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.162",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1473,
+          13.1138
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "CHENNAI",
+        "name": "Ambattur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 162
+      },
+      "bbox": [
+        80.1473,
+        13.1138,
+        80.1473,
+        13.1138
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.281",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0754,
+          13.1236
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Avadi",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 281
+      },
+      "bbox": [
+        80.0754,
+        13.1236,
+        80.0754,
+        13.1236
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.282",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8957,
+          13.3328
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Uthukkottai",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 282
+      },
+      "bbox": [
+        79.8957,
+        13.3328,
+        79.8957,
+        13.3328
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.283",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9071,
+          13.1382
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Tiruvallur",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 283
+      },
+      "bbox": [
+        79.9071,
+        13.1382,
+        79.9071,
+        13.1382
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.285",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.09,
+          13.0508
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Poonamallee",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 285
+      },
+      "bbox": [
+        80.09,
+        13.0508,
+        80.09,
+        13.0508
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.286",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1945,
+          13.3319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Ponneri",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 286
+      },
+      "bbox": [
+        80.1945,
+        13.3319,
+        80.1945,
+        13.3319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "taluk_office.287",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.115,
+          13.4263
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "district_name": "TIRUVALLUR",
+        "name": "Gummudipoondi",
+        "layer_id": 1469,
+        "tngis_id": null,
+        "status": true,
+        "dept_code": null,
+        "created_by": null,
+        "object_id": 287
+      },
+      "bbox": [
+        80.115,
+        13.4263,
+        80.115,
+        13.4263
+      ]
+    }
+  ],
+  "totalFeatures": 31,
+  "numberMatched": 31,
+  "numberReturned": 31,
+  "timeStamp": "2026-12-12T10:25:03.133Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7561,
+    12.6153,
+    80.3018,
+    13.4263
+  ]
+}

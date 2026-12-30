@@ -1,0 +1,117 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gcc_region_office.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2745,
+          13.1048
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "North",
+        "zone_no": "05",
+        "ward_no": "053",
+        "road_id": "8388",
+        "street_name": "Basin Bridge Road (E.S.I Blocks  Police And Excise Qu)",
+        "area_name": "Basin Bridge",
+        "area_id": "224",
+        "locality_name": "Vallalar Nagar",
+        "locality_id": "1344",
+        "layer_id": 1589,
+        "object_id": 1
+      },
+      "bbox": [
+        80.2745,
+        13.1048,
+        80.2745,
+        13.1048
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_region_office.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2569,
+          13.005
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "South",
+        "zone_no": "13",
+        "ward_no": "173",
+        "road_id": "75491",
+        "street_name": "Dr. Muthulakshmi Salai",
+        "area_name": "Adyar(N173)",
+        "area_id": "69158",
+        "locality_name": "Gandhi Nagar(N173)",
+        "locality_id": "69351",
+        "layer_id": 1589,
+        "object_id": 2
+      },
+      "bbox": [
+        80.2569,
+        13.005,
+        80.2569,
+        13.005
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_region_office.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2257,
+          13.0771
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "Central",
+        "zone_no": "08",
+        "ward_no": "101",
+        "road_id": "90925",
+        "street_name": "Pulla Avenue",
+        "area_name": "Aminjikarai",
+        "area_id": "241",
+        "locality_name": "Aminjikarai",
+        "locality_id": "1005",
+        "layer_id": 1589,
+        "object_id": 3
+      },
+      "bbox": [
+        80.2257,
+        13.0771,
+        80.2257,
+        13.0771
+      ]
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-12T10:25:17.868Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.2257,
+    13.005,
+    80.2745,
+    13.1048
+  ]
+}

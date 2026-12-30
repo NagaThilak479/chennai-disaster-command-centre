@@ -1,0 +1,508 @@
+{
+  "generated_at": "2026-12-11T06:16:29.315333+00:00",
+  "operational_boundary": "Greater Chennai Corporation (GCC)",
+  "extended_boundary": "Chennai Metropolitan Area (CMA)",
+  "datasets_collected": 14,
+  "total_records_imported": 4968,
+  "dataset_inventory": [
+    {
+      "dataset": "zones",
+      "table": "chennai_zones",
+      "source": "DataMeet / Greater Chennai Corporation Civic Archive",
+      "source_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chennai/Zones.geojson",
+      "downloaded": true,
+      "imported": true,
+      "records": 16,
+      "gcc_records": 15,
+      "cma_outside_gcc": 1,
+      "license": "CC-BY-2.5 India / Open Civic Data"
+    },
+    {
+      "dataset": "wards",
+      "table": "chennai_wards",
+      "source": "DataMeet / Greater Chennai Corporation Civic Archive",
+      "source_url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chennai/Wards.geojson",
+      "downloaded": true,
+      "imported": true,
+      "records": 201,
+      "gcc_records": 201,
+      "cma_outside_gcc": 0,
+      "license": "CC-BY-2.5 India / Open Civic Data"
+    },
+    {
+      "dataset": "localities",
+      "table": "chennai_localities",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 638,
+      "gcc_records": 559,
+      "cma_outside_gcc": 79,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "schools",
+      "table": "chennai_schools",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 208,
+      "gcc_records": 208,
+      "cma_outside_gcc": 0,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "roads",
+      "table": "chennai_roads",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 1349,
+      "gcc_records": 1341,
+      "cma_outside_gcc": 8,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "hospitals",
+      "table": "chennai_hospitals",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 687,
+      "gcc_records": 687,
+      "cma_outside_gcc": 0,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "fire_stations",
+      "table": "chennai_fire_stations",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 13,
+      "gcc_records": 13,
+      "cma_outside_gcc": 0,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "police_stations",
+      "table": "chennai_police_stations",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 102,
+      "gcc_records": 96,
+      "cma_outside_gcc": 6,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "waterbodies",
+      "table": "chennai_waterbodies",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 711,
+      "gcc_records": 544,
+      "cma_outside_gcc": 167,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "drainage",
+      "table": "chennai_drains",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 337,
+      "gcc_records": 261,
+      "cma_outside_gcc": 76,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "flood_zones",
+      "table": "chennai_flood_zones",
+      "source": "Unavailable Official Source",
+      "source_url": "https://data.opencity.in/dataset/?organization=greater-chennai-corporation",
+      "downloaded": false,
+      "imported": false,
+      "records": 0,
+      "gcc_records": 0,
+      "cma_outside_gcc": 0,
+      "license": "N/A"
+    },
+    {
+      "dataset": "shelters",
+      "table": "chennai_shelters",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 164,
+      "gcc_records": 142,
+      "cma_outside_gcc": 22,
+      "license": "ODbL 1.0"
+    },
+    {
+      "dataset": "parks",
+      "table": "chennai_parks",
+      "source": "OpenStreetMap Contributors (Community-Mapped)",
+      "source_url": "https://overpass-api.de/api/interpreter",
+      "downloaded": true,
+      "imported": true,
+      "records": 542,
+      "gcc_records": 495,
+      "cma_outside_gcc": 47,
+      "license": "ODbL 1.0"
+    }
+  ],
+  "db_table_counts": {
+    "chennai_zones": {
+      "total": 16,
+      "gcc": 15,
+      "cma_outside_gcc": 1,
+      "unverified": 0
+    },
+    "chennai_wards": {
+      "total": 201,
+      "gcc": 201,
+      "cma_outside_gcc": 0,
+      "unverified": 0
+    },
+    "chennai_localities": {
+      "total": 638,
+      "gcc": 559,
+      "cma_outside_gcc": 79,
+      "unverified": 638
+    },
+    "chennai_schools": {
+      "total": 208,
+      "gcc": 208,
+      "cma_outside_gcc": 0,
+      "unverified": 208
+    },
+    "chennai_roads": {
+      "total": 1349,
+      "gcc": 1341,
+      "cma_outside_gcc": 8,
+      "unverified": 1349
+    },
+    "chennai_hospitals": {
+      "total": 687,
+      "gcc": 687,
+      "cma_outside_gcc": 0,
+      "unverified": 687
+    },
+    "chennai_fire_stations": {
+      "total": 13,
+      "gcc": 13,
+      "cma_outside_gcc": 0,
+      "unverified": 13
+    },
+    "chennai_police_stations": {
+      "total": 102,
+      "gcc": 96,
+      "cma_outside_gcc": 6,
+      "unverified": 102
+    },
+    "chennai_waterbodies": {
+      "total": 711,
+      "gcc": 544,
+      "cma_outside_gcc": 167,
+      "unverified": 711
+    },
+    "chennai_drains": {
+      "total": 337,
+      "gcc": 261,
+      "cma_outside_gcc": 76,
+      "unverified": 337
+    },
+    "chennai_flood_zones": {
+      "total": 0,
+      "gcc": 0,
+      "cma_outside_gcc": 0,
+      "unverified": 0
+    },
+    "chennai_shelters": {
+      "total": 164,
+      "gcc": 142,
+      "cma_outside_gcc": 22,
+      "unverified": 164
+    },
+    "chennai_parks": {
+      "total": 542,
+      "gcc": 495,
+      "cma_outside_gcc": 47,
+      "unverified": 542
+    }
+  },
+  "summary_counts": {
+    "zones_gcc": 15,
+    "wards": 201,
+    "localities": 638,
+    "schools": 208,
+    "hospitals": 687,
+    "roads": 1349,
+    "waterbodies": 711,
+    "fire_stations": 13,
+    "police_stations": 102,
+    "drains": 337,
+    "shelters": 164,
+    "parks": 542,
+    "official_flood_zones": 0
+  },
+  "data_quality": {
+    "valid_records_imported": 4968,
+    "duplicate_records_rejected": 2,
+    "invalid_coord_or_out_of_cma_rejected": 3,
+    "cma_outside_default_gcc_flagged": 406,
+    "unverified_community_mapped_records": 4751,
+    "missing_official_datasets": 3
+  },
+  "ai_integration": {
+    "service_module": "backend/app/services/chennai_gis_service.py",
+    "integrated_agents": [
+      "Incident Understanding Agent (resolves GCC Zone, Ward, Locality, and nearest Chennai school context)",
+      "Risk Assessment Agent (incorporates drainage/waterbody hazard exposure context conservatively without assuming flooding from proximity alone)",
+      "Resource Allocation Agent (surfaces real nearest Chennai hospitals, fire stations, and police stations without inventing capacities)",
+      "Navigation Agent (attaches nearest Chennai arterial/collector roads and candidate shelters requiring verification alongside OSRM routing)",
+      "Response Coordination Agent (propagates Chennai GCC geographic provenance and emergency guidance into unified action orders)"
+    ]
+  },
+  "missing_datasets": [
+    {
+      "dataset": "OpenCity GCC Historical Flood Locations, SWD Maps & Official Relief Centres",
+      "source_url": "https://data.opencity.in/dataset/?organization=greater-chennai-corporation",
+      "reason": "HTTP 403 anti-bot HTML challenge blocks automated collection; manual browser download required."
+    },
+    {
+      "dataset": "UDISE+ Verified School Populations & Official School Directory CSV",
+      "source_url": "https://udiseplus.gov.in/",
+      "reason": "Connection timeout on kys.udiseplus.gov.in and authenticated Data Sharing Portal gate; student_count kept NULL rather than invented."
+    },
+    {
+      "dataset": "TNSDMA Multi-Hazard / Cyclone Atlas GIS Layers",
+      "source_url": "https://tnsdma.tn.gov.in/",
+      "reason": "Server TLS intermediate certificate verification failure & TNSMART web-GIS portal restriction."
+    }
+  ],
+  "validation_passed": true,
+  "backend_api_status": {
+    "router": "backend/app/routers/geography.py",
+    "registered_in_main": true,
+    "endpoints_verified_via_testclient": [
+      "GET /api/v1/geography/zones",
+      "GET /api/v1/geography/wards",
+      "GET /api/v1/geography/localities",
+      "GET /api/v1/geography/schools",
+      "GET /api/v1/geography/roads",
+      "GET /api/v1/geography/hospitals",
+      "GET /api/v1/geography/fire-stations",
+      "GET /api/v1/geography/police-stations",
+      "GET /api/v1/geography/waterbodies",
+      "GET /api/v1/geography/drainage",
+      "GET /api/v1/geography/shelters",
+      "GET /api/v1/geography/parks",
+      "GET /api/v1/geography/flood-zones",
+      "GET /api/v1/geography/cma-boundary",
+      "GET /api/v1/geography/schools/{school_id}/preparedness",
+      "GET /api/v1/geography/provenance"
+    ]
+  },
+  "frontend_status": {
+    "components_updated": [
+      "frontend/src/services/api.js",
+      "frontend/src/components/LiveMap.jsx",
+      "frontend/src/components/map/ChennaiGisOverlay.jsx",
+      "frontend/src/components/map/ChennaiSchoolPreparednessCard.jsx"
+    ],
+    "default_center": [
+      13.04,
+      80.24
+    ],
+    "build_verified": true,
+    "eslint_verified": true,
+    "live_browser_automation": "Not executed via Chrome DevTools in this session; verified via production Vite build, ESLint, and live API contract tests."
+  },
+  "qa_and_regression_status": {
+    "backend_pytest": "40 passed, 0 failed (includes test_chennai_geography.py + all Phase 1-4, ML, RBAC, School/CORS, and advanced regression suites)",
+    "frontend_build": "vite build passed (0 errors)",
+    "frontend_eslint": "eslint src passed (0 errors)"
+  },
+  "processing_summary": {
+    "zones": {
+      "raw_count": 16,
+      "valid_count": 16,
+      "gcc_count": 15,
+      "cma_outside_gcc_count": 1,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_zones.geojson"
+      ]
+    },
+    "wards": {
+      "raw_count": 201,
+      "valid_count": 201,
+      "gcc_count": 201,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_wards.geojson"
+      ]
+    },
+    "cma": {
+      "raw_count": 1,
+      "valid_count": 1,
+      "gcc_count": 0,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_cma.geojson"
+      ]
+    },
+    "localities": {
+      "raw_count": 639,
+      "valid_count": 638,
+      "gcc_count": 559,
+      "cma_outside_gcc_count": 79,
+      "duplicate_rejected": 1,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_localities_chennai.json"
+      ]
+    },
+    "schools": {
+      "raw_count": 208,
+      "valid_count": 208,
+      "gcc_count": 208,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_schools_chennai.json"
+      ]
+    },
+    "roads": {
+      "raw_count": 1349,
+      "valid_count": 1349,
+      "gcc_count": 1341,
+      "cma_outside_gcc_count": 8,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_roads_chennai.json"
+      ]
+    },
+    "hospitals": {
+      "raw_count": 687,
+      "valid_count": 687,
+      "gcc_count": 687,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_hospitals_chennai.json"
+      ]
+    },
+    "fire_stations": {
+      "raw_count": 13,
+      "valid_count": 13,
+      "gcc_count": 13,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_fire_stations_chennai.json"
+      ]
+    },
+    "police_stations": {
+      "raw_count": 102,
+      "valid_count": 102,
+      "gcc_count": 96,
+      "cma_outside_gcc_count": 6,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_police_stations_chennai.json"
+      ]
+    },
+    "waterbodies": {
+      "raw_count": 714,
+      "valid_count": 711,
+      "gcc_count": 544,
+      "cma_outside_gcc_count": 167,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 3,
+      "raw_files": [
+        "osm_waterbodies_chennai.json"
+      ]
+    },
+    "drainage": {
+      "raw_count": 337,
+      "valid_count": 337,
+      "gcc_count": 261,
+      "cma_outside_gcc_count": 76,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_drainage_chennai.json"
+      ]
+    },
+    "shelters": {
+      "raw_count": 165,
+      "valid_count": 164,
+      "gcc_count": 142,
+      "cma_outside_gcc_count": 22,
+      "duplicate_rejected": 1,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_shelters_chennai.json"
+      ]
+    },
+    "parks": {
+      "raw_count": 542,
+      "valid_count": 542,
+      "gcc_count": 495,
+      "cma_outside_gcc_count": 47,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_parks_chennai.json"
+      ]
+    },
+    "osm_flood_tags": {
+      "raw_count": 3,
+      "valid_count": 3,
+      "gcc_count": 3,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_osm_flood_tags_chennai.json"
+      ]
+    }
+  }
+}

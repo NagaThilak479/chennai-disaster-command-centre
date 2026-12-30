@@ -1,0 +1,3701 @@
+{
+  "generated_at": "2026-12-11T06:07:24.708469+00:00",
+  "total_flagged": 411,
+  "records": [
+    {
+      "layer": "zones",
+      "geo_id": "datameet:zone:-:St. Thomas Mount",
+      "name": "St. Thomas Mount",
+      "latitude": 13.005602,
+      "longitude": 80.193267,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197928",
+      "name": "Pallavaram",
+      "latitude": 12.965467,
+      "longitude": 80.145118,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197931",
+      "name": "Chitlapakkam",
+      "latitude": 12.933098,
+      "longitude": 80.141383,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197932",
+      "name": "Hasthinapuram",
+      "latitude": 12.937282,
+      "longitude": 80.151985,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197946",
+      "name": "Rajakilpakkam",
+      "latitude": 12.917844,
+      "longitude": 80.154427,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197949",
+      "name": "Medavakkam",
+      "latitude": 12.920214,
+      "longitude": 80.187216,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256197952",
+      "name": "Perumbakkam",
+      "latitude": 12.906846,
+      "longitude": 80.19947,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/256202916",
+      "name": "Madambakkam",
+      "latitude": 12.90633,
+      "longitude": 80.158679,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/294073619",
+      "name": "Moulivakkam",
+      "latitude": 13.022269,
+      "longitude": 80.141393,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/294073620",
+      "name": "Kolapakkam",
+      "latitude": 13.009707,
+      "longitude": 80.152899,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/294073674",
+      "name": "Thelliyaragaram",
+      "latitude": 13.032268,
+      "longitude": 80.142959,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/301133602",
+      "name": "Muthamizh Nagar",
+      "latitude": 12.970081,
+      "longitude": 80.143733,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/301135484",
+      "name": "Tirusulam",
+      "latitude": 12.973828,
+      "longitude": 80.167078,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/306115244",
+      "name": "Sunnambu Kolathur",
+      "latitude": 12.942667,
+      "longitude": 80.196346,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/306116789",
+      "name": "Vengaivasal Panchayat office",
+      "latitude": 12.900024,
+      "longitude": 80.171564,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/310360632",
+      "name": "Keelkattalai",
+      "latitude": 12.954847,
+      "longitude": 80.185269,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/310363802",
+      "name": "Santoshapuram",
+      "latitude": 12.915966,
+      "longitude": 80.17399,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/310378460",
+      "name": "Gowriwakkam",
+      "latitude": 12.920759,
+      "longitude": 80.161974,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/335749107",
+      "name": "Balaji Nagar",
+      "latitude": 12.908755,
+      "longitude": 80.14521,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/335750561",
+      "name": "VGP Srinivasa Nagar",
+      "latitude": 12.912649,
+      "longitude": 80.157984,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/340082429",
+      "name": "Venkataraman Nagar",
+      "latitude": 12.938214,
+      "longitude": 80.146885,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344722373",
+      "name": "Mettupalayam",
+      "latitude": 13.230018,
+      "longitude": 80.210843,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344722374",
+      "name": "Arumandhai",
+      "latitude": 13.228383,
+      "longitude": 80.221516,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344727254",
+      "name": "Sozhipalayam",
+      "latitude": 13.234842,
+      "longitude": 80.173307,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344727259",
+      "name": "Vichoor",
+      "latitude": 13.219553,
+      "longitude": 80.247198,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344727880",
+      "name": "Vellivoyal",
+      "latitude": 13.226569,
+      "longitude": 80.256917,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344731812",
+      "name": "Siruniam",
+      "latitude": 13.223516,
+      "longitude": 80.173403,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344731814",
+      "name": "Kummanur",
+      "latitude": 13.220274,
+      "longitude": 80.197146,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344731817",
+      "name": "Perungavoor",
+      "latitude": 13.216395,
+      "longitude": 80.220227,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344731820",
+      "name": "Red Hills",
+      "latitude": 13.192268,
+      "longitude": 80.183849,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344908019",
+      "name": "Sirungavoor",
+      "latitude": 13.209387,
+      "longitude": 80.21626,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344908138",
+      "name": "Kannampalayam",
+      "latitude": 13.201563,
+      "longitude": 80.225411,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344908326",
+      "name": "Darkas",
+      "latitude": 13.20136,
+      "longitude": 80.212669,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344908394",
+      "name": "Singilimedu",
+      "latitude": 13.206501,
+      "longitude": 80.21197,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/344908762",
+      "name": "Alinjivakkam",
+      "latitude": 13.192778,
+      "longitude": 80.19864,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/402302531",
+      "name": "Ayanambakkam",
+      "latitude": 13.079011,
+      "longitude": 80.148871,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/402947917",
+      "name": "Maxworth Nagar",
+      "latitude": 12.943917,
+      "longitude": 80.19949,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403092744",
+      "name": "Indira Nagar",
+      "latitude": 13.193722,
+      "longitude": 80.170073,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403092851",
+      "name": "Gandhi Nagar",
+      "latitude": 13.193847,
+      "longitude": 80.164177,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403094158",
+      "name": "KK Nagar",
+      "latitude": 13.195393,
+      "longitude": 80.161027,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403094749",
+      "name": "Konnimedu",
+      "latitude": 13.190055,
+      "longitude": 80.156194,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403098936",
+      "name": "Pothur",
+      "latitude": 13.161404,
+      "longitude": 80.154449,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403099325",
+      "name": "Kannadapalayam",
+      "latitude": 13.158418,
+      "longitude": 80.14484,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/403108669",
+      "name": "Pammadukulam",
+      "latitude": 13.176624,
+      "longitude": 80.152234,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/415867912",
+      "name": "Pebble Beach",
+      "latitude": 12.900092,
+      "longitude": 80.254284,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/964604614",
+      "name": "Nemilichery",
+      "latitude": 12.946043,
+      "longitude": 80.163715,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/978454542",
+      "name": "Vanagaram",
+      "latitude": 13.06055,
+      "longitude": 80.152582,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/1449921906",
+      "name": "Payasumbakkam",
+      "latitude": 13.186675,
+      "longitude": 80.217957,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/1453616378",
+      "name": "Meenava Kuppam",
+      "latitude": 12.967702,
+      "longitude": 80.264945,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/1693509502",
+      "name": "VGP Santhanammal Nagar",
+      "latitude": 12.92128,
+      "longitude": 80.168902,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/1693541848",
+      "name": "Heritage Jayendra Nagar",
+      "latitude": 12.934519,
+      "longitude": 80.164748,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/1780106324",
+      "name": "Pozhichalur",
+      "latitude": 12.99053,
+      "longitude": 80.14405,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/4089493731",
+      "name": "Nanmangalam",
+      "latitude": 12.937431,
+      "longitude": 80.177425,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/9902413099",
+      "name": "Old Pallavaram",
+      "latitude": 12.963304,
+      "longitude": 80.166539,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14031990824",
+      "name": "Palavoyal",
+      "latitude": 13.208382,
+      "longitude": 80.193804,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14041638035",
+      "name": "Kovilambakkam",
+      "latitude": 12.940682,
+      "longitude": 80.179988,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14041638036",
+      "name": "Echangadu",
+      "latitude": 12.948073,
+      "longitude": 80.183921,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14052131896",
+      "name": "Padiyanallur",
+      "latitude": 13.202709,
+      "longitude": 80.175368,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14059825731",
+      "name": "Shoba Nagar",
+      "latitude": 13.122689,
+      "longitude": 80.142068,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14059825738",
+      "name": "Lenin Nagar",
+      "latitude": 13.128222,
+      "longitude": 80.143007,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14059858524",
+      "name": "Sembakkam",
+      "latitude": 12.927376,
+      "longitude": 80.159645,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14059916525",
+      "name": "Radha Nagar",
+      "latitude": 12.95078,
+      "longitude": 80.146811,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14061917326",
+      "name": "Thendral Nagar",
+      "latitude": 13.136307,
+      "longitude": 80.141419,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14197390561",
+      "name": "Porur Gardens",
+      "latitude": 13.046018,
+      "longitude": 80.154049,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14206547784",
+      "name": "Chettiyar Agaram",
+      "latitude": 13.048036,
+      "longitude": 80.143976,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14221313466",
+      "name": "Vellakkal",
+      "latitude": 12.933252,
+      "longitude": 80.178437,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14224684425",
+      "name": "IOB Colony",
+      "latitude": 12.920805,
+      "longitude": 80.141185,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14224684426",
+      "name": "Padmavathy Nagar",
+      "latitude": 12.90933,
+      "longitude": 80.154478,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14224684427",
+      "name": "Yeshwanth Nagar",
+      "latitude": 12.902669,
+      "longitude": 80.149245,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14224684428",
+      "name": "Barathi Nagar",
+      "latitude": 12.918564,
+      "longitude": 80.142709,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14252002010",
+      "name": "Sivabhutam",
+      "latitude": 13.057816,
+      "longitude": 80.155372,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14267408303",
+      "name": "Ellaiammanpettai",
+      "latitude": 13.1824,
+      "longitude": 80.142047,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14267408304",
+      "name": "Attanthangal",
+      "latitude": 13.199719,
+      "longitude": 80.159412,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14267408305",
+      "name": "Vijayanallur",
+      "latitude": 13.205965,
+      "longitude": 80.160602,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14267556126",
+      "name": "Adayalampattu",
+      "latitude": 13.069187,
+      "longitude": 80.157129,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14315491090",
+      "name": "Sudarshan Nagar",
+      "latitude": 12.908547,
+      "longitude": 80.159501,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14356320036",
+      "name": "Iswarya Garden",
+      "latitude": 12.911485,
+      "longitude": 80.185051,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14356320037",
+      "name": "Vadakkupattu",
+      "latitude": 12.933965,
+      "longitude": 80.190473,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:node/14362254204",
+      "name": "Vadanoombal",
+      "latitude": 13.06734,
+      "longitude": 80.143633,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:way/297308755",
+      "name": "AB Block",
+      "status": "REJECTED",
+      "reason": "Duplicate name + coordinate (~11m)"
+    },
+    {
+      "layer": "localities",
+      "geo_id": "osm:way/297314918",
+      "name": "Rajeswari Nagar",
+      "latitude": 12.923971,
+      "longitude": 80.140923,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1124765719",
+      "name": "Elliot's Beach Promenade",
+      "latitude": 12.997926,
+      "longitude": 80.270724,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1127488645",
+      "name": "Elliot's Beach Promenade",
+      "latitude": 13.001265,
+      "longitude": 80.271334,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689954",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.032856,
+      "longitude": 80.27962,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689955",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.031602,
+      "longitude": 80.27948,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689956",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.031854,
+      "longitude": 80.279507,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689957",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.032103,
+      "longitude": 80.279536,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689958",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.032352,
+      "longitude": 80.279563,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "roads",
+      "geo_id": "osm:way/1554689959",
+      "name": "Foreshore Estate Link",
+      "latitude": 13.03259,
+      "longitude": 80.279591,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:node/390852677",
+      "name": "N4 PS",
+      "latitude": 13.134541,
+      "longitude": 80.29746,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:node/1865961947",
+      "name": "Police Outpost",
+      "latitude": 13.215617,
+      "longitude": 80.169439,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:node/2086712180",
+      "name": "Madipakkam Police Station",
+      "latitude": 12.955986,
+      "longitude": 80.185307,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:node/3097014588",
+      "name": "S-10 Police Station (Pallikaranai)",
+      "latitude": 12.917383,
+      "longitude": 80.195081,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:way/1132145713",
+      "name": "Elliots Beach Police Outpost",
+      "latitude": 13.000719,
+      "longitude": 80.271216,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "police_stations",
+      "geo_id": "osm:way/1544916625",
+      "name": "T-3 Pallavaram Police Station",
+      "latitude": 12.971612,
+      "longitude": 80.14862,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/23110069",
+      "name": "Adyar River",
+      "latitude": 12.986967,
+      "longitude": 80.13361,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/25394157",
+      "name": "Puzhal Lake",
+      "latitude": 13.167917,
+      "longitude": 80.166138,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/25394523",
+      "name": "Sholavaram Lake",
+      "latitude": 13.218464,
+      "longitude": 80.144772,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/25395366",
+      "name": "Krishna Canal",
+      "latitude": 13.161178,
+      "longitude": 80.071701,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/25450397",
+      "name": "Kosasthalaiyar River",
+      "latitude": 13.278247,
+      "longitude": 80.322983,
+      "status": "REJECTED",
+      "reason": "Centroid outside CMA polygon"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/25450426",
+      "name": "Unnamed waterbodie (way/25450426)",
+      "latitude": 13.235161,
+      "longitude": 80.258986,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/26433707",
+      "name": "Sembakkam lake",
+      "latitude": 12.932936,
+      "longitude": 80.153683,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28260258",
+      "name": "Vadakkapattu Lake",
+      "latitude": 12.929703,
+      "longitude": 80.185546,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28260431",
+      "name": "Nanmangalam Lake",
+      "latitude": 12.938733,
+      "longitude": 80.16715,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28309481",
+      "name": "Unnamed waterbodie (way/28309481)",
+      "latitude": 12.969358,
+      "longitude": 80.171818,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28309498",
+      "name": "Unnamed waterbodie (way/28309498)",
+      "latitude": 12.969512,
+      "longitude": 80.168445,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28309593",
+      "name": "Unnamed waterbodie (way/28309593)",
+      "latitude": 12.968206,
+      "longitude": 80.167899,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28309687",
+      "name": "Tirisulam Lake",
+      "latitude": 12.973586,
+      "longitude": 80.168768,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/28310149",
+      "name": "Unnamed waterbodie (way/28310149)",
+      "latitude": 12.978599,
+      "longitude": 80.172328,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/30424450",
+      "name": "Perumbakkam Lake",
+      "latitude": 12.896129,
+      "longitude": 80.18836,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/30624441",
+      "name": "Unnamed waterbodie (way/30624441)",
+      "latitude": 13.064623,
+      "longitude": 80.162037,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/30746879",
+      "name": "Unnamed waterbodie (way/30746879)",
+      "latitude": 12.945752,
+      "longitude": 80.154929,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/34483988",
+      "name": "Unnamed waterbodie (way/34483988)",
+      "latitude": 13.163984,
+      "longitude": 80.149521,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/34484000",
+      "name": "Konimedu Lake",
+      "latitude": 13.182997,
+      "longitude": 80.153239,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/47572261",
+      "name": "Rajakilpakkam Lake",
+      "latitude": 12.918773,
+      "longitude": 80.150776,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/47572610",
+      "name": "Unnamed waterbodie (way/47572610)",
+      "latitude": 12.894361,
+      "longitude": 80.150494,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/82883558",
+      "name": "Unnamed waterbodie (way/82883558)",
+      "latitude": 12.917949,
+      "longitude": 80.183693,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/82883604",
+      "name": "Chitrerari Lake",
+      "latitude": 12.909763,
+      "longitude": 80.170755,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/96944704",
+      "name": "Unnamed waterbodie (way/96944704)",
+      "latitude": 13.066711,
+      "longitude": 80.125014,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/96944715",
+      "name": "Unnamed waterbodie (way/96944715)",
+      "latitude": 12.986069,
+      "longitude": 80.13198,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/98315664",
+      "name": "Unnamed waterbodie (way/98315664)",
+      "latitude": 13.210299,
+      "longitude": 80.177235,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/98315691",
+      "name": "Unnamed waterbodie (way/98315691)",
+      "latitude": 13.205501,
+      "longitude": 80.240751,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/98357524",
+      "name": "Perumbakkam Lake",
+      "latitude": 12.901171,
+      "longitude": 80.194376,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/102459224",
+      "name": "Unnamed waterbodie (way/102459224)",
+      "latitude": 13.08477,
+      "longitude": 80.149875,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/102459233",
+      "name": "Ambattur Lake",
+      "latitude": 13.116085,
+      "longitude": 80.140768,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/102575796",
+      "name": "Unnamed waterbodie (way/102575796)",
+      "latitude": 13.045066,
+      "longitude": 80.143663,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/159017372",
+      "name": "Ponniamman Temple Pond",
+      "latitude": 12.939257,
+      "longitude": 80.178059,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/177370838",
+      "name": "Lake",
+      "latitude": 12.925793,
+      "longitude": 80.157747,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/178105896",
+      "name": "Adyar River",
+      "latitude": 13.002955,
+      "longitude": 80.162731,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/198549437",
+      "name": "Unnamed waterbodie (way/198549437)",
+      "latitude": 12.959291,
+      "longitude": 80.182521,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/202505379",
+      "name": "Cooum",
+      "latitude": 13.078063,
+      "longitude": 80.135203,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/203215355",
+      "name": "Unnamed waterbodie (way/203215355)",
+      "latitude": 12.939055,
+      "longitude": 80.19237,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/203215356",
+      "name": "Unnamed waterbodie (way/203215356)",
+      "latitude": 12.92413,
+      "longitude": 80.194333,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/203215357",
+      "name": "Unnamed waterbodie (way/203215357)",
+      "latitude": 12.936319,
+      "longitude": 80.190899,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/292025239",
+      "name": "Samiyar kulam",
+      "latitude": 13.011395,
+      "longitude": 80.157755,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369099870",
+      "name": "Unnamed waterbodie (way/369099870)",
+      "latitude": 12.963981,
+      "longitude": 80.165791,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369099873",
+      "name": "Unnamed waterbodie (way/369099873)",
+      "latitude": 12.961228,
+      "longitude": 80.166651,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369523051",
+      "name": "Unnamed waterbodie (way/369523051)",
+      "latitude": 12.904152,
+      "longitude": 80.198803,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369617032",
+      "name": "Unnamed waterbodie (way/369617032)",
+      "latitude": 12.917221,
+      "longitude": 80.142263,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369648524",
+      "name": "Unnamed waterbodie (way/369648524)",
+      "latitude": 12.953003,
+      "longitude": 80.158192,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/369650944",
+      "name": "Unnamed waterbodie (way/369650944)",
+      "latitude": 12.948418,
+      "longitude": 80.16195,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/383858409",
+      "name": "Unnamed waterbodie (way/383858409)",
+      "latitude": 13.002759,
+      "longitude": 80.162614,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384380415",
+      "name": "Unnamed waterbodie (way/384380415)",
+      "latitude": 12.888088,
+      "longitude": 80.208905,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384424974",
+      "name": "Unnamed waterbodie (way/384424974)",
+      "latitude": 13.085102,
+      "longitude": 80.149062,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972833",
+      "name": "Unnamed waterbodie (way/384972833)",
+      "latitude": 13.223162,
+      "longitude": 80.197723,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972834",
+      "name": "Unnamed waterbodie (way/384972834)",
+      "latitude": 13.222997,
+      "longitude": 80.197697,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972835",
+      "name": "Unnamed waterbodie (way/384972835)",
+      "latitude": 13.222836,
+      "longitude": 80.197669,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972836",
+      "name": "Unnamed waterbodie (way/384972836)",
+      "latitude": 13.222679,
+      "longitude": 80.197644,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972837",
+      "name": "Unnamed waterbodie (way/384972837)",
+      "latitude": 13.222484,
+      "longitude": 80.197632,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972838",
+      "name": "Unnamed waterbodie (way/384972838)",
+      "latitude": 13.222275,
+      "longitude": 80.197615,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972839",
+      "name": "Unnamed waterbodie (way/384972839)",
+      "latitude": 13.222084,
+      "longitude": 80.197592,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972840",
+      "name": "Unnamed waterbodie (way/384972840)",
+      "latitude": 13.221921,
+      "longitude": 80.197575,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972841",
+      "name": "Unnamed waterbodie (way/384972841)",
+      "latitude": 13.223869,
+      "longitude": 80.197792,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972842",
+      "name": "Unnamed waterbodie (way/384972842)",
+      "latitude": 13.223837,
+      "longitude": 80.197922,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384972862",
+      "name": "Unnamed waterbodie (way/384972862)",
+      "latitude": 13.221797,
+      "longitude": 80.195729,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975433",
+      "name": "Unnamed waterbodie (way/384975433)",
+      "latitude": 13.227662,
+      "longitude": 80.178381,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975750",
+      "name": "Unnamed waterbodie (way/384975750)",
+      "latitude": 13.231384,
+      "longitude": 80.185539,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975751",
+      "name": "Unnamed waterbodie (way/384975751)",
+      "latitude": 13.231354,
+      "longitude": 80.185273,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975752",
+      "name": "Unnamed waterbodie (way/384975752)",
+      "latitude": 13.231056,
+      "longitude": 80.185246,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975753",
+      "name": "Unnamed waterbodie (way/384975753)",
+      "latitude": 13.230842,
+      "longitude": 80.185272,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975754",
+      "name": "Unnamed waterbodie (way/384975754)",
+      "latitude": 13.23144,
+      "longitude": 80.184956,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975755",
+      "name": "Unnamed waterbodie (way/384975755)",
+      "latitude": 13.231293,
+      "longitude": 80.184951,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975756",
+      "name": "Unnamed waterbodie (way/384975756)",
+      "latitude": 13.231164,
+      "longitude": 80.184956,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975757",
+      "name": "Unnamed waterbodie (way/384975757)",
+      "latitude": 13.231018,
+      "longitude": 80.184967,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/384975758",
+      "name": "Unnamed waterbodie (way/384975758)",
+      "latitude": 13.230824,
+      "longitude": 80.18499,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385000408",
+      "name": "Unnamed waterbodie (way/385000408)",
+      "latitude": 13.218692,
+      "longitude": 80.222951,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385002770",
+      "name": "Unnamed waterbodie (way/385002770)",
+      "latitude": 13.228458,
+      "longitude": 80.219692,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385006228",
+      "name": "Unnamed waterbodie (way/385006228)",
+      "latitude": 13.233801,
+      "longitude": 80.21329,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385008764",
+      "name": "Unnamed waterbodie (way/385008764)",
+      "latitude": 13.230967,
+      "longitude": 80.205518,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385008774",
+      "name": "Unnamed waterbodie (way/385008774)",
+      "latitude": 13.219509,
+      "longitude": 80.20371,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385009488",
+      "name": "Unnamed waterbodie (way/385009488)",
+      "latitude": 13.228995,
+      "longitude": 80.205508,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385030602",
+      "name": "Unnamed waterbodie (way/385030602)",
+      "latitude": 12.972227,
+      "longitude": 80.16681,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385032247",
+      "name": "Unnamed waterbodie (way/385032247)",
+      "latitude": 12.964508,
+      "longitude": 80.170913,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385137493",
+      "name": "Unnamed waterbodie (way/385137493)",
+      "latitude": 13.21811,
+      "longitude": 80.161377,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385261394",
+      "name": "Unnamed waterbodie (way/385261394)",
+      "latitude": 13.195662,
+      "longitude": 80.192009,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385273227",
+      "name": "Unnamed waterbodie (way/385273227)",
+      "latitude": 13.186621,
+      "longitude": 80.188412,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385277919",
+      "name": "Unnamed waterbodie (way/385277919)",
+      "latitude": 13.190166,
+      "longitude": 80.199403,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385287761",
+      "name": "Unnamed waterbodie (way/385287761)",
+      "latitude": 13.193155,
+      "longitude": 80.205705,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385625356",
+      "name": "Unnamed waterbodie (way/385625356)",
+      "latitude": 12.920951,
+      "longitude": 80.156683,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385625844",
+      "name": "Unnamed waterbodie (way/385625844)",
+      "latitude": 12.936777,
+      "longitude": 80.143435,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385786074",
+      "name": "Unnamed waterbodie (way/385786074)",
+      "latitude": 12.900025,
+      "longitude": 80.158233,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385786366",
+      "name": "Vengaivasal Lake",
+      "latitude": 12.917796,
+      "longitude": 80.163821,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385882919",
+      "name": "Unnamed waterbodie (way/385882919)",
+      "latitude": 13.217113,
+      "longitude": 80.196661,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885894",
+      "name": "Unnamed waterbodie (way/385885894)",
+      "latitude": 13.2076,
+      "longitude": 80.199378,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885895",
+      "name": "Unnamed waterbodie (way/385885895)",
+      "latitude": 13.206842,
+      "longitude": 80.200366,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885896",
+      "name": "Unnamed waterbodie (way/385885896)",
+      "latitude": 13.204777,
+      "longitude": 80.199948,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885897",
+      "name": "Unnamed waterbodie (way/385885897)",
+      "latitude": 13.205355,
+      "longitude": 80.199059,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885898",
+      "name": "Unnamed waterbodie (way/385885898)",
+      "latitude": 13.203444,
+      "longitude": 80.199598,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885900",
+      "name": "Unnamed waterbodie (way/385885900)",
+      "latitude": 13.200361,
+      "longitude": 80.196995,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385885908",
+      "name": "Unnamed waterbodie (way/385885908)",
+      "latitude": 13.198466,
+      "longitude": 80.198604,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385921196",
+      "name": "Unnamed waterbodie (way/385921196)",
+      "latitude": 13.202493,
+      "longitude": 80.194474,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385921198",
+      "name": "Unnamed waterbodie (way/385921198)",
+      "latitude": 13.19841,
+      "longitude": 80.192928,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385922220",
+      "name": "Unnamed waterbodie (way/385922220)",
+      "latitude": 13.203953,
+      "longitude": 80.193877,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385922228",
+      "name": "Unnamed waterbodie (way/385922228)",
+      "latitude": 13.212799,
+      "longitude": 80.188271,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385922229",
+      "name": "Unnamed waterbodie (way/385922229)",
+      "latitude": 13.216133,
+      "longitude": 80.194521,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385960717",
+      "name": "Unnamed waterbodie (way/385960717)",
+      "latitude": 13.199846,
+      "longitude": 80.201029,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/385960719",
+      "name": "Unnamed waterbodie (way/385960719)",
+      "latitude": 13.208475,
+      "longitude": 80.20393,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386174592",
+      "name": "Unnamed waterbodie (way/386174592)",
+      "latitude": 13.198887,
+      "longitude": 80.221499,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386174593",
+      "name": "Unnamed waterbodie (way/386174593)",
+      "latitude": 13.199396,
+      "longitude": 80.220709,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386174602",
+      "name": "Unnamed waterbodie (way/386174602)",
+      "latitude": 13.198053,
+      "longitude": 80.2077,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386174614",
+      "name": "Unnamed waterbodie (way/386174614)",
+      "latitude": 13.200785,
+      "longitude": 80.213541,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386175569",
+      "name": "Unnamed waterbodie (way/386175569)",
+      "latitude": 13.202643,
+      "longitude": 80.218578,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386175570",
+      "name": "Unnamed waterbodie (way/386175570)",
+      "latitude": 13.202685,
+      "longitude": 80.213852,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386175576",
+      "name": "Unnamed waterbodie (way/386175576)",
+      "latitude": 13.203088,
+      "longitude": 80.210788,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386175577",
+      "name": "Unnamed waterbodie (way/386175577)",
+      "latitude": 13.203291,
+      "longitude": 80.21018,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177015",
+      "name": "Unnamed waterbodie (way/386177015)",
+      "latitude": 13.205688,
+      "longitude": 80.215256,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177016",
+      "name": "Unnamed waterbodie (way/386177016)",
+      "latitude": 13.205391,
+      "longitude": 80.217261,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177017",
+      "name": "Unnamed waterbodie (way/386177017)",
+      "latitude": 13.204467,
+      "longitude": 80.216817,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177018",
+      "name": "Unnamed waterbodie (way/386177018)",
+      "latitude": 13.204187,
+      "longitude": 80.215386,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177029",
+      "name": "Unnamed waterbodie (way/386177029)",
+      "latitude": 13.206653,
+      "longitude": 80.217641,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386177053",
+      "name": "Unnamed waterbodie (way/386177053)",
+      "latitude": 13.208533,
+      "longitude": 80.210481,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386178084",
+      "name": "Unnamed waterbodie (way/386178084)",
+      "latitude": 13.209219,
+      "longitude": 80.210457,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386178092",
+      "name": "Unnamed waterbodie (way/386178092)",
+      "latitude": 13.211906,
+      "longitude": 80.203772,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386178101",
+      "name": "Unnamed waterbodie (way/386178101)",
+      "latitude": 13.212624,
+      "longitude": 80.219257,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/386178107",
+      "name": "Unnamed waterbodie (way/386178107)",
+      "latitude": 13.216534,
+      "longitude": 80.200518,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/389023250",
+      "name": "Unnamed waterbodie (way/389023250)",
+      "latitude": 13.231207,
+      "longitude": 80.230652,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/389023251",
+      "name": "Unnamed waterbodie (way/389023251)",
+      "latitude": 13.232585,
+      "longitude": 80.229931,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/389023987",
+      "name": "Unnamed waterbodie (way/389023987)",
+      "latitude": 13.232576,
+      "longitude": 80.237864,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/389024155",
+      "name": "Unnamed waterbodie (way/389024155)",
+      "latitude": 13.220739,
+      "longitude": 80.223031,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/389024511",
+      "name": "Unnamed waterbodie (way/389024511)",
+      "latitude": 13.23249,
+      "longitude": 80.23138,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/540171888",
+      "name": "Unnamed waterbodie (way/540171888)",
+      "latitude": 12.936064,
+      "longitude": 80.158833,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/556414706",
+      "name": "Unnamed waterbodie (way/556414706)",
+      "latitude": 13.009285,
+      "longitude": 80.15572,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/595645437",
+      "name": "Unnamed waterbodie (way/595645437)",
+      "latitude": 13.001869,
+      "longitude": 80.148219,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/620705900",
+      "name": "Unnamed waterbodie (way/620705900)",
+      "latitude": 12.901717,
+      "longitude": 80.155592,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/620724466",
+      "name": "Unnamed waterbodie (way/620724466)",
+      "latitude": 12.971911,
+      "longitude": 80.174391,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/620725768",
+      "name": "Unnamed waterbodie (way/620725768)",
+      "latitude": 12.943204,
+      "longitude": 80.183352,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/620725775",
+      "name": "Unnamed waterbodie (way/620725775)",
+      "latitude": 12.941181,
+      "longitude": 80.196104,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/620731613",
+      "name": "Unnamed waterbodie (way/620731613)",
+      "latitude": 12.905553,
+      "longitude": 80.138688,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "way/731551448",
+      "name": "Buckingham Canal",
+      "latitude": 12.623755,
+      "longitude": 80.166022,
+      "status": "REJECTED",
+      "reason": "Outside Chennai CMA envelope"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/754069136",
+      "name": "Unnamed waterbodie (way/754069136)",
+      "latitude": 12.919046,
+      "longitude": 80.183438,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/822593959",
+      "name": "Buckingham Canal",
+      "latitude": 13.33338,
+      "longitude": 80.30156,
+      "status": "REJECTED",
+      "reason": "Centroid outside CMA polygon"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/837068335",
+      "name": "Chembarambakkam irrigation canal",
+      "latitude": 13.017069,
+      "longitude": 80.136551,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/864059072",
+      "name": "Unnamed waterbodie (way/864059072)",
+      "latitude": 12.955668,
+      "longitude": 80.177947,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/864059073",
+      "name": "Moovarasampettai Lake",
+      "latitude": 12.964095,
+      "longitude": 80.180807,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/864059074",
+      "name": "Unnamed waterbodie (way/864059074)",
+      "latitude": 12.960194,
+      "longitude": 80.179211,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/864059075",
+      "name": "Unnamed waterbodie (way/864059075)",
+      "latitude": 12.959753,
+      "longitude": 80.178921,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/932267465",
+      "name": "Gangaiamman Temple Pond",
+      "latitude": 12.969402,
+      "longitude": 80.18551,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/964595234",
+      "name": "Unnamed waterbodie (way/964595234)",
+      "latitude": 12.993061,
+      "longitude": 80.150219,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/964595243",
+      "name": "Unnamed waterbodie (way/964595243)",
+      "latitude": 12.992672,
+      "longitude": 80.1483,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/964595265",
+      "name": "Unnamed waterbodie (way/964595265)",
+      "latitude": 12.990681,
+      "longitude": 80.148592,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/964595279",
+      "name": "Unnamed waterbodie (way/964595279)",
+      "latitude": 12.989715,
+      "longitude": 80.146989,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1022416288",
+      "name": "Sirugulam",
+      "latitude": 12.904649,
+      "longitude": 80.186532,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1022416522",
+      "name": "Unnamed waterbodie (way/1022416522)",
+      "latitude": 12.908644,
+      "longitude": 80.177784,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1022416523",
+      "name": "Unnamed waterbodie (way/1022416523)",
+      "latitude": 12.905444,
+      "longitude": 80.185192,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1022416524",
+      "name": "Unnamed waterbodie (way/1022416524)",
+      "latitude": 12.905732,
+      "longitude": 80.184215,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1051241362",
+      "name": "Unnamed waterbodie (way/1051241362)",
+      "latitude": 13.230805,
+      "longitude": 80.167491,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1060226605",
+      "name": "Unnamed waterbodie (way/1060226605)",
+      "latitude": 13.212851,
+      "longitude": 80.167323,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1060226606",
+      "name": "Unnamed waterbodie (way/1060226606)",
+      "latitude": 13.212396,
+      "longitude": 80.167329,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1060226619",
+      "name": "Unnamed waterbodie (way/1060226619)",
+      "latitude": 13.215272,
+      "longitude": 80.165881,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1060226620",
+      "name": "Unnamed waterbodie (way/1060226620)",
+      "latitude": 13.215271,
+      "longitude": 80.165778,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1075635932",
+      "name": "Unnamed waterbodie (way/1075635932)",
+      "latitude": 13.207561,
+      "longitude": 80.163091,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1137567398",
+      "name": "Unnamed waterbodie (way/1137567398)",
+      "latitude": 12.902568,
+      "longitude": 80.169381,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1191352299",
+      "name": "Unnamed waterbodie (way/1191352299)",
+      "latitude": 13.218996,
+      "longitude": 80.138078,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1237405956",
+      "name": "Unnamed waterbodie (way/1237405956)",
+      "latitude": 12.987261,
+      "longitude": 80.141442,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1318082870",
+      "name": "Unnamed waterbodie (way/1318082870)",
+      "latitude": 13.219457,
+      "longitude": 80.251238,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1344685069",
+      "name": "Unnamed waterbodie (way/1344685069)",
+      "latitude": 13.203265,
+      "longitude": 80.234247,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1408255862",
+      "name": "Unnamed waterbodie (way/1408255862)",
+      "latitude": 13.226815,
+      "longitude": 80.304055,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1408255876",
+      "name": "Unnamed waterbodie (way/1408255876)",
+      "latitude": 13.218495,
+      "longitude": 80.301854,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1408255877",
+      "name": "Unnamed waterbodie (way/1408255877)",
+      "latitude": 13.228282,
+      "longitude": 80.301671,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1408255915",
+      "name": "Unnamed waterbodie (way/1408255915)",
+      "latitude": 13.224967,
+      "longitude": 80.299309,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1418928206",
+      "name": "Chettiyar Agaram Lake",
+      "latitude": 13.042069,
+      "longitude": 80.145859,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1421179225",
+      "name": "Unnamed waterbodie (way/1421179225)",
+      "latitude": 13.185994,
+      "longitude": 80.191446,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1428328070",
+      "name": "Krishna temple pond",
+      "latitude": 13.048549,
+      "longitude": 80.14153,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1548870918",
+      "name": "Unnamed waterbodie (way/1548870918)",
+      "latitude": 12.92128,
+      "longitude": 80.149127,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "waterbodies",
+      "geo_id": "osm:way/1558574796",
+      "name": "Unnamed waterbodie (way/1558574796)",
+      "latitude": 13.082528,
+      "longitude": 80.148774,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/25450988",
+      "name": "Unnamed drainage (way/25450988)",
+      "latitude": 13.207446,
+      "longitude": 80.164549,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/31019920",
+      "name": "Red Hills Reservoir Overflow",
+      "latitude": 13.178192,
+      "longitude": 80.205541,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/31616568",
+      "name": "Unnamed drainage (way/31616568)",
+      "latitude": 12.988644,
+      "longitude": 80.161224,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/31616569",
+      "name": "Unnamed drainage (way/31616569)",
+      "latitude": 12.984494,
+      "longitude": 80.153811,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/82874921",
+      "name": "Unnamed drainage (way/82874921)",
+      "latitude": 12.947263,
+      "longitude": 80.181924,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/84099104",
+      "name": "Unnamed drainage (way/84099104)",
+      "latitude": 12.958426,
+      "longitude": 80.18797,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/85933506",
+      "name": "Unnamed drainage (way/85933506)",
+      "latitude": 12.981232,
+      "longitude": 80.148869,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/85933507",
+      "name": "Unnamed drainage (way/85933507)",
+      "latitude": 12.98711,
+      "longitude": 80.153947,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/102559091",
+      "name": "Unnamed drainage (way/102559091)",
+      "latitude": 12.951069,
+      "longitude": 80.196237,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/102559098",
+      "name": "Unnamed drainage (way/102559098)",
+      "latitude": 12.949152,
+      "longitude": 80.184874,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/102657796",
+      "name": "Surplus water drain",
+      "latitude": 13.013035,
+      "longitude": 80.155132,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/102657803",
+      "name": "Unnamed drainage (way/102657803)",
+      "latitude": 13.017823,
+      "longitude": 80.141236,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/133591388",
+      "name": "Unnamed drainage (way/133591388)",
+      "latitude": 13.220147,
+      "longitude": 80.311891,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/133591393",
+      "name": "Unnamed drainage (way/133591393)",
+      "latitude": 13.227014,
+      "longitude": 80.313636,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/290653341",
+      "name": "Thanthi Channel",
+      "latitude": 13.026437,
+      "longitude": 80.126353,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/385623051",
+      "name": "Unnamed drainage (way/385623051)",
+      "latitude": 12.936167,
+      "longitude": 80.152931,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/535357238",
+      "name": "Unnamed drainage (way/535357238)",
+      "latitude": 12.997953,
+      "longitude": 80.16012,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/535357239",
+      "name": "Unnamed drainage (way/535357239)",
+      "latitude": 12.997222,
+      "longitude": 80.160387,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/595645452",
+      "name": "Unnamed drainage (way/595645452)",
+      "latitude": 12.993447,
+      "longitude": 80.159911,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/830029634",
+      "name": "Unnamed drainage (way/830029634)",
+      "latitude": 12.989751,
+      "longitude": 80.158816,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/830029635",
+      "name": "Unnamed drainage (way/830029635)",
+      "latitude": 12.98894,
+      "longitude": 80.156973,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/837068308",
+      "name": "Thanthi Channel",
+      "latitude": 13.023996,
+      "longitude": 80.140676,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/927624558",
+      "name": "Unnamed drainage (way/927624558)",
+      "latitude": 12.958356,
+      "longitude": 80.188403,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/964595199",
+      "name": "Unnamed drainage (way/964595199)",
+      "latitude": 12.997406,
+      "longitude": 80.159368,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/964595200",
+      "name": "Unnamed drainage (way/964595200)",
+      "latitude": 12.997148,
+      "longitude": 80.159445,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1061234667",
+      "name": "Unnamed drainage (way/1061234667)",
+      "latitude": 12.986562,
+      "longitude": 80.15552,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1061234668",
+      "name": "Unnamed drainage (way/1061234668)",
+      "latitude": 12.987498,
+      "longitude": 80.158173,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1061234669",
+      "name": "Unnamed drainage (way/1061234669)",
+      "latitude": 12.990136,
+      "longitude": 80.163869,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750655",
+      "name": "Unnamed drainage (way/1065750655)",
+      "latitude": 12.98326,
+      "longitude": 80.154288,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750656",
+      "name": "Unnamed drainage (way/1065750656)",
+      "latitude": 12.985751,
+      "longitude": 80.153322,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750658",
+      "name": "Unnamed drainage (way/1065750658)",
+      "latitude": 12.981867,
+      "longitude": 80.157728,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750659",
+      "name": "Unnamed drainage (way/1065750659)",
+      "latitude": 12.982144,
+      "longitude": 80.151624,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750660",
+      "name": "Unnamed drainage (way/1065750660)",
+      "latitude": 12.98225,
+      "longitude": 80.151047,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750661",
+      "name": "Unnamed drainage (way/1065750661)",
+      "latitude": 12.982369,
+      "longitude": 80.150473,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750670",
+      "name": "Unnamed drainage (way/1065750670)",
+      "latitude": 12.982714,
+      "longitude": 80.153103,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750671",
+      "name": "Unnamed drainage (way/1065750671)",
+      "latitude": 12.982724,
+      "longitude": 80.153228,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750672",
+      "name": "Unnamed drainage (way/1065750672)",
+      "latitude": 12.982617,
+      "longitude": 80.153263,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750673",
+      "name": "Unnamed drainage (way/1065750673)",
+      "latitude": 12.982656,
+      "longitude": 80.15325,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1065750680",
+      "name": "Unnamed drainage (way/1065750680)",
+      "latitude": 12.983155,
+      "longitude": 80.155681,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1080301439",
+      "name": "Unnamed drainage (way/1080301439)",
+      "latitude": 12.98111,
+      "longitude": 80.147681,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1080301440",
+      "name": "Unnamed drainage (way/1080301440)",
+      "latitude": 12.978996,
+      "longitude": 80.147999,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1118561504",
+      "name": "Unnamed drainage (way/1118561504)",
+      "latitude": 12.950111,
+      "longitude": 80.187619,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1132154729",
+      "name": "Unnamed drainage (way/1132154729)",
+      "latitude": 12.980645,
+      "longitude": 80.158898,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391890",
+      "name": "Unnamed drainage (way/1147391890)",
+      "latitude": 12.980235,
+      "longitude": 80.147305,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391891",
+      "name": "Unnamed drainage (way/1147391891)",
+      "latitude": 12.98017,
+      "longitude": 80.147273,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391892",
+      "name": "Unnamed drainage (way/1147391892)",
+      "latitude": 12.976861,
+      "longitude": 80.148473,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391893",
+      "name": "Unnamed drainage (way/1147391893)",
+      "latitude": 12.977816,
+      "longitude": 80.148767,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391894",
+      "name": "Unnamed drainage (way/1147391894)",
+      "latitude": 12.977606,
+      "longitude": 80.148836,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1147391895",
+      "name": "Unnamed drainage (way/1147391895)",
+      "latitude": 12.977415,
+      "longitude": 80.148886,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255875",
+      "name": "Unnamed drainage (way/1408255875)",
+      "latitude": 13.216823,
+      "longitude": 80.307222,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255878",
+      "name": "Unnamed drainage (way/1408255878)",
+      "latitude": 13.227932,
+      "longitude": 80.305064,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255879",
+      "name": "Unnamed drainage (way/1408255879)",
+      "latitude": 13.226968,
+      "longitude": 80.302509,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255880",
+      "name": "Unnamed drainage (way/1408255880)",
+      "latitude": 13.227416,
+      "longitude": 80.302932,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255881",
+      "name": "Unnamed drainage (way/1408255881)",
+      "latitude": 13.225332,
+      "longitude": 80.301883,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255882",
+      "name": "Unnamed drainage (way/1408255882)",
+      "latitude": 13.226487,
+      "longitude": 80.302127,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255883",
+      "name": "Unnamed drainage (way/1408255883)",
+      "latitude": 13.223959,
+      "longitude": 80.300853,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255884",
+      "name": "Unnamed drainage (way/1408255884)",
+      "latitude": 13.224179,
+      "longitude": 80.301468,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255885",
+      "name": "Unnamed drainage (way/1408255885)",
+      "latitude": 13.218689,
+      "longitude": 80.301098,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255886",
+      "name": "Unnamed drainage (way/1408255886)",
+      "latitude": 13.223886,
+      "longitude": 80.300246,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255894",
+      "name": "Unnamed drainage (way/1408255894)",
+      "latitude": 13.227551,
+      "longitude": 80.302198,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255895",
+      "name": "Unnamed drainage (way/1408255895)",
+      "latitude": 13.227782,
+      "longitude": 80.301826,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255896",
+      "name": "Unnamed drainage (way/1408255896)",
+      "latitude": 13.227704,
+      "longitude": 80.301892,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255897",
+      "name": "Unnamed drainage (way/1408255897)",
+      "latitude": 13.227797,
+      "longitude": 80.307431,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255898",
+      "name": "Unnamed drainage (way/1408255898)",
+      "latitude": 13.226263,
+      "longitude": 80.301484,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255899",
+      "name": "Unnamed drainage (way/1408255899)",
+      "latitude": 13.225126,
+      "longitude": 80.300864,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255900",
+      "name": "Unnamed drainage (way/1408255900)",
+      "latitude": 13.225818,
+      "longitude": 80.301501,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255901",
+      "name": "Unnamed drainage (way/1408255901)",
+      "latitude": 13.22681,
+      "longitude": 80.301537,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255902",
+      "name": "Unnamed drainage (way/1408255902)",
+      "latitude": 13.226693,
+      "longitude": 80.301457,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255903",
+      "name": "Unnamed drainage (way/1408255903)",
+      "latitude": 13.225731,
+      "longitude": 80.301712,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255904",
+      "name": "Unnamed drainage (way/1408255904)",
+      "latitude": 13.225309,
+      "longitude": 80.30138,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255905",
+      "name": "Unnamed drainage (way/1408255905)",
+      "latitude": 13.225317,
+      "longitude": 80.301449,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255906",
+      "name": "Unnamed drainage (way/1408255906)",
+      "latitude": 13.225369,
+      "longitude": 80.29897,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255907",
+      "name": "Unnamed drainage (way/1408255907)",
+      "latitude": 13.224471,
+      "longitude": 80.300244,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255916",
+      "name": "Unnamed drainage (way/1408255916)",
+      "latitude": 13.217417,
+      "longitude": 80.30151,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255917",
+      "name": "Unnamed drainage (way/1408255917)",
+      "latitude": 13.224051,
+      "longitude": 80.299738,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "drainage",
+      "geo_id": "osm:way/1408255918",
+      "name": "Unnamed drainage (way/1408255918)",
+      "latitude": 13.224129,
+      "longitude": 80.29985,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/3750671376",
+      "name": "Mars Marriage Hall",
+      "latitude": 12.970565,
+      "longitude": 80.144667,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/4672611189",
+      "name": "Sree Amruthaa Palace",
+      "latitude": 12.911184,
+      "longitude": 80.161027,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/5258898323",
+      "name": "SB marriage hall",
+      "latitude": 12.916724,
+      "longitude": 80.144598,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/5258898326",
+      "name": "Palani marriage hall",
+      "latitude": 12.91053,
+      "longitude": 80.143332,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/8669165842",
+      "name": "Shelter Home for Urban Homeless",
+      "latitude": 12.958613,
+      "longitude": 80.187272,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/11521276770",
+      "name": "Kannabiran marriage hall",
+      "latitude": 12.913531,
+      "longitude": 80.19188,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/11695898569",
+      "name": "Marriage Hall",
+      "latitude": 12.915269,
+      "longitude": 80.191883,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/11699821870",
+      "name": "VVV Mahal",
+      "latitude": 12.922366,
+      "longitude": 80.148051,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/12103741413",
+      "name": "Magizh Mahal Thirumana Mandapam",
+      "latitude": 12.958149,
+      "longitude": 80.142242,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/12513296201",
+      "name": "Medavakkam Cooperative Society",
+      "latitude": 12.914792,
+      "longitude": 80.192243,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/13712036201",
+      "name": "சமுதாய நலக்கூடம்",
+      "latitude": 12.914863,
+      "longitude": 80.192248,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:node/13987389711",
+      "name": "Sri Vidhur Hall",
+      "latitude": 12.954725,
+      "longitude": 80.160669,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/355024500",
+      "name": "Arul Murugan Towers",
+      "latitude": 12.951697,
+      "longitude": 80.174923,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/355717461",
+      "name": "Inayath Mahal",
+      "latitude": 12.969831,
+      "longitude": 80.145685,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075104439",
+      "name": "Unnamed shelter (way/1075104439)",
+      "latitude": 13.222298,
+      "longitude": 80.193369,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075104441",
+      "name": "Unnamed shelter (way/1075104441)",
+      "latitude": 13.218255,
+      "longitude": 80.18384,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075635993",
+      "name": "Unnamed shelter (way/1075635993)",
+      "latitude": 13.202443,
+      "longitude": 80.160562,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075636009",
+      "name": "Unnamed shelter (way/1075636009)",
+      "latitude": 13.196302,
+      "longitude": 80.155856,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075636019",
+      "name": "Unnamed shelter (way/1075636019)",
+      "latitude": 13.192483,
+      "longitude": 80.152938,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075636034",
+      "name": "Unnamed shelter (way/1075636034)",
+      "latitude": 13.182633,
+      "longitude": 80.147784,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1075636058",
+      "name": "Unnamed shelter (way/1075636058)",
+      "latitude": 13.180984,
+      "longitude": 80.145592,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1508224694",
+      "name": "Amma Arangam",
+      "status": "REJECTED",
+      "reason": "Duplicate name + coordinate (~11m)"
+    },
+    {
+      "layer": "shelters",
+      "geo_id": "osm:way/1546615785",
+      "name": "Preethika Mahal",
+      "latitude": 12.953477,
+      "longitude": 80.165707,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:node/2383889416",
+      "name": "Children's playground",
+      "latitude": 12.941537,
+      "longitude": 80.141998,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/34235640",
+      "name": "Unnamed park (way/34235640)",
+      "latitude": 13.045323,
+      "longitude": 80.152482,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/45977175",
+      "name": "SBI colony childrens park",
+      "latitude": 12.946441,
+      "longitude": 80.144729,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/85933503",
+      "name": "Unnamed park (way/85933503)",
+      "latitude": 12.975939,
+      "longitude": 80.150142,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/179256274",
+      "name": "S.Kolathur Ground",
+      "latitude": 12.946059,
+      "longitude": 80.197497,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/288771626",
+      "name": "VGN Blooming Garden Park 1",
+      "latitude": 13.015292,
+      "longitude": 80.153079,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/298749057",
+      "name": "Bharathi Park",
+      "latitude": 12.919716,
+      "longitude": 80.140991,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/355002910",
+      "name": "Public Panchayat Park",
+      "latitude": 12.904996,
+      "longitude": 80.183339,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/361900993",
+      "name": "Unnamed park (way/361900993)",
+      "latitude": 13.065301,
+      "longitude": 80.161987,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/479683342",
+      "name": "Deccan Apts Playground",
+      "latitude": 12.962698,
+      "longitude": 80.156501,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/479683343",
+      "name": "Chitra Park",
+      "latitude": 12.9631,
+      "longitude": 80.157274,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/506143875",
+      "name": "Kamarajapuram Football Ground",
+      "latitude": 12.922934,
+      "longitude": 80.154263,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/552144777",
+      "name": "Annai Anjugam Ammaiyar Park",
+      "latitude": 12.924057,
+      "longitude": 80.149079,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/556258181",
+      "name": "Sowmya Nagar Park",
+      "latitude": 12.908986,
+      "longitude": 80.192942,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/556258439",
+      "name": "Ramakrishna Nagar Park",
+      "latitude": 12.928259,
+      "longitude": 80.144054,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/558181821",
+      "name": "Thirumalai Nagar Park",
+      "latitude": 12.93563,
+      "longitude": 80.157028,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/558186264",
+      "name": "Ponniamman Kovil Park",
+      "latitude": 12.936372,
+      "longitude": 80.158924,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/584866229",
+      "name": "Ganga nagar play ground",
+      "latitude": 12.964239,
+      "longitude": 80.185688,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/664310663",
+      "name": "Cantonment Park",
+      "latitude": 12.971009,
+      "longitude": 80.148657,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/717096860",
+      "name": "Balaji Nagar Children Park",
+      "latitude": 12.958243,
+      "longitude": 80.183336,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/809970385",
+      "name": "Unnamed park (way/809970385)",
+      "latitude": 13.045801,
+      "longitude": 80.155042,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/813037814",
+      "name": "Thiruvalluvar park",
+      "latitude": 12.925076,
+      "longitude": 80.186493,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/813039219",
+      "name": "Medavakkam park",
+      "latitude": 12.917688,
+      "longitude": 80.179325,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/818993191",
+      "name": "AGS Colony Park",
+      "latitude": 12.944974,
+      "longitude": 80.157163,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/818995823",
+      "name": "V.O.C Park",
+      "latitude": 12.942507,
+      "longitude": 80.153858,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/818999842",
+      "name": "Balaji Nagar Childrens Park",
+      "latitude": 12.945524,
+      "longitude": 80.150422,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/819430327",
+      "name": "Children's park",
+      "latitude": 12.944164,
+      "longitude": 80.144238,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/819446107",
+      "name": "BBR Nagar Park",
+      "latitude": 12.943024,
+      "longitude": 80.146442,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/895994111",
+      "name": "Unnamed park (way/895994111)",
+      "latitude": 13.066098,
+      "longitude": 80.152532,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1051241338",
+      "name": "Unnamed park (way/1051241338)",
+      "latitude": 13.228648,
+      "longitude": 80.168252,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1080342531",
+      "name": "Unnamed park (way/1080342531)",
+      "latitude": 12.960741,
+      "longitude": 80.17456,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1149611704",
+      "name": "Unnamed park (way/1149611704)",
+      "latitude": 12.900949,
+      "longitude": 80.154612,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1149611705",
+      "name": "GREATER KAILASH NAGAR PARK",
+      "latitude": 12.900016,
+      "longitude": 80.152433,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1188024026",
+      "name": "Tambaram Corporation Park",
+      "latitude": 12.953271,
+      "longitude": 80.191074,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1188024386",
+      "name": "Pallavaram Park",
+      "latitude": 12.953789,
+      "longitude": 80.189673,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1188025964",
+      "name": "Chennai Corporation Park",
+      "latitude": 12.951814,
+      "longitude": 80.190714,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1188026825",
+      "name": "Chennai Corporation Park",
+      "latitude": 12.952322,
+      "longitude": 80.19187,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1338991811",
+      "name": "Kolapakkam Park",
+      "latitude": 13.012898,
+      "longitude": 80.156801,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1378947370",
+      "name": "Unnamed park (way/1378947370)",
+      "latitude": 12.918439,
+      "longitude": 80.171239,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1418928205",
+      "name": "Dr. M.S. Swaminathan Wetland Eco Park",
+      "latitude": 13.040479,
+      "longitude": 80.145798,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1485978714",
+      "name": "Yeshwanth Nagar Park",
+      "latitude": 12.900814,
+      "longitude": 80.14963,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1529537806",
+      "name": "Navins OSR park",
+      "latitude": 12.907227,
+      "longitude": 80.183194,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1533021093",
+      "name": "Malishwari Nagar Park",
+      "latitude": 12.904444,
+      "longitude": 80.146063,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1533021094",
+      "name": "Bhuvaneswari Nagar Park",
+      "latitude": 12.903209,
+      "longitude": 80.147533,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1546491825",
+      "name": "Unnamed park (way/1546491825)",
+      "latitude": 12.916159,
+      "longitude": 80.147471,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1553988173",
+      "name": "Unnamed park (way/1553988173)",
+      "latitude": 13.059386,
+      "longitude": 80.149072,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    },
+    {
+      "layer": "parks",
+      "geo_id": "osm:way/1562204814",
+      "name": "School playground",
+      "latitude": 13.127312,
+      "longitude": 80.139907,
+      "status": "QUESTIONABLE_OUTSIDE_DEFAULT_GCC",
+      "reason": "Inside CMA but outside default GCC boundary"
+    }
+  ]
+}

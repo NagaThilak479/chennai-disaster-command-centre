@@ -1,0 +1,5357 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a7b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0698,
+          13.5413
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 313,
+        "ps_code": "P1",
+        "ps_name": "ARAMBAKKAM",
+        "name": "P1 ARAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0698,
+        13.5413,
+        80.0698,
+        13.5413
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a72",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0852,
+          13.3307
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 314,
+        "ps_code": "P2",
+        "ps_name": "ARANI",
+        "name": "P2 ARANI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0852,
+        13.3307,
+        80.0852,
+        13.3307
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a6e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1342,
+          13.4159
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 315,
+        "ps_code": "P3",
+        "ps_name": "GUMMUDIPOONDI",
+        "name": "P3 GUMMUDIPOONDI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1342,
+        13.4159,
+        80.1342,
+        13.4159
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a6a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7561,
+          13.2058
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 316,
+        "ps_code": "P4",
+        "ps_name": "K.K.CHATRAM",
+        "name": "P4 K.K.CHATRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7561,
+        13.2058,
+        79.7561,
+        13.2058
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a66",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8672,
+          13.1105
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 317,
+        "ps_code": "P5",
+        "ps_name": "KADAMBATHUR",
+        "name": "P5 KADAMBATHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8672,
+        13.1105,
+        79.8672,
+        13.1105
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2829,
+          13.3586
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 318,
+        "ps_code": "P6",
+        "ps_name": "KATTUR",
+        "name": "P6 KATTUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2829,
+        13.3586,
+        80.2829,
+        13.3586
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a5f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1393,
+          13.3672
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 319,
+        "ps_code": "P7",
+        "ps_name": "KAVARAPETTAI",
+        "name": "P7 KAVARAPETTAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1393,
+        13.3672,
+        80.1393,
+        13.3672
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a5a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9027,
+          13.0844
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 320,
+        "ps_code": "P8",
+        "ps_name": "MANAVALANAGAR",
+        "name": "P8 MANAVALANAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9027,
+        13.0844,
+        79.9027,
+        13.0844
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a57",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8536,
+          13.0335
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 321,
+        "ps_code": "P9",
+        "ps_name": "MAPPEDU",
+        "name": "P9 MAPPEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8536,
+        13.0335,
+        79.8536,
+        13.0335
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a53",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2625,
+          13.2718
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 322,
+        "ps_code": "P10",
+        "ps_name": "MINJUR",
+        "name": "P10 MINJUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2625,
+        13.2718,
+        80.2625,
+        13.2718
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a4f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0018,
+          13.4432
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 323,
+        "ps_code": "P11",
+        "ps_name": "PADHIRIVEDU",
+        "name": "P11 PADHIRIVEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0018,
+        13.4432,
+        80.0018,
+        13.4432
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a4b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8541,
+          13.3064
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 325,
+        "ps_code": "P13",
+        "ps_name": "PENNALURPET",
+        "name": "P13 PENNALURPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8541,
+        13.3064,
+        79.8541,
+        13.3064
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0474,
+          13.3127
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 326,
+        "ps_code": "P14",
+        "ps_name": "PERIYAPALAYAM",
+        "name": "P14 PERIYAPALAYAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0474,
+        13.3127,
+        80.0474,
+        13.3127
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1953,
+          13.3324
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 327,
+        "ps_code": "P15",
+        "ps_name": "PONNERI",
+        "name": "P15 PONNERI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1953,
+        13.3324,
+        80.1953,
+        13.3324
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.891,
+          13.1729
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 329,
+        "ps_code": "P17",
+        "ps_name": "PULLARAMPAKKAM",
+        "name": "P17 PULLARAMPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.891,
+        13.1729,
+        79.891,
+        13.1729
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a3b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9655,
+          13.1217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 331,
+        "ps_code": "P19",
+        "ps_name": "SEVVAPET",
+        "name": "P19 SEVVAPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9655,
+        13.1217,
+        79.9655,
+        13.1217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1621,
+          13.243
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 332,
+        "ps_code": "P21",
+        "ps_name": "SOLAVARAM",
+        "name": "P21 SOLAVARAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1621,
+        13.243,
+        80.1621,
+        13.243
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.112,
+          13.4116
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 333,
+        "ps_code": "P20",
+        "ps_name": "SIPCOT",
+        "name": "P20 SIPCOT",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.112,
+        13.4116,
+        80.112,
+        13.4116
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a2e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2469,
+          13.4009
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 334,
+        "ps_code": "P22",
+        "ps_name": "THIRUPALAIVANAM",
+        "name": "P22 THIRUPALAIVANAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2469,
+        13.4009,
+        80.2469,
+        13.4009
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a2a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7793,
+          13.1306
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 335,
+        "ps_code": "P24",
+        "ps_name": "THIRUVALANGADU",
+        "name": "P24 THIRUVALANGADU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7793,
+        13.1306,
+        79.7793,
+        13.1306
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8965,
+          13.1444
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 336,
+        "ps_code": "P25",
+        "ps_name": "THIRUVALLUR TALUK",
+        "name": "P25 THIRUVALLUR TALUK",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8965,
+        13.1444,
+        79.8965,
+        13.1444
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9056,
+          13.1447
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 337,
+        "ps_code": "P26",
+        "ps_name": "THIRUVALLUR TOWN",
+        "name": "P26 THIRUVALLUR TOWN",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9056,
+        13.1447,
+        79.9056,
+        13.1447
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a1a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8958,
+          13.3351
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 339,
+        "ps_code": "P27",
+        "ps_name": "UTHUKOTTAI",
+        "name": "P27 UTHUKOTTAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8958,
+        13.3351,
+        79.8958,
+        13.3351
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0365,
+          13.068
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 340,
+        "ps_code": "P28",
+        "ps_name": "VELLAVEDU",
+        "name": "P28 VELLAVEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0365,
+        13.068,
+        80.0365,
+        13.068
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0143,
+          13.2516
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 341,
+        "ps_code": "P29",
+        "ps_name": "VENGAL",
+        "name": "P29 VENGAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0143,
+        13.2516,
+        80.0143,
+        13.2516
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0357,
+          12.9458
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 692,
+        "ps_code": "P30",
+        "ps_name": "SOMANGALAM",
+        "name": "P30 SOMANGALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0357,
+        12.9458,
+        80.0357,
+        12.9458
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a0d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9775,
+          12.7012
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 693,
+        "ps_code": "P3",
+        "ps_name": "CHENGALPATTU TALUK",
+        "name": "P3 CHENGALPATTU TALUK",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9775,
+        12.7012,
+        79.9775,
+        12.7012
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a09",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9474,
+          12.8381
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 697,
+        "ps_code": "P21",
+        "ps_name": "ORAGADAM",
+        "name": "P21 ORAGADAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9474,
+        12.8381,
+        79.9474,
+        12.8381
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a05",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0686,
+          12.6098
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 698,
+        "ps_code": "P34",
+        "ps_name": "THIRUKALUKUNDRAM",
+        "name": "P34 THIRUKALUKUNDRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0686,
+        12.6098,
+        80.0686,
+        12.6098
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6a02",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9773,
+          12.6966
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 703,
+        "ps_code": "P4",
+        "ps_name": "CHENGALPATTU TOWN",
+        "name": "P4 CHENGALPATTU TOWN",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9773,
+        12.6966,
+        79.9773,
+        12.6966
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69fe",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9035,
+          12.7677
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 704,
+        "ps_code": "P25",
+        "ps_name": "PALUR",
+        "name": "P25 PALUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9035,
+        12.7677,
+        79.9035,
+        12.7677
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69fa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9254,
+          12.6159
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 705,
+        "ps_code": "P24",
+        "ps_name": "PADALAM",
+        "name": "P24 PADALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9254,
+        12.6159,
+        79.9254,
+        12.6159
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8619,
+          12.6706
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 706,
+        "ps_code": "P28",
+        "ps_name": "SALAVAKKAM",
+        "name": "P28 SALAVAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8619,
+        12.6706,
+        79.8619,
+        12.6706
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69f3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0685,
+          12.8916
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 708,
+        "ps_code": "P23",
+        "ps_name": "OTTERI",
+        "name": "P23 OTTERI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0685,
+        12.8916,
+        80.0685,
+        12.8916
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69f0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0606,
+          12.8441
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 709,
+        "ps_code": "P8",
+        "ps_name": "GUDUVANCHERI",
+        "name": "P8 GUDUVANCHERI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0606,
+        12.8441,
+        80.0606,
+        12.8441
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69ec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.031,
+          12.7895
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 710,
+        "ps_code": "P19",
+        "ps_name": "MARAIMALAI NAGAR",
+        "name": "P19 MARAIMALAI NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.031,
+        12.7895,
+        80.031,
+        12.7895
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69e8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0397,
+          12.9163
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 711,
+        "ps_code": "P18",
+        "ps_name": "MANIMANGALAM",
+        "name": "P18 MANIMANGALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0397,
+        12.9163,
+        80.0397,
+        12.9163
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69e4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7371,
+          12.823
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 713,
+        "ps_code": "P10",
+        "ps_name": "KANCHI TALUK",
+        "name": "P10 KANCHI TALUK",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7371,
+        12.823,
+        79.7371,
+        12.823
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69e0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1439,
+          12.7715
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 714,
+        "ps_code": "P11",
+        "ps_name": "KAYAR",
+        "name": "P11 KAYAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1439,
+        12.7715,
+        80.1439,
+        12.7715
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69dd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2199,
+          12.7856
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 715,
+        "ps_code": "P12",
+        "ps_name": "KELAMBAKKAM",
+        "name": "P12 KELAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2199,
+        12.7856,
+        80.2199,
+        12.7856
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69d9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7548,
+          12.7188
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 716,
+        "ps_code": "P15",
+        "ps_name": "MAGARAL",
+        "name": "P15 MAGARAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7548,
+        12.7188,
+        79.7548,
+        12.7188
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69d5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1947,
+          12.6217
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 717,
+        "ps_code": "P16",
+        "ps_name": "MAMALLAPURAM",
+        "name": "P16 MAMALLAPURAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1947,
+        12.6217,
+        80.1947,
+        12.6217
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69d1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1183,
+          12.657
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 718,
+        "ps_code": "P17",
+        "ps_name": "MANAMPATHY",
+        "name": "P17 MANAMPATHY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1183,
+        12.657,
+        80.1183,
+        12.657
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69cd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9493,
+          12.9636
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 722,
+        "ps_code": "P31",
+        "ps_name": "SRIPERUMBUDUR",
+        "name": "P31 SRIPERUMBUDUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9493,
+        12.9636,
+        79.9493,
+        12.9636
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69c9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1889,
+          12.7237
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 723,
+        "ps_code": "P35",
+        "ps_name": "THIRUPORUR",
+        "name": "P35 THIRUPORUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1889,
+        12.7237,
+        80.1889,
+        12.7237
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69c5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7538,
+          12.6163
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 724,
+        "ps_code": "P36",
+        "ps_name": "UTHIRAMERUR",
+        "name": "P36 UTHIRAMERUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7538,
+        12.6163,
+        79.7538,
+        12.6163
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69c1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8907,
+          12.9302
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 726,
+        "ps_code": "P32",
+        "ps_name": "SUNGUVARCHATRAM",
+        "name": "P32 SUNGUVARCHATRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8907,
+        12.9302,
+        79.8907,
+        12.9302
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69be",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8185,
+          12.7931
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 727,
+        "ps_code": "P38",
+        "ps_name": "WALAJABAD",
+        "name": "P38 WALAJABAD",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8185,
+        12.7931,
+        79.8185,
+        12.7931
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69bc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2271,
+          12.8469
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 728,
+        "ps_code": "P33",
+        "ps_name": "THALAMBUR",
+        "name": "P33 THALAMBUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2271,
+        12.8469,
+        80.2271,
+        12.8469
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69b8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1333,
+          13.0414
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1,
+        "ps_code": null,
+        "ps_name": "T15 SRMC",
+        "name": "T15 SRMC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1333,
+        13.0414,
+        80.1333,
+        13.0414
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69b4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1028,
+          13.1173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 2,
+        "ps_code": null,
+        "ps_name": "T6 AVADI",
+        "name": "T6 AVADI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1028,
+        13.1173,
+        80.1028,
+        13.1173
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69b1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1074,
+          13.1291
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 3,
+        "ps_code": null,
+        "ps_name": "T7 TANK FACTORY",
+        "name": "T7 TANK FACTORY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1074,
+        13.1291,
+        80.1074,
+        13.1291
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69ad",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1372,
+          13.1157
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 4,
+        "ps_code": null,
+        "ps_name": "T10 THIRUMULLAIVOYAL",
+        "name": "T10 THIRUMULLAIVOYAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1372,
+        13.1157,
+        80.1372,
+        13.1157
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69aa",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1885,
+          13.1005
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 5,
+        "ps_code": null,
+        "ps_name": "T 11 THIRUNINDRAVUR",
+        "name": "T 11 THIRUNINDRAVUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1885,
+        13.1005,
+        80.1885,
+        13.1005
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69a7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0627,
+          13.1221
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 6,
+        "ps_code": null,
+        "ps_name": "T 9 PATTABIRAM",
+        "name": "T 9 PATTABIRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0627,
+        13.1221,
+        80.0627,
+        13.1221
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69a3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2561,
+          13.0332
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 7,
+        "ps_code": null,
+        "ps_name": "E4. ABIRAMAPURAM",
+        "name": "E4. ABIRAMAPURAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2561,
+        13.0332,
+        80.2561,
+        13.0332
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-69a0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2028,
+          13.1601
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1230,
+        "ps_code": null,
+        "ps_name": "M3 PUZHAL",
+        "name": "M3 PUZHAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2028,
+        13.1601,
+        80.2028,
+        13.1601
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-699c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751,
+          13.0236
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 8,
+        "ps_code": null,
+        "ps_name": "E5. FORESHORE ESTATE",
+        "name": "E5. FORESHORE ESTATE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2751,
+        13.0236,
+        80.2751,
+        13.0236
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6999",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2775,
+          13.0523
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 9,
+        "ps_code": null,
+        "ps_name": "D3 ICE HOUSE",
+        "name": "D3 ICE HOUSE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2775,
+        13.0523,
+        80.2775,
+        13.0523
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6995",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2412,
+          13.0174
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 10,
+        "ps_code": null,
+        "ps_name": "J4 KOTTURPURAM",
+        "name": "J4 KOTTURPURAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2412,
+        13.0174,
+        80.2412,
+        13.0174
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6990",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2699,
+          13.0358
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 11,
+        "ps_code": null,
+        "ps_name": "E1. MYLAPORE",
+        "name": "E1. MYLAPORE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2699,
+        13.0358,
+        80.2699,
+        13.0358
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-698c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2789,
+          13.0404
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 12,
+        "ps_code": null,
+        "ps_name": "D5. MARINA",
+        "name": "D5. MARINA",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2789,
+        13.0404,
+        80.2789,
+        13.0404
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6989",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2637,
+          13.0521
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 13,
+        "ps_code": null,
+        "ps_name": "E2 ROYAPETTAH",
+        "name": "E2 ROYAPETTAH",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2637,
+        13.0521,
+        80.2637,
+        13.0521
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6985",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1853,
+          13.1918
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 14,
+        "ps_code": null,
+        "ps_name": "M4 Redhills",
+        "name": "M4 Redhills",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1853,
+        13.1918,
+        80.1853,
+        13.1918
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6981",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2883,
+          13.0857
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 15,
+        "ps_code": null,
+        "ps_name": "B 4",
+        "name": "B 4",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2883,
+        13.0857,
+        80.2883,
+        13.0857
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-697c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2656,
+          13.056
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 16,
+        "ps_code": null,
+        "ps_name": "E6",
+        "name": "E6",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2656,
+        13.056,
+        80.2656,
+        13.056
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6978",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0326,
+          13.1248
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 17,
+        "ps_code": null,
+        "ps_name": "T 11",
+        "name": "T 11",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0326,
+        13.1248,
+        80.0326,
+        13.1248
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6974",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2788,
+          13.082
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 18,
+        "ps_code": null,
+        "ps_name": "C3",
+        "name": "C3",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2788,
+        13.082,
+        80.2788,
+        13.082
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6970",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1559,
+          13.0344
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 19,
+        "ps_code": null,
+        "ps_name": "T15 SRMC",
+        "name": "T15 SRMC",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1559,
+        13.0344,
+        80.1559,
+        13.0344
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-696c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2852,
+          13.079
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1265,
+        "ps_code": null,
+        "ps_name": "B3. FORT",
+        "name": "B3. FORT",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2852,
+        13.079,
+        80.2852,
+        13.079
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6968",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2558,
+          12.9977
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1200,
+        "ps_code": null,
+        "ps_name": "J2.ADYAR",
+        "name": "J2.ADYAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2558,
+        12.9977,
+        80.2558,
+        12.9977
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6964",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2659,
+          13.0006
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1201,
+        "ps_code": null,
+        "ps_name": "J5. SASTRI NAGAR",
+        "name": "J5. SASTRI NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2659,
+        13.0006,
+        80.2659,
+        13.0006
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-695e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2261,
+          13.0224
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1202,
+        "ps_code": null,
+        "ps_name": "J1. SAIDAPET",
+        "name": "J1. SAIDAPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2261,
+        13.0224,
+        80.2261,
+        13.0224
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6959",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2108,
+          13.0093
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1203,
+        "ps_code": null,
+        "ps_name": "J3. GUINDY",
+        "name": "J3. GUINDY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2108,
+        13.0093,
+        80.2108,
+        13.0093
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6955",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2209,
+          12.981
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1204,
+        "ps_code": null,
+        "ps_name": "J7. VELACHERY",
+        "name": "J7. VELACHERY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2209,
+        12.981,
+        80.2209,
+        12.981
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6951",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2301,
+          12.8585
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1205,
+        "ps_code": null,
+        "ps_name": "J10 CHEMMANCHERY",
+        "name": "J10 CHEMMANCHERY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2301,
+        12.8585,
+        80.2301,
+        12.8585
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-694d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2384,
+          12.9278
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1206,
+        "ps_code": null,
+        "ps_name": "J11 KANNAGI NAGAR",
+        "name": "J11 KANNAGI NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2384,
+        12.9278,
+        80.2384,
+        12.9278
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6949",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.261,
+          12.9845
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1207,
+        "ps_code": null,
+        "ps_name": "J6. THIRUVANMIYUR",
+        "name": "J6. THIRUVANMIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.261,
+        12.9845,
+        80.261,
+        12.9845
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6945",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2541,
+          12.9475
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1208,
+        "ps_code": null,
+        "ps_name": "J 8 NEELANGARAI",
+        "name": "J 8 NEELANGARAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2541,
+        12.9475,
+        80.2541,
+        12.9475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6941",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2403,
+          12.9474
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1209,
+        "ps_code": null,
+        "ps_name": "J9 THURAIPAKKAM",
+        "name": "J9 THURAIPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2403,
+        12.9474,
+        80.2403,
+        12.9474
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-693d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2166,
+          13.0283
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1210,
+        "ps_code": null,
+        "ps_name": "R6 KUMARAN NAGAR",
+        "name": "R6 KUMARAN NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2166,
+        13.0283,
+        80.2166,
+        13.0283
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6939",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2429,
+          12.9946
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1211,
+        "ps_code": null,
+        "ps_name": "J13 KANATHUR",
+        "name": "J13 KANATHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2429,
+        12.9946,
+        80.2429,
+        12.9946
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6935",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2414,
+          12.8511
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1212,
+        "ps_code": null,
+        "ps_name": "J12 TARAMANI",
+        "name": "J12 TARAMANI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2414,
+        12.8511,
+        80.2414,
+        12.8511
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6931",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2,
+          12.9992
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1213,
+        "ps_code": null,
+        "ps_name": "S1 ST. THOMAS MOUNT",
+        "name": "S1 ST. THOMAS MOUNT",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2,
+        12.9992,
+        80.2,
+        12.9992
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-692c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1894,
+          13.0161
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1214,
+        "ps_code": null,
+        "ps_name": "S4 NANDAMPAKKAM",
+        "name": "S4 NANDAMPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1894,
+        13.0161,
+        80.1894,
+        13.0161
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6928",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1917,
+          12.9817
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1215,
+        "ps_code": null,
+        "ps_name": "S9 PALAVANTHANGAL",
+        "name": "S9 PALAVANTHANGAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1917,
+        12.9817,
+        80.1917,
+        12.9817
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6923",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1636,
+          12.9808
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1216,
+        "ps_code": null,
+        "ps_name": "S2 AIRPORT",
+        "name": "S2 AIRPORT",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1636,
+        12.9808,
+        80.1636,
+        12.9808
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-691e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1353,
+          12.923
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1217,
+        "ps_code": null,
+        "ps_name": "S 15 SELAIYUR",
+        "name": "S 15 SELAIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1353,
+        12.923,
+        80.1353,
+        12.923
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-691a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1145,
+          12.9255
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1218,
+        "ps_code": null,
+        "ps_name": "S11 TAMBARAM",
+        "name": "S11 TAMBARAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1145,
+        12.9255,
+        80.1145,
+        12.9255
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6916",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1413,
+          12.9532
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1219,
+        "ps_code": null,
+        "ps_name": "S13 CHROMPET",
+        "name": "S13 CHROMPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1413,
+        12.9532,
+        80.1413,
+        12.9532
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6912",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0977,
+          12.9055
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1220,
+        "ps_code": null,
+        "ps_name": "S14 PEERKANKARANAI",
+        "name": "S14 PEERKANKARANAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0977,
+        12.9055,
+        80.0977,
+        12.9055
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-690d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2062,
+          12.9653
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1221,
+        "ps_code": null,
+        "ps_name": "S7 MADIPAKKAM",
+        "name": "S7 MADIPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2062,
+        12.9653,
+        80.2062,
+        12.9653
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6908",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2019,
+          12.9894
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1222,
+        "ps_code": null,
+        "ps_name": "S 8 ADAMBAKKAM",
+        "name": "S 8 ADAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2019,
+        12.9894,
+        80.2019,
+        12.9894
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6904",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1949,
+          12.9173
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1223,
+        "ps_code": null,
+        "ps_name": "S 10 PALLIKARANAI",
+        "name": "S 10 PALLIKARANAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1949,
+        12.9173,
+        80.1949,
+        12.9173
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6900",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1749,
+          12.9864
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1224,
+        "ps_code": null,
+        "ps_name": "S3 MEENAMBAKKAM",
+        "name": "S3 MEENAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1749,
+        12.9864,
+        80.1749,
+        12.9864
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68fc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1378,
+          12.9373
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1225,
+        "ps_code": null,
+        "ps_name": "S12 CHITLAPAKKAM",
+        "name": "S12 CHITLAPAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1378,
+        12.9373,
+        80.1378,
+        12.9373
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68f8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1491,
+          12.9678
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1226,
+        "ps_code": null,
+        "ps_name": "S5 PALLAVARAM",
+        "name": "S5 PALLAVARAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1491,
+        12.9678,
+        80.1491,
+        12.9678
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68f3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.125,
+          12.9682
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1227,
+        "ps_code": null,
+        "ps_name": "S6 SANKAR NAGAR",
+        "name": "S6 SANKAR NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.125,
+        12.9682,
+        80.125,
+        12.9682
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2379,
+          13.1313
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1228,
+        "ps_code": null,
+        "ps_name": "M1 MADHAVARAM",
+        "name": "M1 MADHAVARAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2379,
+        13.1313,
+        80.2379,
+        13.1313
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68eb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2413,
+          13.155
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1229,
+        "ps_code": null,
+        "ps_name": "M2 MILK COLONY",
+        "name": "M2 MILK COLONY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2413,
+        13.155,
+        80.2413,
+        13.155
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3163,
+          13.209
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1231,
+        "ps_code": null,
+        "ps_name": "M5 ENNORE",
+        "name": "M5 ENNORE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.3163,
+        13.209,
+        80.3163,
+        13.209
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68e2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.263,
+          13.1635
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1232,
+        "ps_code": null,
+        "ps_name": "M6 MANALI",
+        "name": "M6 MANALI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.263,
+        13.1635,
+        80.263,
+        13.1635
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68de",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2761,
+          13.2065
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1233,
+        "ps_code": null,
+        "ps_name": "M7 MANALI NEW TOWN",
+        "name": "M7 MANALI NEW TOWN",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2761,
+        13.2065,
+        80.2761,
+        13.2065
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68da",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2876,
+          13.1409
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1234,
+        "ps_code": null,
+        "ps_name": "M8 SATHANGADU",
+        "name": "M8 SATHANGADU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2876,
+        13.1409,
+        80.2876,
+        13.1409
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68d6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2295,
+          13.035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1235,
+        "ps_code": null,
+        "ps_name": "R1. MAMBALAM",
+        "name": "R1. MAMBALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2295,
+        13.035,
+        80.2295,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68d2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2118,
+          13.0498
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1236,
+        "ps_code": null,
+        "ps_name": "R8 VADAPALANI",
+        "name": "R8 VADAPALANI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2118,
+        13.0498,
+        80.2118,
+        13.0498
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68ce",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1993,
+          13.0497
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1237,
+        "ps_code": null,
+        "ps_name": "R5 VIRUGAMBAKKAM",
+        "name": "R5 VIRUGAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1993,
+        13.0497,
+        80.1993,
+        13.0497
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68ca",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2172,
+          13.044
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1238,
+        "ps_code": null,
+        "ps_name": "R3. ASHOK NAGAR",
+        "name": "R3. ASHOK NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2172,
+        13.044,
+        80.2172,
+        13.044
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68c6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1986,
+          13.0436
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1239,
+        "ps_code": null,
+        "ps_name": "R7 K.K. NAGAR",
+        "name": "R7 K.K. NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1986,
+        13.0436,
+        80.1986,
+        13.0436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68be",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2017,
+          13.0311
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1240,
+        "ps_code": null,
+        "ps_name": "R10 MGR NAGAR",
+        "name": "R10 MGR NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2017,
+        13.0311,
+        80.2017,
+        13.0311
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68ba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2494,
+          13.0488
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1241,
+        "ps_code": null,
+        "ps_name": "E3 TEYNAMPET",
+        "name": "E3 TEYNAMPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2494,
+        13.0488,
+        80.2494,
+        13.0488
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68b7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2341,
+          13.0413
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1242,
+        "ps_code": null,
+        "ps_name": "R4 SOUNDARAPANDIYANAR ANGADI (PONDI BAZAAR)",
+        "name": "R4 SOUNDARAPANDIYANAR ANGADI (PONDI BAZAAR)",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2341,
+        13.0413,
+        80.2341,
+        13.0413
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68b3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1807,
+          13.0374
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1243,
+        "ps_code": null,
+        "ps_name": "R9 VALASARAVAKKAM",
+        "name": "R9 VALASARAVAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1807,
+        13.0374,
+        80.1807,
+        13.0374
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68af",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2174,
+          13.0482
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1244,
+        "ps_code": null,
+        "ps_name": "R2 KODAMBAKKAM",
+        "name": "R2 KODAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2174,
+        13.0482,
+        80.2174,
+        13.0482
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68a9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1788,
+          13.0319
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1245,
+        "ps_code": null,
+        "ps_name": "R11 ROYALA NAGAR",
+        "name": "R11 ROYALA NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1788,
+        13.0319,
+        80.1788,
+        13.0319
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-68a5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2297,
+          13.035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1246,
+        "ps_code": null,
+        "ps_name": "W 25 T.NAGAR AW.P.S",
+        "name": "W 25 T.NAGAR AW.P.S",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2297,
+        13.035,
+        80.2297,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-689f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2808,
+          13.1086
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1247,
+        "ps_code": null,
+        "ps_name": "H 1. WASHERMENPET",
+        "name": "H 1. WASHERMENPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2808,
+        13.1086,
+        80.2808,
+        13.1086
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-689a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2874,
+          13.1233
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1248,
+        "ps_code": null,
+        "ps_name": "H 3. TONDIARPET",
+        "name": "H 3. TONDIARPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2874,
+        13.1233,
+        80.2874,
+        13.1233
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6897",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2771,
+          13.1244
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1249,
+        "ps_code": null,
+        "ps_name": "H6 R.K. NAGAR",
+        "name": "H6 R.K. NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2771,
+        13.1244,
+        80.2771,
+        13.1244
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6892",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3008,
+          13.1541
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1250,
+        "ps_code": null,
+        "ps_name": "H8. THIRUVOTTIYUR",
+        "name": "H8. THIRUVOTTIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.3008,
+        13.1541,
+        80.3008,
+        13.1541
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-688d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2938,
+          13.1119
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1251,
+        "ps_code": null,
+        "ps_name": "N1. ROYAPURAM",
+        "name": "N1. ROYAPURAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2938,
+        13.1119,
+        80.2938,
+        13.1119
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6889",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2949,
+          13.12
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1252,
+        "ps_code": null,
+        "ps_name": "N2. KASIMEDU",
+        "name": "N2. KASIMEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2949,
+        13.12,
+        80.2949,
+        13.12
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6884",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.28,
+          13.1176
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1253,
+        "ps_code": null,
+        "ps_name": "H 4. KORUKKUPET",
+        "name": "H 4. KORUKKUPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.28,
+        13.1176,
+        80.28,
+        13.1176
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6880",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.289,
+          13.1393
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1254,
+        "ps_code": null,
+        "ps_name": "H5. NEW WASHERMENPET",
+        "name": "H5. NEW WASHERMENPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.289,
+        13.1393,
+        80.289,
+        13.1393
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-687c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2971,
+          13.1346
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1255,
+        "ps_code": null,
+        "ps_name": "N4. FISHING HARBOUR",
+        "name": "N4. FISHING HARBOUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2971,
+        13.1346,
+        80.2971,
+        13.1346
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6874",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2817,
+          13.0884
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1256,
+        "ps_code": null,
+        "ps_name": "C1. FLOWER BAZAAR",
+        "name": "C1. FLOWER BAZAAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2817,
+        13.0884,
+        80.2817,
+        13.0884
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6870",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2751,
+          13.0927
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1257,
+        "ps_code": null,
+        "ps_name": "C2. ELEPHANT GATE",
+        "name": "C2. ELEPHANT GATE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2751,
+        13.0927,
+        80.2751,
+        13.0927
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-686b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2817,
+          13.0989
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1258,
+        "ps_code": null,
+        "ps_name": "C3. SEVEN WELLS",
+        "name": "C3. SEVEN WELLS",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2817,
+        13.0989,
+        80.2817,
+        13.0989
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6867",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2869,
+          13.0998
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1259,
+        "ps_code": null,
+        "ps_name": "N3. MUTHIALPET",
+        "name": "N3. MUTHIALPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2869,
+        13.0998,
+        80.2869,
+        13.0998
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6863",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.27,
+          13.0839
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1260,
+        "ps_code": null,
+        "ps_name": "C4 GOVT.HOSPITAL",
+        "name": "C4 GOVT.HOSPITAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.27,
+        13.0839,
+        80.27,
+        13.0839
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-685c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2905,
+          13.0899
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1261,
+        "ps_code": null,
+        "ps_name": "B1. NORTH BEACH",
+        "name": "B1. NORTH BEACH",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2905,
+        13.0899,
+        80.2905,
+        13.0899
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6858",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2817,
+          13.0884
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1262,
+        "ps_code": null,
+        "ps_name": "B 6 PORT MARINE",
+        "name": "B 6 PORT MARINE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2817,
+        13.0884,
+        80.2817,
+        13.0884
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6853",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2851,
+          13.0868
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1263,
+        "ps_code": null,
+        "ps_name": "B2 ESPLANADE",
+        "name": "B2 ESPLANADE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2851,
+        13.0868,
+        80.2851,
+        13.0868
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-684e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2941,
+          13.0993
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1264,
+        "ps_code": null,
+        "ps_name": "B5. HARBOUR",
+        "name": "B5. HARBOUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2941,
+        13.0993,
+        80.2941,
+        13.0993
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-684a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2723,
+          13.0749
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1299,
+        "ps_code": null,
+        "ps_name": "F1. CHINTADARIPET",
+        "name": "F1. CHINTADARIPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2723,
+        13.0749,
+        80.2723,
+        13.0749
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6845",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2277,
+          13.0623
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1300,
+        "ps_code": null,
+        "ps_name": "R5 CHOOLAIMEDU",
+        "name": "R5 CHOOLAIMEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2277,
+        13.0623,
+        80.2277,
+        13.0623
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6841",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2568,
+          13.0749
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1301,
+        "ps_code": null,
+        "ps_name": "F2. EGMORE",
+        "name": "F2. EGMORE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2568,
+        13.0749,
+        80.2568,
+        13.0749
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-683c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2428,
+          13.0597
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1302,
+        "ps_code": null,
+        "ps_name": "F3 NUNGAMBAKKAM",
+        "name": "F3 NUNGAMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2428,
+        13.0597,
+        80.2428,
+        13.0597
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6836",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706,
+          13.0591
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1303,
+        "ps_code": null,
+        "ps_name": "D4. ZAM BAZAAR",
+        "name": "D4. ZAM BAZAAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2706,
+        13.0591,
+        80.2706,
+        13.0591
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6832",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2622,
+          13.0611
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1304,
+        "ps_code": null,
+        "ps_name": "D2. ANNASALAI",
+        "name": "D2. ANNASALAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2622,
+        13.0611,
+        80.2622,
+        13.0611
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-682d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2796,
+          13.0609
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1305,
+        "ps_code": null,
+        "ps_name": "D8. K.G. HOSPITAL",
+        "name": "D8. K.G. HOSPITAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2796,
+        13.0609,
+        80.2796,
+        13.0609
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6829",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2548,
+          13.0599
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1306,
+        "ps_code": null,
+        "ps_name": "F4 THOUSAND LIGHTS",
+        "name": "F4 THOUSAND LIGHTS",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2548,
+        13.0599,
+        80.2548,
+        13.0599
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6825",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0519,
+          13.1516
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1307,
+        "ps_code": null,
+        "ps_name": "T 8 MUTHAPUDUPET",
+        "name": "T 8 MUTHAPUDUPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0519,
+        13.1516,
+        80.0519,
+        13.1516
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6820",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0924,
+          12.9974
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1308,
+        "ps_code": null,
+        "ps_name": "T13 KUNRATHUR",
+        "name": "T13 KUNRATHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0924,
+        12.9974,
+        80.0924,
+        12.9974
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-681c",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1093,
+          13.0332
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1309,
+        "ps_code": null,
+        "ps_name": "T14 MANGADU",
+        "name": "T14 MANGADU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1093,
+        13.0332,
+        80.1093,
+        13.0332
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6818",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0909,
+          13.05
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1310,
+        "ps_code": null,
+        "ps_name": "T12 POONAMALLEE",
+        "name": "T12 POONAMALLEE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0909,
+        13.05,
+        80.0909,
+        13.05
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6811",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0776,
+          13.0466
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1311,
+        "ps_code": null,
+        "ps_name": "T16 NASARATPET",
+        "name": "T16 NASARATPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0776,
+        13.0466,
+        80.0776,
+        13.0466
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-680d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1526,
+          13.1073
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1312,
+        "ps_code": null,
+        "ps_name": "T1 AMBATTUR",
+        "name": "T1 AMBATTUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1526,
+        13.1073,
+        80.1526,
+        13.1073
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6808",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1638,
+          13.0955
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1313,
+        "ps_code": null,
+        "ps_name": "T2 AMBATTUR ESTATE",
+        "name": "T2 AMBATTUR ESTATE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1638,
+        13.0955,
+        80.1638,
+        13.0955
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6805",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1867,
+          13.1074
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1314,
+        "ps_code": null,
+        "ps_name": "T3 KORATTUR",
+        "name": "T3 KORATTUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1867,
+        13.1074,
+        80.1867,
+        13.1074
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6801",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1252,
+          13.0738
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1315,
+        "ps_code": null,
+        "ps_name": "T5 THIRUVERKADU",
+        "name": "T5 THIRUVERKADU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1252,
+        13.0738,
+        80.1252,
+        13.0738
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67fc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2263,
+          13.1114
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1266,
+        "ps_code": null,
+        "ps_name": "K5.PERAVALLUR",
+        "name": "K5.PERAVALLUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2263,
+        13.1114,
+        80.2263,
+        13.1114
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2401,
+          13.1109
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1267,
+        "ps_code": null,
+        "ps_name": "K1.SEMBIUM",
+        "name": "K1.SEMBIUM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2401,
+        13.1109,
+        80.2401,
+        13.1109
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67f1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2362,
+          13.1224
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1268,
+        "ps_code": null,
+        "ps_name": "K9.THIRU .VI.KA. NAGAR",
+        "name": "K9.THIRU .VI.KA. NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2362,
+        13.1224,
+        80.2362,
+        13.1224
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67ec",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2599,
+          13.1
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1269,
+        "ps_code": null,
+        "ps_name": "P1. PULIANTHOPE",
+        "name": "P1. PULIANTHOPE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2599,
+        13.1,
+        80.2599,
+        13.1
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2515,
+          13.1003
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1270,
+        "ps_code": null,
+        "ps_name": "P2. OTTERI",
+        "name": "P2. OTTERI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2515,
+        13.1003,
+        80.2515,
+        13.1003
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67e1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2658,
+          13.1199
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1271,
+        "ps_code": null,
+        "ps_name": "P3 VYASARPADI",
+        "name": "P3 VYASARPADI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2658,
+        13.1199,
+        80.2658,
+        13.1199
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67dd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2662,
+          13.0951
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1272,
+        "ps_code": null,
+        "ps_name": "P4. BASIN BRIDGE",
+        "name": "P4. BASIN BRIDGE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2662,
+        13.0951,
+        80.2662,
+        13.0951
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67d8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2613,
+          13.1232
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1273,
+        "ps_code": null,
+        "ps_name": "P5 MKB NAGAR",
+        "name": "P5 MKB NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2613,
+        13.1232,
+        80.2613,
+        13.1232
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67d4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.257,
+          13.1315
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1274,
+        "ps_code": null,
+        "ps_name": "P6. KODUNGAIYUR",
+        "name": "P6. KODUNGAIYUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.257,
+        13.1315,
+        80.257,
+        13.1315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67d0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2605,
+          13.1002
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1275,
+        "ps_code": null,
+        "ps_name": "W16 PULIANTHOPE AW.P.S",
+        "name": "W16 PULIANTHOPE AW.P.S",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2605,
+        13.1002,
+        80.2605,
+        13.1002
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67cd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2179,
+          13.0927
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1276,
+        "ps_code": null,
+        "ps_name": "K4. ANNA NAGAR",
+        "name": "K4. ANNA NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2179,
+        13.0927,
+        80.2179,
+        13.0927
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67c9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2138,
+          13.0684
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1277,
+        "ps_code": null,
+        "ps_name": "K8. ARUMBAKKAM",
+        "name": "K8. ARUMBAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2138,
+        13.0684,
+        80.2138,
+        13.0684
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67c6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2003,
+          13.0827
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1278,
+        "ps_code": null,
+        "ps_name": "V5. THIRUMANGALAM",
+        "name": "V5. THIRUMANGALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2003,
+        13.0827,
+        80.2003,
+        13.0827
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67c2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2053,
+          13.1222
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1279,
+        "ps_code": null,
+        "ps_name": "V4. RAJAMANGALAM",
+        "name": "V4. RAJAMANGALAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2053,
+        13.1222,
+        80.2053,
+        13.1222
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67bd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2137,
+          13.1102
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1280,
+        "ps_code": null,
+        "ps_name": "V6. KOLATHUR",
+        "name": "V6. KOLATHUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2137,
+        13.1102,
+        80.2137,
+        13.1102
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67ba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.218,
+          13.0813
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1281,
+        "ps_code": null,
+        "ps_name": "K3. AMINJIKARAI",
+        "name": "K3. AMINJIKARAI",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.218,
+        13.0813,
+        80.218,
+        13.0813
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67b7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2003,
+          13.0697
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1282,
+        "ps_code": null,
+        "ps_name": "K10. KOYAMBEDU",
+        "name": "K10. KOYAMBEDU",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2003,
+        13.0697,
+        80.2003,
+        13.0697
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67b4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1765,
+          13.0673
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1283,
+        "ps_code": null,
+        "ps_name": "T4 MADURAVOYAL",
+        "name": "T4 MADURAVOYAL",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1765,
+        13.0673,
+        80.1765,
+        13.0673
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67af",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2063,
+          13.1037
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1284,
+        "ps_code": null,
+        "ps_name": "V1. VILLIVAKKAM",
+        "name": "V1. VILLIVAKKAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2063,
+        13.1037,
+        80.2063,
+        13.1037
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67ab",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1874,
+          13.0852
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1285,
+        "ps_code": null,
+        "ps_name": "V3. J.J. NAGAR",
+        "name": "V3. J.J. NAGAR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1874,
+        13.0852,
+        80.1874,
+        13.0852
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67a8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1706,
+          13.0825
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1286,
+        "ps_code": null,
+        "ps_name": "V7 NOLAMBUR",
+        "name": "V7 NOLAMBUR",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1706,
+        13.0825,
+        80.1706,
+        13.0825
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-67a5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1992,
+          13.0705
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1287,
+        "ps_code": null,
+        "ps_name": "K11 CMBT",
+        "name": "K11 CMBT",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1992,
+        13.0705,
+        80.1992,
+        13.0705
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6722",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2147,
+          13.1005
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1288,
+        "ps_code": null,
+        "ps_name": "K7 ICF",
+        "name": "K7 ICF",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2147,
+        13.1005,
+        80.2147,
+        13.1005
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-671d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.249,
+          13.0783
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1289,
+        "ps_code": null,
+        "ps_name": "G3 KILPAUK",
+        "name": "G3 KILPAUK",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.249,
+        13.0783,
+        80.249,
+        13.0783
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6719",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2303,
+          13.0811
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1290,
+        "ps_code": null,
+        "ps_name": "K 6 TP CHATHIRAM",
+        "name": "K 6 TP CHATHIRAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2303,
+        13.0811,
+        80.2303,
+        13.0811
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6715",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.261,
+          13.0862
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1291,
+        "ps_code": null,
+        "ps_name": "G1 VEPERY",
+        "name": "G1 VEPERY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.261,
+        13.0862,
+        80.261,
+        13.0862
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6711",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2421,
+          13.0707
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1292,
+        "ps_code": null,
+        "ps_name": "G7 CHETPET",
+        "name": "G7 CHETPET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2421,
+        13.0707,
+        80.2421,
+        13.0707
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-670e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2324,
+          13.0989
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1293,
+        "ps_code": null,
+        "ps_name": "K2 AYANAVARAM",
+        "name": "K2 AYANAVARAM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2324,
+        13.0989,
+        80.2324,
+        13.0989
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-670a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2434,
+          13.0934
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1294,
+        "ps_code": null,
+        "ps_name": "G5 SECRETARIAT COLONY",
+        "name": "G5 SECRETARIAT COLONY",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2434,
+        13.0934,
+        80.2434,
+        13.0934
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6707",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2708,
+          13.0831
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1295,
+        "ps_code": null,
+        "ps_name": "G2 PERIAMET",
+        "name": "G2 PERIAMET",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2708,
+        13.0831,
+        80.2708,
+        13.0831
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-6702",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2579,
+          13.0712
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1296,
+        "ps_code": null,
+        "ps_name": "F6. MUSEUM",
+        "name": "F6. MUSEUM",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2579,
+        13.0712,
+        80.2579,
+        13.0712
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-66ff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2844,
+          13.0654
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1297,
+        "ps_code": null,
+        "ps_name": "D6. ANNA SQUARE",
+        "name": "D6. ANNA SQUARE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2844,
+        13.0654,
+        80.2844,
+        13.0654
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "police_stations.fid--21a93b3a_1a269c8cca3_-66fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2736,
+          13.067
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1101,
+        "tngis_id": null,
+        "object_id": 1298,
+        "ps_code": null,
+        "ps_name": "D1.TRIPLICANE",
+        "name": "D1.TRIPLICANE",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2736,
+        13.067,
+        80.2736,
+        13.067
+      ]
+    }
+  ],
+  "totalFeatures": 184,
+  "numberMatched": 184,
+  "numberReturned": 184,
+  "timeStamp": "2026-12-12T10:24:57.075Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7371,
+    12.6098,
+    80.3163,
+    13.5413
+  ]
+}

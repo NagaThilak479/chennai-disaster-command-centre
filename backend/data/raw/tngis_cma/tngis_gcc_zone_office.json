@@ -1,0 +1,405 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2197,
+          13.0519
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "Central",
+        "zone_no": "10",
+        "ward_no": "132",
+        "road_id": "81052",
+        "street_name": "Dr.Ambhedkar Salai",
+        "area_name": "Kodambakkam",
+        "area_id": "277",
+        "locality_name": "Kodambakkam(N132)",
+        "locality_id": "69358",
+        "layer_id": 1586,
+        "object_id": 1
+      },
+      "bbox": [
+        80.2197,
+        13.0519,
+        80.2197,
+        13.0519
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2867,
+          13.1209
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "North",
+        "zone_no": "04",
+        "ward_no": "042",
+        "road_id": "10348",
+        "street_name": "Thiruvetriyur High Road",
+        "area_name": "Old Washermenpet",
+        "area_id": "265",
+        "locality_name": "Korukkupet",
+        "locality_id": "1751",
+        "layer_id": 1586,
+        "object_id": 2
+      },
+      "bbox": [
+        80.2867,
+        13.1209,
+        80.2867,
+        13.1209
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3019,
+          13.1561
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "North",
+        "zone_no": "01",
+        "ward_no": "011",
+        "road_id": "27067",
+        "street_name": "THIRUVOTTRIYUR HIGH ROAD",
+        "area_name": "KALADIPET",
+        "area_id": "19178",
+        "locality_name": "KALADIPET",
+        "locality_id": "19907",
+        "layer_id": 1586,
+        "object_id": 3
+      },
+      "bbox": [
+        80.3019,
+        13.1561,
+        80.3019,
+        13.1561
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.153,
+          13.1063
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "Central",
+        "zone_no": "07",
+        "ward_no": "085",
+        "road_id": "27368",
+        "street_name": "MTH ROAD",
+        "area_name": "AMBATTUR",
+        "area_id": "19158",
+        "locality_name": "AMBATTUR LAKE",
+        "locality_id": "19796",
+        "layer_id": 1586,
+        "object_id": 4
+      },
+      "bbox": [
+        80.153,
+        13.1063,
+        80.153,
+        13.1063
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2025,
+          13.0055
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "South",
+        "zone_no": "12",
+        "ward_no": "160",
+        "road_id": "38531",
+        "street_name": "New Street",
+        "area_name": "ALANDUR",
+        "area_id": "19202",
+        "locality_name": "ALANDUR",
+        "locality_id": "21875",
+        "layer_id": 1586,
+        "object_id": 5
+      },
+      "bbox": [
+        80.2025,
+        13.0055,
+        80.2025,
+        13.0055
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2569,
+          13.0983
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "Central",
+        "zone_no": "06",
+        "ward_no": "076",
+        "road_id": "11189",
+        "street_name": "Strahans Road",
+        "area_name": "Pattalam",
+        "area_id": "270",
+        "locality_name": "Pattalam",
+        "locality_id": "731",
+        "layer_id": 1586,
+        "object_id": 6
+      },
+      "bbox": [
+        80.2569,
+        13.0983,
+        80.2569,
+        13.0983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2304,
+          13.148
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "North",
+        "zone_no": "03",
+        "ward_no": "025",
+        "road_id": "72194",
+        "street_name": "thattankulam Road",
+        "area_name": "MADHAVARAM",
+        "area_id": "19117",
+        "locality_name": "MADHAVARAM MARKET(N025)",
+        "locality_id": "70998",
+        "layer_id": 1586,
+        "object_id": 7
+      },
+      "bbox": [
+        80.2304,
+        13.148,
+        80.2304,
+        13.148
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1937,
+          12.9724
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "South",
+        "zone_no": "14",
+        "ward_no": "186",
+        "road_id": "78845",
+        "street_name": "PUZHUTHIVAKKAM MAIN ROAD",
+        "area_name": "Puzhuthivakkam(N186)",
+        "area_id": "69132",
+        "locality_name": "PUZHUTHIVAKKAM MAIN ROAD(N186)",
+        "locality_id": "69467",
+        "layer_id": 1586,
+        "object_id": 8
+      },
+      "bbox": [
+        80.1937,
+        12.9724,
+        80.1937,
+        12.9724
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1721,
+          13.041
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "South",
+        "zone_no": "11",
+        "ward_no": "152",
+        "road_id": "41988",
+        "street_name": "ARCOT ROAD",
+        "area_name": "VALASARAVAKKAM",
+        "area_id": "19215",
+        "locality_name": "CHOWDRY NAGAR",
+        "locality_id": "19587",
+        "layer_id": 1586,
+        "object_id": 9
+      },
+      "bbox": [
+        80.1721,
+        13.041,
+        80.1721,
+        13.041
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2272,
+          12.8961
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "South",
+        "zone_no": "15",
+        "ward_no": "199",
+        "road_id": null,
+        "street_name": "Rajiv Gandhi Salai(OMR)",
+        "area_name": "SHOLINGANALLUR(N199)",
+        "area_id": "69161",
+        "locality_name": "SHOLINGANALLUR(N199)",
+        "locality_id": "70804",
+        "layer_id": 1586,
+        "object_id": 10
+      },
+      "bbox": [
+        80.2272,
+        12.8961,
+        80.2272,
+        12.8961
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2392,
+          13.0549
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "Central",
+        "zone_no": "09",
+        "ward_no": "110",
+        "road_id": "11445",
+        "street_name": "Kamarajapuram I Street",
+        "area_name": "Nungambakkam",
+        "area_id": "213",
+        "locality_name": "Nungambakkam",
+        "locality_id": "795",
+        "layer_id": 1586,
+        "object_id": 11
+      },
+      "bbox": [
+        80.2392,
+        13.0549,
+        80.2392,
+        13.0549
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "gcc_zone_office.12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2662,
+          13.1623
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "corporation": "Chennai",
+        "region": "North",
+        "zone_no": "02",
+        "ward_no": "020",
+        "road_id": "22989",
+        "street_name": "KAMARAJAR  SALAI",
+        "area_name": "MANALI",
+        "area_id": "19105",
+        "locality_name": "EB OFFICE",
+        "locality_id": "19670",
+        "layer_id": 1586,
+        "object_id": 12
+      },
+      "bbox": [
+        80.2662,
+        13.1623,
+        80.2662,
+        13.1623
+      ]
+    }
+  ],
+  "totalFeatures": 12,
+  "numberMatched": 12,
+  "numberReturned": 12,
+  "timeStamp": "2026-12-12T10:25:15.121Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    80.153,
+    12.8961,
+    80.3019,
+    13.1623
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "generated_at": "2026-12-11T06:07:23.715552+00:00",
+  "operational_boundary": "Greater Chennai Corporation (GCC)",
+  "extended_reference_boundary": "Chennai Metropolitan Area (CMA)",
+  "overpass_bbox_south_west_north_east": [
+    12.9,
+    80.14,
+    13.235,
+    80.335
+  ],
+  "crs": "EPSG:4326",
+  "layers": [
+    {
+      "layer": "zones",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\zones\\datameet_chennai_zones.geojson",
+      "source_organization": "DataMeet / Greater Chennai Corporation Civic Archive",
+      "url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chennai/Zones.geojson",
+      "file_format": "GeoJSON",
+      "license": "CC-BY-2.5 India / Open Civic Data",
+      "feature_count": 16,
+      "bytes": 201186,
+      "sha256": "21a57ebf3660513aaedfb9735e123c5ac43199e5475e1ea7d5b626711e80aa72"
+    },
+    {
+      "layer": "wards",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\wards\\datameet_chennai_wards.geojson",
+      "source_organization": "DataMeet / Greater Chennai Corporation Civic Archive",
+      "url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chennai/Wards.geojson",
+      "file_format": "GeoJSON",
+      "license": "CC-BY-2.5 India / Open Civic Data",
+      "feature_count": 201,
+      "bytes": 608157,
+      "sha256": "2dff80b6f514e644b9a428696909216e9d22aedd07c8ebab33192ec9e3cb1ab2"
+    },
+    {
+      "layer": "cma",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\cma\\datameet_chennai_cma.geojson",
+      "source_organization": "DataMeet / Greater Chennai Corporation Civic Archive",
+      "url": "https://raw.githubusercontent.com/datameet/Municipal_Spatial_Data/master/Chennai/CMA.geojson",
+      "file_format": "GeoJSON",
+      "license": "CC-BY-2.5 India / Open Civic Data",
+      "feature_count": 1,
+      "bytes": 42452,
+      "sha256": "89e81f8309a40ea9f24cf5e35c832b75ed937b65b111389d8ed8df4931804ad7"
+    },
+    {
+      "layer": "localities",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\localities\\osm_localities_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 639,
+      "bytes": 163356,
+      "sha256": "bcb8a32934805ed74c937282d15f6a6880262f3ea5ae727c2fc7069eda54f1a6"
+    },
+    {
+      "layer": "schools",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\schools\\osm_schools_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 210,
+      "bytes": 172052,
+      "sha256": "975107d1639c99f8b3e83ca02117c1ad866cfff75b01fb5a3a7b9a5aba99d88e"
+    },
+    {
+      "layer": "roads",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\roads\\osm_roads_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 1349,
+      "bytes": 1055647,
+      "sha256": "83ae00aa58f3d369cdc4f7a210a537fae48dd00a0d8d56738f75ecf0377b1cc4"
+    },
+    {
+      "layer": "hospitals",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\hospitals\\osm_hospitals_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 688,
+      "bytes": 314480,
+      "sha256": "fe45d78e7374b5799971e18c49f1a136ce21080faac2ebae75cf0b7802341b16"
+    },
+    {
+      "layer": "fire_stations",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\fire_stations\\osm_fire_stations_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 13,
+      "bytes": 8063,
+      "sha256": "d24d7cbf11ed441495ce663f49ca7068f878941009c26870d195800d4d2fb947"
+    },
+    {
+      "layer": "police_stations",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\police_stations\\osm_police_stations_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 102,
+      "bytes": 42023,
+      "sha256": "bacbec2be6611efb678a884b2c0a0b6ba90133db521fe2fe93ef29515d5e10a9"
+    },
+    {
+      "layer": "waterbodies",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\waterbodies\\osm_waterbodies_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 727,
+      "bytes": 1520045,
+      "sha256": "f9219a92ca16cbe6baefaa2ca4013d865c86b65e886e3f73b2998da2782d736e"
+    },
+    {
+      "layer": "drainage",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\drainage\\osm_drainage_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 337,
+      "bytes": 118374,
+      "sha256": "29a8729ac8eea096496515098b71c22318de3899f1af16326a579a9979cdb054"
+    },
+    {
+      "layer": "shelters",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\shelters\\osm_shelters_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 165,
+      "bytes": 52698,
+      "sha256": "c4938b90de968a4ac891c283240b76dd11b573413e9b70a1fd806da219858559"
+    },
+    {
+      "layer": "parks",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\parks\\osm_parks_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 542,
+      "bytes": 176448,
+      "sha256": "3e150b70c7820f6164e45b2a53249310c88fad8467790dbfac53b0db569ac0cc"
+    },
+    {
+      "layer": "osm_flood_tags",
+      "status": "LOCAL_CACHED",
+      "file": "raw\\osm_flood_tags\\osm_osm_flood_tags_chennai.json",
+      "source_organization": "OpenStreetMap Contributors (Community-Mapped)",
+      "url": "https://overpass-api.de/api/interpreter",
+      "file_format": "OSM JSON",
+      "license": "ODbL 1.0",
+      "element_count": 3,
+      "bytes": 1643,
+      "sha256": "fb5b56a2f0aed8f613fa6f7facd86765b3fb529dc400231d412a566e100767ea"
+    }
+  ]
+}

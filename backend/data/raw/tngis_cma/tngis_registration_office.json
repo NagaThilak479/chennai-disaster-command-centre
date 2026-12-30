@@ -1,0 +1,2361 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9739,
+          12.6972
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Chengleput Joint II",
+        "office_type": "SRO",
+        "latitude": 12.69718,
+        "longtitude": 79.97394,
+        "block_name": "Kattankolathur",
+        "taluk_name": "Chengalpattu",
+        "revenue_village": "Chengalpattu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 3,
+        "name": "Chengleput Joint II",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9739,
+        12.6972,
+        79.9739,
+        12.6972
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.29",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1956,
+          13.332
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Ponneri",
+        "office_type": "SRO",
+        "latitude": 13.33197,
+        "longtitude": 80.19556,
+        "block_name": "Minjur",
+        "taluk_name": "Ponneri",
+        "revenue_village": "Ponneri 1",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 29,
+        "name": "Ponneri",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1956,
+        13.332,
+        80.1956,
+        13.332
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8914,
+          12.6726
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Salavakkam",
+        "office_type": "SRO",
+        "latitude": 12.67264,
+        "longtitude": 79.89135,
+        "block_name": "Uthiramerur",
+        "taluk_name": "Uthiramerur",
+        "revenue_village": "Salavakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 6,
+        "name": "Salavakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8914,
+        12.6726,
+        79.8914,
+        12.6726
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9432,
+          12.9684
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Sriperumpudur",
+        "office_type": "SRO",
+        "latitude": 12.96835,
+        "longtitude": 79.94321,
+        "block_name": "Sriperumbudur",
+        "taluk_name": "Sriperumbudur",
+        "revenue_village": "Sriperumbudur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 7,
+        "name": "Sriperumpudur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9432,
+        12.9684,
+        79.9432,
+        12.9684
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.8",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8756,
+          12.923
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Sunguvarchattram",
+        "office_type": "SRO",
+        "latitude": 12.92297,
+        "longtitude": 79.87562,
+        "block_name": "Sriperumbudur",
+        "taluk_name": "Sriperumbudur",
+        "revenue_village": "Santhavelur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 8,
+        "name": "Sunguvarchattram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8756,
+        12.923,
+        79.8756,
+        12.923
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0557,
+          12.6092
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Thirukazhukundram",
+        "office_type": "SRO",
+        "latitude": 12.60918,
+        "longtitude": 80.05567,
+        "block_name": "Thirukalukundram",
+        "taluk_name": "Thirukkalukundram",
+        "revenue_village": "Thirukalukundram B",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 9,
+        "name": "Thirukazhukundram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.0557,
+        12.6092,
+        80.0557,
+        12.6092
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.10",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1885,
+          12.7235
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Thiruporur",
+        "office_type": "SRO",
+        "latitude": 12.72354,
+        "longtitude": 80.18854,
+        "block_name": "Thiruporur",
+        "taluk_name": "Thirupporur",
+        "revenue_village": "Thirupporur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 10,
+        "name": "Thiruporur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1885,
+        12.7235,
+        80.1885,
+        12.7235
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.11",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7563,
+          12.6149
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Uthiramerur",
+        "office_type": "SRO",
+        "latitude": 12.61488,
+        "longtitude": 79.75625,
+        "block_name": "Uthiramerur",
+        "taluk_name": "Uthiramerur",
+        "revenue_village": "Utthiramerur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 11,
+        "name": "Uthiramerur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.7563,
+        12.6149,
+        79.7563,
+        12.6149
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1729,
+          13.0782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "AnnaNagar",
+        "office_type": "SRO",
+        "latitude": 13.07819,
+        "longtitude": 80.17294,
+        "block_name": "Villivakkam",
+        "taluk_name": "Maduravoyal",
+        "revenue_village": "Nolambur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 12,
+        "name": "AnnaNagar",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1729,
+        13.0782,
+        80.1729,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.13",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1729,
+          13.0782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Ashok Nagar",
+        "office_type": "SRO",
+        "latitude": 13.07819,
+        "longtitude": 80.17294,
+        "block_name": "Villivakkam",
+        "taluk_name": "Maduravoyal",
+        "revenue_village": "Nolambur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 13,
+        "name": "Ashok Nagar",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1729,
+        13.0782,
+        80.1729,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.14",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2667,
+          13.0585
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Chennai Central Joint I",
+        "office_type": "SRO",
+        "latitude": 13.05851,
+        "longtitude": 80.26672,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 14,
+        "name": "Chennai Central Joint I",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2667,
+        13.0585,
+        80.2667,
+        13.0585
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.15",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2529,
+          13.035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Chennai Central Joint II",
+        "office_type": "SRO",
+        "latitude": 13.03505,
+        "longtitude": 80.25293,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 15,
+        "name": "Chennai Central Joint II",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2529,
+        13.035,
+        80.2529,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2097,
+          13.0673
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Kodambakkam",
+        "office_type": "SRO",
+        "latitude": 13.06731,
+        "longtitude": 80.20966,
+        "block_name": "CHENNAI",
+        "taluk_name": "Aminjikarai",
+        "revenue_village": "Arumbakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 16,
+        "name": "Kodambakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2097,
+        13.0673,
+        80.2097,
+        13.0673
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.17",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2529,
+          13.035
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Mylapore",
+        "office_type": "SRO",
+        "latitude": 13.03505,
+        "longtitude": 80.25293,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 17,
+        "name": "Mylapore",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2529,
+        13.035,
+        80.2529,
+        13.035
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.18",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2678,
+          13.0809
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Periamet",
+        "office_type": "SRO",
+        "latitude": 13.08094,
+        "longtitude": 80.26778,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 18,
+        "name": "Periamet",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2678,
+        13.0809,
+        80.2678,
+        13.0809
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2515,
+          13.0976
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Purasaivakkam",
+        "office_type": "SRO",
+        "latitude": 13.09764,
+        "longtitude": 80.25145,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 19,
+        "name": "Purasaivakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2515,
+        13.0976,
+        80.2515,
+        13.0976
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.20",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2667,
+          13.0585
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Triplicane",
+        "office_type": "SRO",
+        "latitude": 13.05851,
+        "longtitude": 80.26672,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 20,
+        "name": "Triplicane",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2667,
+        13.0585,
+        80.2667,
+        13.0585
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1729,
+          13.0782
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "Villivakkam",
+        "office_type": "SRO",
+        "latitude": 13.07819,
+        "longtitude": 80.17294,
+        "block_name": "Villivakkam",
+        "taluk_name": "Maduravoyal",
+        "revenue_village": "Nolambur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 21,
+        "name": "Villivakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1729,
+        13.0782,
+        80.1729,
+        13.0782
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.22",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1529,
+          13.1081
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Ambattur",
+        "office_type": "SRO",
+        "latitude": 13.10808,
+        "longtitude": 80.15292,
+        "block_name": "Villivakkam",
+        "taluk_name": "Ambattur",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 22,
+        "name": "Ambattur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1529,
+        13.1081,
+        80.1529,
+        13.1081
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.24",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2753,
+          13.0979
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Chennai North Joint I",
+        "office_type": "SRO",
+        "latitude": 13.09792,
+        "longtitude": 80.27531,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 24,
+        "name": "Chennai North Joint I",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2753,
+        13.0979,
+        80.2753,
+        13.0979
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.25",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2667,
+          13.0586
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "-",
+        "office_type": "DR AUDIT",
+        "latitude": 13.05859,
+        "longtitude": 80.26671,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 25,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2667,
+        13.0586,
+        80.2667,
+        13.0586
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1145,
+          13.4269
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Gummidipoondi",
+        "office_type": "SRO",
+        "latitude": 13.42694,
+        "longtitude": 80.11451,
+        "block_name": "Gummidipoondi",
+        "taluk_name": "Gummudipoondi",
+        "revenue_village": "Pappankuppam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 26,
+        "name": "Gummidipoondi",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1145,
+        13.4269,
+        80.1145,
+        13.4269
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.27",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1529,
+          13.1081
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Konnur",
+        "office_type": "SRO",
+        "latitude": 13.10808,
+        "longtitude": 80.15292,
+        "block_name": "Villivakkam",
+        "taluk_name": "Ambattur",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 27,
+        "name": "Konnur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1529,
+        13.1081,
+        80.1529,
+        13.1081
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.28",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2307,
+          13.1458
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Madhavaram",
+        "office_type": "SRO",
+        "latitude": 13.14579,
+        "longtitude": 80.23068,
+        "block_name": "Puzhal",
+        "taluk_name": "Madhavaram",
+        "revenue_village": "Madhavaram",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 28,
+        "name": "Madhavaram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2307,
+        13.1458,
+        80.2307,
+        13.1458
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.30",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1944,
+          13.2037
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Redhills",
+        "office_type": "SRO",
+        "latitude": 13.20367,
+        "longtitude": 80.19444,
+        "block_name": "Puzhal",
+        "taluk_name": "Ponneri",
+        "revenue_village": "Palavoyal",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 30,
+        "name": "Redhills",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1944,
+        13.2037,
+        80.1944,
+        13.2037
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.31",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2839,
+          13.1172
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Royapuram",
+        "office_type": "SRO",
+        "latitude": 13.11721,
+        "longtitude": 80.28392,
+        "block_name": "CHENNAI",
+        "taluk_name": "Tondiarpet",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 31,
+        "name": "Royapuram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2839,
+        13.1172,
+        80.2839,
+        13.1172
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2416,
+          13.1094
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Sembiam",
+        "office_type": "SRO",
+        "latitude": 13.10936,
+        "longtitude": 80.24165,
+        "block_name": "CHENNAI",
+        "taluk_name": "Ayanavaram",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 32,
+        "name": "Sembiam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2416,
+        13.1094,
+        80.2416,
+        13.1094
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.33",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.288,
+          13.0921
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Sowcarpet",
+        "office_type": "SRO",
+        "latitude": 13.09206,
+        "longtitude": 80.28804,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 33,
+        "name": "Sowcarpet",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.288,
+        13.0921,
+        80.288,
+        13.0921
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.34",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3075,
+          13.1788
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "Thiruvottiyur",
+        "office_type": "SRO",
+        "latitude": 13.17881,
+        "longtitude": 80.30752,
+        "block_name": "Puzhal",
+        "taluk_name": "Thiruvottiyur",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 34,
+        "name": "Thiruvottiyur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.3075,
+        13.1788,
+        80.3075,
+        13.1788
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.35",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2528,
+          13.0012
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Adayar",
+        "office_type": "SRO",
+        "latitude": 13.00124,
+        "longtitude": 80.25285,
+        "block_name": "CHENNAI",
+        "taluk_name": "Velacheri",
+        "revenue_village": "Kanagam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 35,
+        "name": "Adayar",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2528,
+        13.0012,
+        80.2528,
+        13.0012
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1953,
+          12.9988
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Alandur",
+        "office_type": "SRO",
+        "latitude": 12.99875,
+        "longtitude": 80.19534,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Pallavaram",
+        "revenue_village": "Palavanthangal",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 36,
+        "name": "Alandur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1953,
+        12.9988,
+        80.1953,
+        12.9988
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.37",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0782,
+          13.1228
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Avadi",
+        "office_type": "SRO",
+        "latitude": 13.12278,
+        "longtitude": 80.07818,
+        "block_name": "Poonamallee",
+        "taluk_name": "Avadi",
+        "revenue_village": "Thandurai (027)",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 37,
+        "name": "Avadi",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.0782,
+        13.1228,
+        80.0782,
+        13.1228
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.38",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2325,
+          13.0242
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Chennai South Joint I",
+        "office_type": "SRO",
+        "latitude": 13.02421,
+        "longtitude": 80.23246,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 38,
+        "name": "Chennai South Joint I",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2325,
+        13.0242,
+        80.2325,
+        13.0242
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.39",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2325,
+          13.0242
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Chennai South Joint II",
+        "office_type": "SRO",
+        "latitude": 13.02421,
+        "longtitude": 80.23246,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 39,
+        "name": "Chennai South Joint II",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2325,
+        13.0242,
+        80.2325,
+        13.0242
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0614,
+          12.8408
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Gooduvancheri",
+        "office_type": "SRO",
+        "latitude": 12.84081,
+        "longtitude": 80.06138,
+        "block_name": "Kattankolathur",
+        "taluk_name": "Vandalur",
+        "revenue_village": "Kayarampadu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 40,
+        "name": "Gooduvancheri",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.0614,
+        12.8408,
+        80.0614,
+        12.8408
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.41",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1024,
+          12.9904
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Kunrathur",
+        "office_type": "SRO",
+        "latitude": 12.99045,
+        "longtitude": 80.10244,
+        "block_name": "Kundrathur",
+        "taluk_name": "Kundrathur",
+        "revenue_village": "Kunnathur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 41,
+        "name": "Kunrathur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1024,
+        12.9904,
+        80.1024,
+        12.9904
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.42",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2545,
+          12.9561
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Neelankarai",
+        "office_type": "SRO",
+        "latitude": 12.95612,
+        "longtitude": 80.25451,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Sholinganallur",
+        "revenue_village": "Neelangarai",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 42,
+        "name": "Neelankarai",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2545,
+        12.9561,
+        80.2545,
+        12.9561
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0276,
+          12.8875
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Padappai",
+        "office_type": "SRO",
+        "latitude": 12.88751,
+        "longtitude": 80.02761,
+        "block_name": "Kundrathur",
+        "taluk_name": "Kundrathur",
+        "revenue_village": "Varatharajapuram",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 43,
+        "name": "Padappai",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.0276,
+        12.8875,
+        80.0276,
+        12.8875
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.44",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1386,
+          12.9527
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Pallavaram",
+        "office_type": "SRO",
+        "latitude": 12.95271,
+        "longtitude": 80.13857,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Pallavaram",
+        "revenue_village": "Pallavaram Municipality",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 44,
+        "name": "Pallavaram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1386,
+        12.9527,
+        80.1386,
+        12.9527
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.591",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2848,
+          13.0882
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "-",
+        "office_type": "DR ADMIN",
+        "latitude": 13.08819,
+        "longtitude": 80.28476,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 591,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2848,
+        13.0882,
+        80.2848,
+        13.0882
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.45",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1229,
+          12.9719
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Pammal",
+        "office_type": "SRO",
+        "latitude": 12.97191,
+        "longtitude": 80.12291,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Pallavaram",
+        "revenue_village": "Anagaputthur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 45,
+        "name": "Pammal",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1229,
+        12.9719,
+        80.1229,
+        12.9719
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.46",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0935,
+          13.0509
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Poonamallee",
+        "office_type": "SRO",
+        "latitude": 13.05093,
+        "longtitude": 80.09351,
+        "block_name": "Poonamallee",
+        "taluk_name": "Poonamallee",
+        "revenue_village": "Poonamallee",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 46,
+        "name": "Poonamallee",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.0935,
+        13.0509,
+        80.0935,
+        13.0509
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.2",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9739,
+          12.6972
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengelpet",
+        "office_name": "Chengleput Joint I",
+        "office_type": "SRO",
+        "latitude": 12.69718,
+        "longtitude": 79.97394,
+        "block_name": "Kattankolathur",
+        "taluk_name": "Chengalpattu",
+        "revenue_village": "Chengalpattu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 2,
+        "name": "Chengleput Joint I",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9739,
+        12.6972,
+        79.9739,
+        12.6972
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1495,
+          12.9238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Selaiyur",
+        "office_type": "SRO",
+        "latitude": 12.92379,
+        "longtitude": 80.14952,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Tambaram",
+        "revenue_village": "Rajakilpakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 47,
+        "name": "Selaiyur",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1495,
+        12.9238,
+        80.1495,
+        12.9238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.48",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1495,
+          12.9238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Tambaram",
+        "office_type": "SRO",
+        "latitude": 12.92379,
+        "longtitude": 80.14952,
+        "block_name": "Thomas Malai",
+        "taluk_name": "Tambaram",
+        "revenue_village": "Rajakilpakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 48,
+        "name": "Tambaram",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1495,
+        12.9238,
+        80.1495,
+        12.9238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.49",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2327,
+          13.0262
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Thigaraya Nagar",
+        "office_type": "SRO",
+        "latitude": 13.02621,
+        "longtitude": 80.23273,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 49,
+        "name": "Thigaraya Nagar",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2327,
+        13.0262,
+        80.2327,
+        13.0262
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.50",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2203,
+          12.9846
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Velacheri",
+        "office_type": "SRO",
+        "latitude": 12.98457,
+        "longtitude": 80.22027,
+        "block_name": "CHENNAI",
+        "taluk_name": "Velacheri",
+        "revenue_village": "Velachery",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 50,
+        "name": "Velacheri",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2203,
+        12.9846,
+        80.2203,
+        12.9846
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1886,
+          13.046
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "Virugambakkam",
+        "office_type": "SRO",
+        "latitude": 13.04596,
+        "longtitude": 80.18861,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mambalam",
+        "revenue_village": "Virugambakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 51,
+        "name": "Virugambakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.1886,
+        13.046,
+        80.1886,
+        13.046
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.55",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9114,
+          13.1124
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Manavalanagar",
+        "office_type": "SRO",
+        "latitude": 13.11244,
+        "longtitude": 79.91142,
+        "block_name": "Tiruvallur",
+        "taluk_name": "Tiruvallur",
+        "revenue_village": "Tiruvallur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 55,
+        "name": "Manavalanagar",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9114,
+        13.1124,
+        79.9114,
+        13.1124
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8979,
+          13.3325
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Oothukkottai",
+        "office_type": "SRO",
+        "latitude": 13.33249,
+        "longtitude": 79.89787,
+        "block_name": "Ellapuram",
+        "taluk_name": "Uthukkottai",
+        "revenue_village": "Uthukottai",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 56,
+        "name": "Oothukkottai",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8979,
+        13.3325,
+        79.8979,
+        13.3325
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.58",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8111,
+          13.037
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Perambakkam",
+        "office_type": "SRO",
+        "latitude": 13.03701,
+        "longtitude": 79.81111,
+        "block_name": "Kadambathur",
+        "taluk_name": "Tiruvallur",
+        "revenue_village": "Perampakkam",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 58,
+        "name": "Perambakkam",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8111,
+        13.037,
+        79.8111,
+        13.037
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.62",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7718,
+          13.1291
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Thiruvalankadu",
+        "office_type": "SRO",
+        "latitude": 13.12907,
+        "longtitude": 79.77176,
+        "block_name": "Tiruvalangadu",
+        "taluk_name": "Tiruttani",
+        "revenue_village": "Thiruvalangadu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 62,
+        "name": "Thiruvalankadu",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.7718,
+        13.1291,
+        79.7718,
+        13.1291
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.63",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9068,
+          13.1382
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "Thiruvallur Joint I",
+        "office_type": "SRO",
+        "latitude": 13.13821,
+        "longtitude": 79.90677,
+        "block_name": "Tiruvallur",
+        "taluk_name": "Tiruvallur",
+        "revenue_village": "Tiruvallur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 63,
+        "name": "Thiruvallur Joint I",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9068,
+        13.1382,
+        79.9068,
+        13.1382
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.64",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.818,
+          12.7931
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Kanchipuram",
+        "office_name": "Walajabad",
+        "office_type": "SRO",
+        "latitude": 12.79311,
+        "longtitude": 79.81803,
+        "block_name": "Walajabad",
+        "taluk_name": "Walajabad",
+        "revenue_village": "Nanthivaram",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 64,
+        "name": "Walajabad",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.818,
+        12.7931,
+        79.818,
+        12.7931
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.592",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2321,
+          13.0238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "-",
+        "office_type": "DR ADMIN",
+        "latitude": 13.02382,
+        "longtitude": 80.23214,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 592,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2321,
+        13.0238,
+        80.2321,
+        13.0238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.574",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2848,
+          13.0882
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai North",
+        "office_name": "-",
+        "office_type": "DR AUDIT",
+        "latitude": 13.08819,
+        "longtitude": 80.28476,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 574,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2848,
+        13.0882,
+        80.2848,
+        13.0882
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.579",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2322,
+          13.0238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "-",
+        "office_name": "-",
+        "office_type": "DIGR",
+        "latitude": 13.02379,
+        "longtitude": 80.23222,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 579,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2322,
+        13.0238,
+        80.2322,
+        13.0238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.589",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9739,
+          12.6971
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengalpattu",
+        "office_name": "-",
+        "office_type": "DR ADMIN",
+        "latitude": 12.69715,
+        "longtitude": 79.97395,
+        "block_name": "Kattankolathur",
+        "taluk_name": "Chengalpattu",
+        "revenue_village": "Chengalpattu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 589,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9739,
+        12.6971,
+        79.9739,
+        12.6971
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.590",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2667,
+          13.0586
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai Central",
+        "office_name": "-",
+        "office_type": "DR ADMIN",
+        "latitude": 13.05859,
+        "longtitude": 80.26671,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 590,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2667,
+        13.0586,
+        80.2667,
+        13.0586
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.634",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8914,
+          13.149
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "-",
+        "office_type": "DR ADMIN",
+        "latitude": 13.14901,
+        "longtitude": 79.89138,
+        "block_name": "Tiruvallur",
+        "taluk_name": "Tiruvallur",
+        "revenue_village": "Tiruvallur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 634,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8914,
+        13.149,
+        79.8914,
+        13.149
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.643",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9739,
+          12.6971
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chengalpattu",
+        "office_name": "-",
+        "office_type": "DR AUDIT",
+        "latitude": 12.69715,
+        "longtitude": 79.97395,
+        "block_name": "Kattankolathur",
+        "taluk_name": "Chengalpattu",
+        "revenue_village": "Chengalpattu",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 643,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.9739,
+        12.6971,
+        79.9739,
+        12.6971
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.644",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2321,
+          13.0238
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Chennai South",
+        "office_name": "-",
+        "office_type": "DR AUDIT",
+        "latitude": 13.02382,
+        "longtitude": 80.23214,
+        "block_name": "CHENNAI",
+        "taluk_name": "Guindy",
+        "revenue_village": "Govt.Farm",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 644,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2321,
+        13.0238,
+        80.2321,
+        13.0238
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.682",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8914,
+          13.149
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Tiruvallur",
+        "office_name": "-",
+        "office_type": "DR AUDIT",
+        "latitude": 13.14901,
+        "longtitude": 79.89138,
+        "block_name": "Tiruvallur",
+        "taluk_name": "Tiruvallur",
+        "revenue_village": "Tiruvallur",
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 682,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        79.8914,
+        13.149,
+        79.8914,
+        13.149
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.689",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2667,
+          13.0586
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "Registration Department Training Institude",
+        "office_name": null,
+        "office_type": "RTI",
+        "latitude": 13.05859,
+        "longtitude": 80.26671,
+        "block_name": "CHENNAI",
+        "taluk_name": "Mylapore",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 689,
+        "name": null,
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2667,
+        13.0586,
+        80.2667,
+        13.0586
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "basemap_registrar_offices_gis.690",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2924,
+          13.0957
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "zone_name": "Chennai",
+        "district_name": "-",
+        "office_name": "-",
+        "office_type": "SDC",
+        "latitude": 13.09573,
+        "longtitude": 80.29241,
+        "block_name": "CHENNAI",
+        "taluk_name": "Purasaivakkam",
+        "revenue_village": null,
+        "layer_id": 1464,
+        "tngis_id": null,
+        "object_id": 690,
+        "name": "-",
+        "dept_code": null,
+        "created_by": null,
+        "status": true
+      },
+      "bbox": [
+        80.2924,
+        13.0957,
+        80.2924,
+        13.0957
+      ]
+    }
+  ],
+  "totalFeatures": 65,
+  "numberMatched": 65,
+  "numberReturned": 65,
+  "timeStamp": "2026-12-12T10:25:05.999Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7563,
+    12.6092,
+    80.3075,
+    13.4269
+  ]
+}

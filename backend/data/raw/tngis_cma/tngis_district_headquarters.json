@@ -1,0 +1,111 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "district_headquarters.fid--21a93b3a_1a269c8deb5_-585f",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2924,
+          13.0959
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1309,
+        "tngis_id": null,
+        "object_id": 3,
+        "district": "Chennai",
+        "designation": "CHN",
+        "category": "ZHQ",
+        "name": "Chennai",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2924,
+        13.0959,
+        80.2924,
+        13.0959
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "district_headquarters.fid--21a93b3a_1a269c8deb5_-5857",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8944,
+          13.1423
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1309,
+        "tngis_id": null,
+        "object_id": 33,
+        "district": "Tiruvallur",
+        "designation": "TLR",
+        "category": "DHQ",
+        "name": "Tiruvallur",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.8944,
+        13.1423,
+        79.8944,
+        13.1423
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "district_headquarters.fid--21a93b3a_1a269c8deb5_-5853",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9775,
+          12.6743
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1309,
+        "tngis_id": null,
+        "object_id": 2,
+        "district": "Chengalpattu",
+        "designation": "CGL",
+        "category": "DHQ",
+        "name": "Chengalpattu",
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9775,
+        12.6743,
+        79.9775,
+        12.6743
+      ]
+    }
+  ],
+  "totalFeatures": 3,
+  "numberMatched": 3,
+  "numberReturned": 3,
+  "timeStamp": "2026-12-12T10:25:01.762Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.8944,
+    12.6743,
+    80.2924,
+    13.1423
+  ]
+}

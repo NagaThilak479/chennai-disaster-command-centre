@@ -1,0 +1,133 @@
+{
+  "validated_at": "2026-12-11T06:32:07.761124+00:00",
+  "operational_boundary": "Greater Chennai Corporation (GCC)",
+  "overall_valid": true,
+  "layers": [
+    {
+      "layer": "zones",
+      "valid": true,
+      "feature_count": 16,
+      "gcc_count": 15,
+      "cma_outside_gcc_count": 1,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "wards",
+      "valid": true,
+      "feature_count": 201,
+      "gcc_count": 201,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "cma",
+      "valid": true,
+      "feature_count": 1,
+      "gcc_count": 0,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "localities",
+      "valid": true,
+      "feature_count": 638,
+      "gcc_count": 559,
+      "cma_outside_gcc_count": 79,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "schools",
+      "valid": true,
+      "feature_count": 208,
+      "gcc_count": 208,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "roads",
+      "valid": true,
+      "feature_count": 1349,
+      "gcc_count": 1341,
+      "cma_outside_gcc_count": 8,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "hospitals",
+      "valid": true,
+      "feature_count": 687,
+      "gcc_count": 687,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "fire_stations",
+      "valid": true,
+      "feature_count": 13,
+      "gcc_count": 13,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "police_stations",
+      "valid": true,
+      "feature_count": 102,
+      "gcc_count": 96,
+      "cma_outside_gcc_count": 6,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "waterbodies",
+      "valid": true,
+      "feature_count": 711,
+      "gcc_count": 544,
+      "cma_outside_gcc_count": 167,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "drainage",
+      "valid": true,
+      "feature_count": 337,
+      "gcc_count": 261,
+      "cma_outside_gcc_count": 76,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "shelters",
+      "valid": true,
+      "feature_count": 164,
+      "gcc_count": 142,
+      "cma_outside_gcc_count": 22,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "parks",
+      "valid": true,
+      "feature_count": 542,
+      "gcc_count": 495,
+      "cma_outside_gcc_count": 47,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "layer": "osm_flood_tags",
+      "valid": true,
+      "feature_count": 3,
+      "gcc_count": 3,
+      "cma_outside_gcc_count": 0,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

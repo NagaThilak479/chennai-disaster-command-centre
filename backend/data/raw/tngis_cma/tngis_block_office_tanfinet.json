@@ -1,0 +1,686 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.112",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.0292,
+            12.8077,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Chengalpattu",
+        "district_code": "296974",
+        "block_name": "Kattankolathur",
+        "block_code": "6483",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 12.807668,
+        "longitude": 80.029206,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 112
+      },
+      "bbox": [
+        80.0292,
+        12.8077,
+        80.0292,
+        12.8077
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.115",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.0563,
+            12.6163,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Chengalpattu",
+        "district_code": "296974",
+        "block_name": "Thirukalukundram",
+        "block_code": "6490",
+        "node_type": "Agg.Block",
+        "litup_stat": "Completed",
+        "latitude": 12.616331,
+        "longitude": 80.05631,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 115
+      },
+      "bbox": [
+        80.0563,
+        12.6163,
+        80.0563,
+        12.6163
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.116",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.1852,
+            12.7198,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Chengalpattu",
+        "district_code": "296974",
+        "block_name": "Thiruporur",
+        "block_code": "6489",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 12.719766,
+        "longitude": 80.185227,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 116
+      },
+      "bbox": [
+        80.1852,
+        12.7198,
+        80.1852,
+        12.7198
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.117",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.1379,
+            12.9408,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Chengalpattu",
+        "district_code": "296974",
+        "block_name": "Thomas Malai",
+        "block_code": "6488",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 12.940833,
+        "longitude": 80.137913,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 117
+      },
+      "bbox": [
+        80.1379,
+        12.9408,
+        80.1379,
+        12.9408
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.119",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.0223,
+            12.8895,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Kancheepuram",
+        "district_code": "528",
+        "block_name": "Kundrathur",
+        "block_code": "6484",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 12.8895,
+        "longitude": 80.02233,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 119
+      },
+      "bbox": [
+        80.0223,
+        12.8895,
+        80.0223,
+        12.8895
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.120",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.9441,
+            12.955,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Kancheepuram",
+        "district_code": "528",
+        "block_name": "Sriperumbudur",
+        "block_code": "6487",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 12.95496,
+        "longitude": 79.94414,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 120
+      },
+      "bbox": [
+        79.9441,
+        12.955,
+        79.9441,
+        12.955
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.121",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.7782,
+            12.6115,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Kancheepuram",
+        "district_code": "528",
+        "block_name": "Uthiramerur",
+        "block_code": "6491",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 12.61145,
+        "longitude": 79.77821,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 121
+      },
+      "bbox": [
+        79.7782,
+        12.6115,
+        79.7782,
+        12.6115
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.122",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.8169,
+            12.7939,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Kancheepuram",
+        "district_code": "528",
+        "block_name": "Walajabad",
+        "block_code": "6492",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 12.793906,
+        "longitude": 79.8169,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 122
+      },
+      "bbox": [
+        79.8169,
+        12.7939,
+        79.8169,
+        12.7939
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.146",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.9169,
+            13.156,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Tiruvallur",
+        "block_code": "6662",
+        "node_type": "Agg.Block",
+        "litup_stat": "Completed",
+        "latitude": 13.15603,
+        "longitude": 79.916882,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 146
+      },
+      "bbox": [
+        79.9169,
+        13.156,
+        79.9169,
+        13.156
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.147",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.1525,
+            13.1078,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Villivakkam",
+        "block_code": "6664",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.107768,
+        "longitude": 80.152507,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 147
+      },
+      "bbox": [
+        80.1525,
+        13.1078,
+        80.1525,
+        13.1078
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.148",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.1599,
+            13.2436,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Sholavaram",
+        "block_code": "6660",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.243588,
+        "longitude": 80.15992,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 148
+      },
+      "bbox": [
+        80.1599,
+        13.2436,
+        80.1599,
+        13.2436
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.150",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.2027,
+            13.1645,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Puzhal",
+        "block_code": "6658",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 13.164512,
+        "longitude": 80.202671,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 150
+      },
+      "bbox": [
+        80.2027,
+        13.1645,
+        80.2027,
+        13.1645
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.151",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.8777,
+            13.2085,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Poondi",
+        "block_code": "6657",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.20854,
+        "longitude": 79.877686,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 151
+      },
+      "bbox": [
+        79.8777,
+        13.2085,
+        79.8777,
+        13.2085
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.152",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.0904,
+            13.0499,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Poonamallee",
+        "block_code": "6656",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.049946,
+        "longitude": 80.090371,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 152
+      },
+      "bbox": [
+        80.0904,
+        13.0499,
+        80.0904,
+        13.0499
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.154",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.0426,
+            13.3115,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Ellapuram",
+        "block_code": "6651",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.311541,
+        "longitude": 80.04261,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 154
+      },
+      "bbox": [
+        80.0426,
+        13.3115,
+        80.0426,
+        13.3115
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.155",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.1285,
+            13.4174,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Gummidipoondi",
+        "block_code": "6652",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.41738,
+        "longitude": 80.128492,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 155
+      },
+      "bbox": [
+        80.1285,
+        13.4174,
+        80.1285,
+        13.4174
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.156",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.7806,
+            13.1315,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Tiruvalangadu",
+        "block_code": "6663",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.131457,
+        "longitude": 79.780553,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 156
+      },
+      "bbox": [
+        79.7806,
+        13.1315,
+        79.7806,
+        13.1315
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.158",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            80.2641,
+            13.2673,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Minjur",
+        "block_code": "6654",
+        "node_type": "Block",
+        "litup_stat": "Yet to Complete",
+        "latitude": 13.26735,
+        "longitude": 80.26411,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 158
+      },
+      "bbox": [
+        80.2641,
+        13.2673,
+        80.2641,
+        13.2673
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "block_office_tanfinet.159",
+      "geometry": {
+        "type": "MultiPoint",
+        "coordinates": [
+          [
+            79.8626,
+            13.1021,
+            0
+          ]
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "pac_name": "Package A",
+        "district": "Tiruvallur",
+        "district_code": "543",
+        "block_name": "Kadambathur",
+        "block_code": "6653",
+        "node_type": "Block",
+        "litup_stat": "Completed",
+        "latitude": 13.102069,
+        "longitude": 79.862622,
+        "layer_id": 1492,
+        "tngis_id": null,
+        "object_id": 159
+      },
+      "bbox": [
+        79.8626,
+        13.1021,
+        79.8626,
+        13.1021
+      ]
+    }
+  ],
+  "totalFeatures": 19,
+  "numberMatched": 19,
+  "numberReturned": 19,
+  "timeStamp": "2026-12-12T10:25:07.473Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7782,
+    12.6115,
+    80.2641,
+    13.4174
+  ]
+}

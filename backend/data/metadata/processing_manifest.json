@@ -1,0 +1,176 @@
+{
+  "generated_at": "2026-12-11T06:07:24.712191+00:00",
+  "crs": "EPSG:4326",
+  "operational_boundary": "Greater Chennai Corporation (GCC)",
+  "extended_boundary": "Chennai Metropolitan Area (CMA)",
+  "layers": {
+    "zones": {
+      "raw_count": 16,
+      "valid_count": 16,
+      "gcc_count": 15,
+      "cma_outside_gcc_count": 1,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_zones.geojson"
+      ]
+    },
+    "wards": {
+      "raw_count": 201,
+      "valid_count": 201,
+      "gcc_count": 201,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_wards.geojson"
+      ]
+    },
+    "cma": {
+      "raw_count": 1,
+      "valid_count": 1,
+      "gcc_count": 0,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "datameet_chennai_cma.geojson"
+      ]
+    },
+    "localities": {
+      "raw_count": 639,
+      "valid_count": 638,
+      "gcc_count": 559,
+      "cma_outside_gcc_count": 79,
+      "duplicate_rejected": 1,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_localities_chennai.json"
+      ]
+    },
+    "schools": {
+      "raw_count": 208,
+      "valid_count": 208,
+      "gcc_count": 208,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_schools_chennai.json"
+      ]
+    },
+    "roads": {
+      "raw_count": 1349,
+      "valid_count": 1349,
+      "gcc_count": 1341,
+      "cma_outside_gcc_count": 8,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_roads_chennai.json"
+      ]
+    },
+    "hospitals": {
+      "raw_count": 687,
+      "valid_count": 687,
+      "gcc_count": 687,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_hospitals_chennai.json"
+      ]
+    },
+    "fire_stations": {
+      "raw_count": 13,
+      "valid_count": 13,
+      "gcc_count": 13,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_fire_stations_chennai.json"
+      ]
+    },
+    "police_stations": {
+      "raw_count": 102,
+      "valid_count": 102,
+      "gcc_count": 96,
+      "cma_outside_gcc_count": 6,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_police_stations_chennai.json"
+      ]
+    },
+    "waterbodies": {
+      "raw_count": 714,
+      "valid_count": 711,
+      "gcc_count": 544,
+      "cma_outside_gcc_count": 167,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 3,
+      "raw_files": [
+        "osm_waterbodies_chennai.json"
+      ]
+    },
+    "drainage": {
+      "raw_count": 337,
+      "valid_count": 337,
+      "gcc_count": 261,
+      "cma_outside_gcc_count": 76,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_drainage_chennai.json"
+      ]
+    },
+    "shelters": {
+      "raw_count": 165,
+      "valid_count": 164,
+      "gcc_count": 142,
+      "cma_outside_gcc_count": 22,
+      "duplicate_rejected": 1,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_shelters_chennai.json"
+      ]
+    },
+    "parks": {
+      "raw_count": 542,
+      "valid_count": 542,
+      "gcc_count": 495,
+      "cma_outside_gcc_count": 47,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_parks_chennai.json"
+      ]
+    },
+    "osm_flood_tags": {
+      "raw_count": 3,
+      "valid_count": 3,
+      "gcc_count": 3,
+      "cma_outside_gcc_count": 0,
+      "duplicate_rejected": 0,
+      "invalid_coord_rejected": 0,
+      "outside_cma_rejected": 0,
+      "raw_files": [
+        "osm_osm_flood_tags_chennai.json"
+      ]
+    }
+  }
+}

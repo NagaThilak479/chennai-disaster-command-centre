@@ -1,0 +1,1478 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49a6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2383,
+          13.0784,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 4,
+        "district": "Chennai",
+        "name_of_th": "SIGA Polytechnic College,  #49, Taylors Road, Kilpauk Chennai - 600 010",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2383,
+        13.0784,
+        80.2383,
+        13.0784
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49ac",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2242,
+          13.0679,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 5,
+        "district": "Chennai",
+        "name_of_th": "Panimalar  Polytechnic College, 23, Railway Colony II Street, Nelson Manickam Road, Aminjikarai,  Chennai - 600 029.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2242,
+        13.0679,
+        80.2242,
+        13.0679
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49b1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7529,
+          12.6158,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 73,
+        "district": "Kanchipuram",
+        "name_of_th": "Meenakshi Ammal Polytechnic College, Mallilyankaranai,  Uthiramerur Kanchipuram District 603 406.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7529,
+        12.6158,
+        79.7529,
+        12.6158
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49b5",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0428,
+          12.8258,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 76,
+        "district": "Kanchipuram",
+        "name_of_th": "Valliammai Polytechnic College,  S.R.M.  Nagar, Potheri, Kattankulathu, Kanchipuram District - 603 203.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0428,
+        12.8258,
+        80.0428,
+        12.8258
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49ba",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1272,
+          12.966,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 77,
+        "district": "Kanchipuram",
+        "name_of_th": "Meenakshi Krishnan Polytechnic College,   NO.4, Ramson Garden, Sankar Nagar, Pammal Chennai Kanchipuram District - 600 075",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1272,
+        12.966,
+        80.1272,
+        12.966
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49bd",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1511,
+          12.9479,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 79,
+        "district": "Kanchipuram",
+        "name_of_th": "IRT Polytechnic College, Bharathamadha Street, Bharathipuram, Chromepet, Chennai,  Tambaram (Tk), Kanchipuram District  - 600 044.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1511,
+        12.9479,
+        80.1511,
+        12.9479
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49c0",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1424,
+          12.8961,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 80,
+        "district": "Kanchipuram",
+        "name_of_th": "Bharath Polytechnic College, Agaram-Then Road, Thiruvancherry, Puthur, Selaiyur (P.O), Tambaram (Tk), Chennai  Kanchipuram District - 600 073.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1424,
+        12.8961,
+        80.1424,
+        12.8961
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49c4",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2662,
+          13.0514,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 81,
+        "district": "Kanchipuram",
+        "name_of_th": "Sri Balaji Polytechnic College, Balaji Nagar, Kolapakkam, Vandalur,  Chennai -  600 048, Kanchipuram District",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2662,
+        13.0514,
+        80.2662,
+        13.0514
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49c9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9918,
+          12.8644,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 82,
+        "district": "Kanchipuram",
+        "name_of_th": "H I E T Polytechnic College, Navalur Road, Vellarithangal Village, Serpanacheri Post, Kanchipuram District - 601 301",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9918,
+        12.8644,
+        79.9918,
+        12.8644
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49cb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0533,
+          12.9607,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 83,
+        "district": "Kanchipuram",
+        "name_of_th": "SRI SAIRAM Polytechnic College, Sai Leo Nagar, West Tambaram, Chennai,  Kancheepuram District  - 600 044",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0533,
+        12.9607,
+        80.0533,
+        12.9607
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49cf",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0449,
+          12.8253,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 84,
+        "district": "Kanchipuram",
+        "name_of_th": "SRM Polytechnic College, SRM  Nagar, Potheri, Kattankulathur (P.O), Kancheepuram District - 603 203.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0449,
+        12.8253,
+        80.0449,
+        12.8253
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49d3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2064,
+          12.7613,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 85,
+        "district": "Kanchipuram",
+        "name_of_th": "PSB Polytechnic College, No.46, Thaiyur, Rajiv Gandhi Road, (OMR) Kelambakkam, Chengalpattu (Tk), Kancheepuram District - 603 103.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2064,
+        12.7613,
+        80.2064,
+        12.7613
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49d7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7231,
+          12.8279,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 88,
+        "district": "Kanchipuram",
+        "name_of_th": "Sri Karpaga  Polytechnic College, Olimuhamhedpet (opp. to E.B. office), Kanchipuram District - 631 502.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.7231,
+        12.8279,
+        79.7231,
+        12.8279
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49d9",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0719,
+          12.6118,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 90,
+        "district": "Kanchipuram",
+        "name_of_th": "Don Bosco  Polytechnic College, Kothimangalam, Thirukazhukundram - 603 109.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0719,
+        12.6118,
+        80.0719,
+        12.6118
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49dc",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2657,
+          13.1034,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 195,
+        "district": "Chennai",
+        "name_of_th": "Don Bosco Polytechnic College,   #106, D'Castor Road, Basin Bridge, Chennai - 600 012",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2657,
+        13.1034,
+        80.2657,
+        13.1034
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49e1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2034,
+          13.013,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 314,
+        "district": "Chennai",
+        "name_of_th": "Govt. Technical Training Centre,   Industrial Estate, Guindy,  Chennai  - 600 032.",
+        "f_path": "Affiation",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2034,
+        13.013,
+        80.2034,
+        13.013
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49e3",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0214,
+          12.8857,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 340,
+        "district": "Kanchipuram",
+        "name_of_th": "Thirumagal  Polytechnic College, 144, Vanchuvanchery, Padappai P.O., Kanchipuram Dist. - 601 301.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0214,
+        12.8857,
+        80.0214,
+        12.8857
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49e7",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1395,
+          13.3384,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 366,
+        "district": "Thiruvallur",
+        "name_of_th": "T.J.S. Polytechnic College, T.J.S. Nagar Peruvoyal, Near Kavaraipettai, Gummidipoondi(Tk), Thiruvallur District - 601 206.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1395,
+        13.3384,
+        80.1395,
+        13.3384
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49eb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1537,
+          13.059,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 369,
+        "district": "Thiruvallur",
+        "name_of_th": "T.S. Srinivasan Centre for  Polytechnic College and Advanced Training, No.1 TVS School Road, Vanagaram, Chennai - 600 095.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1537,
+        13.059,
+        80.1537,
+        13.059
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49ef",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0463,
+          13.136,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 370,
+        "district": "Thiruvallur",
+        "name_of_th": "Jaya Polytechnic College, CTH Road,  Prakash Nagar, Thiruninravur Poonamalle (Tk), Thiruvallur District  - 602 024.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0463,
+        13.136,
+        80.0463,
+        13.136
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49f1",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9227,
+          13.1156,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 371,
+        "district": "Thiruvallur",
+        "name_of_th": "John Bosco  Polytechnic College,  No.12, Tiruvallur Railway Station, Tiruvallur District  - 602 001.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9227,
+        13.1156,
+        79.9227,
+        13.1156
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49f6",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1002,
+          13.1613,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 372,
+        "district": "Thiruvallur",
+        "name_of_th": "Vel Tech. Polytechnic College, 42,  Vel Tech. Road, Vellanur (P.O), Avadi,  Chennai, Tiruvallur District  - 600 062.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1002,
+        13.1613,
+        80.1002,
+        13.1613
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49fb",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1438,
+          13.3556,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 374,
+        "district": "Thiruvallur",
+        "name_of_th": "Sri Durgadevi Polytechnic College, R.S.M. Nagar, Kavaraipettai, Gummidipoondi (Tk), Thiruvallur District   - 601 206.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1438,
+        13.3556,
+        80.1438,
+        13.3556
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_49ff",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1427,
+          13.0177,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 375,
+        "district": "Thiruvallur",
+        "name_of_th": "Little Flower Polytechnic College,   No.682  Lawrence Nagar, Moulivakkam, Porur,  Chennai, Thiruvallore District -  600  125.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1427,
+        13.0177,
+        80.1427,
+        13.0177
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a03",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0604,
+          13.1475,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 376,
+        "district": "Thiruvallur",
+        "name_of_th": "Aalim Muhammed Salegh Polytechnic College,  Nizara Educational Campus,  Muthapudupet Avadi  IAF, Chennai,  Thiruvallur District  -  600 055.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0604,
+        13.1475,
+        80.0604,
+        13.1475
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a07",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1127,
+          13.0852,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 377,
+        "district": "Thiruvallur",
+        "name_of_th": "S.A. Polytechnic College, Sundarasolavaram, Thiruverkadu (P.O), Chennai  - 600 077.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1127,
+        13.0852,
+        80.1127,
+        13.0852
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a0a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2706,
+          13.1642,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 379,
+        "district": "Thiruvallur",
+        "name_of_th": "CPCL Polytechnic College, Opposite SRF Company, Nedunchezhian Salai, Manali Chennai,  Thiruvallur District  - 600 068.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2706,
+        13.1642,
+        80.2706,
+        13.1642
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a0e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1664,
+          13.0512,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 380,
+        "district": "Thiruvallur",
+        "name_of_th": "Thiru Seven Hills Polytechnic College, Alapakkam Main Road, Maduravoyal,  Ambatur, Chennai, Thiruvallur District - 600 095",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1664,
+        13.0512,
+        80.1664,
+        13.0512
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a12",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.179,
+          13.0724,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 381,
+        "district": "Thiruvallur",
+        "name_of_th": "Thai Moogambigai  Polytechnic College,  Nerkundram (Mugappair), Ambattur (Tk), Chennai District -  600 107.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.179,
+        13.0724,
+        80.179,
+        13.0724
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a16",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1991,
+          13.1028,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 382,
+        "district": "Thiruvallur",
+        "name_of_th": "Saint Michaels Polytechnic College,  Santhosh Garden. Santhapuram, Vellanur, Avadi, Chennai -  600 062",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1991,
+        13.1028,
+        80.1991,
+        13.1028
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a19",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9931,
+          13.1183,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 383,
+        "district": "Thiruvallur",
+        "name_of_th": "Sriram Polytechnic College,  Perumalpattu Tiruvallur  Chennai -  602 024.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        79.9931,
+        13.1183,
+        79.9931,
+        13.1183
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a1d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.196,
+          13.1794,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 384,
+        "district": "Thiruvallur",
+        "name_of_th": "Sri Nallalaghu Nagar Polytechnic College,  Puzhal, ambattur (Tk), Chennai Thiruvallur  - 600 066",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.196,
+        13.1794,
+        80.196,
+        13.1794
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a21",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2942,
+          13.1576,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 385,
+        "district": "Thiruvallur",
+        "name_of_th": "V. Ramakrishna Polytechnic College,   Manali Road, Tiruvottriyur, Chennai - 600 019.",
+        "f_path": "Self_finance",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2942,
+        13.1576,
+        80.2942,
+        13.1576
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a26",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2492,
+          12.9936,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 411,
+        "district": "Chennai",
+        "name_of_th": "Dr. Dharmambal Govt. Polytechnic College for Women,  Rajiv Gandhi Salai, Tharamani, Chennai - 600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2492,
+        12.9936,
+        80.2492,
+        12.9936
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a2a",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2474,
+          13.0938,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 412,
+        "district": "Chennai",
+        "name_of_th": "Govt. Polytechnic College,  Subbarayan Main Road,  Nammalwarpet, Purasawalkam, Chennai - 600 012.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2474,
+        13.0938,
+        80.2474,
+        13.0938
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a2d",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2477,
+          12.9938,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 413,
+        "district": "Chennai",
+        "name_of_th": "State Institute of Commerce  Education,  Tharamani, Chennai - 600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2477,
+        12.9938,
+        80.2477,
+        12.9938
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a32",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.245,
+          12.9955,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 414,
+        "district": "Chennai",
+        "name_of_th": "Institute of  Leather Technology,  C.I.T Campus, Tharamani Chennai - 600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.245,
+        12.9955,
+        80.245,
+        12.9955
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a36",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2483,
+          12.9952,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 415,
+        "district": "Chennai",
+        "name_of_th": "Institute of Chemical Technology,CIT  Campus,   Tharamani, Chennai 600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2483,
+        12.9952,
+        80.2483,
+        12.9952
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a3b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2477,
+          12.9983,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 416,
+        "district": "Chennai",
+        "name_of_th": "Institute of PrintingTechnology,   CIT  Campus, Tharamani Chennai -  600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2477,
+        12.9983,
+        80.2477,
+        12.9983
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a40",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2472,
+          12.9998,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 418,
+        "district": "Chennai",
+        "name_of_th": "Central Polytechnic College,  Tharamani, Chennai  - 600 113.",
+        "f_path": "Govt_poly",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2472,
+        12.9998,
+        80.2472,
+        12.9998
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a43",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0537,
+          13.0371,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 431,
+        "district": "Thiruvallur",
+        "name_of_th": "A M K Technological Polytechnic College, Chennai-Bangalore Highway, Road Sembarambakkam, Thiruvallur District -  600 123.",
+        "f_path": "Govt_aided",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.0537,
+        13.0371,
+        80.0537,
+        13.0371
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a47",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.116,
+          13.1257,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 432,
+        "district": "Thiruvallur",
+        "name_of_th": "Murugappa Polytechnic College,  Sathyamurthy Nagar, Avadi  Chennai -  600 062",
+        "f_path": "Govt_aided",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.116,
+        13.1257,
+        80.116,
+        13.1257
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a4b",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1424,
+          12.8961,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 444,
+        "district": "Kanchipuram",
+        "name_of_th": "Bhaktavatsalam Polytechnic College,  Karaipettai, Kancheepuram  - 631 552",
+        "f_path": "Govt_aided",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.1424,
+        12.8961,
+        80.1424,
+        12.8961
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a4e",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2638,
+          13.0417,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 454,
+        "district": "Chennai",
+        "name_of_th": "Ramakrishna Mission Polytechnic College, 66, (Old No.101) P.S. Sivasami Salai, Mylapore,  Chennai - 600 004",
+        "f_path": "Govt_aided",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2638,
+        13.0417,
+        80.2638,
+        13.0417
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a51",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2635,
+          13.0874,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 455,
+        "district": "Chennai",
+        "name_of_th": "P.T.Lee Chengalvaraya Naicker Polytechnic College,  No:3&4 E.V.K. Sampath Salai, Vepery, Chennai  -  600 007",
+        "f_path": "Govt_aided",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2635,
+        13.0874,
+        80.2635,
+        13.0874
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a56",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2466,
+          13.0061,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 456,
+        "district": "Chennai",
+        "name_of_th": "Regional Labour  Institute,  NO.1,  Sardar Patel Road,  TTTI (P.O), Adyar, Chennai - 600 113.",
+        "f_path": "Affiation",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2466,
+        13.0061,
+        80.2466,
+        13.0061
+      ]
+    },
+    {
+      "type": "Feature",
+      "id": "poly_technical_college.fid--21a93b3a_1a269c88ff4_4a59",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2471,
+          12.9934,
+          0
+        ]
+      },
+      "geometry_name": "the_geom",
+      "properties": {
+        "layer_id": 1114,
+        "tngis_id": null,
+        "object_id": 457,
+        "district": "Chennai",
+        "name_of_th": "M.G.R. Govt. Film And Television   Institute,  C.I.T Campus, Tharamanai, Chennai -600 113",
+        "f_path": "Affiation",
+        "name": null,
+        "dept_code": null,
+        "status": true,
+        "created_by": null
+      },
+      "bbox": [
+        80.2471,
+        12.9934,
+        80.2471,
+        12.9934
+      ]
+    }
+  ],
+  "totalFeatures": 47,
+  "numberMatched": 47,
+  "numberReturned": 47,
+  "timeStamp": "2026-12-12T10:24:41.590Z",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::4326"
+    }
+  },
+  "bbox": [
+    79.7231,
+    12.6118,
+    80.2942,
+    13.3556
+  ]
+}

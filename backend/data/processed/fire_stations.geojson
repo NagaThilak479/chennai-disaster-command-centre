@@ -1,0 +1,3367 @@
+{
+  "type": "FeatureCollection",
+  "name": "chennai_fire_stations",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2858,
+          13.0867
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:111",
+        "facility_id": "TNGIS-FIRE_STATIONS-111",
+        "layer": "fire_stations",
+        "name": "Esplanade Fire station",
+        "alt_names": "[\"Esplanade Fire Station\"]",
+        "address": "Purasaivakkam, Chennai",
+        "latitude": 13.0867,
+        "longitude": 80.2858,
+        "district": "Chennai",
+        "taluk": "Purasaivakkam",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W60",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 60",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "111",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "MULTI_SOURCE_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2617,
+          13.0686
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:134",
+        "facility_id": "TNGIS-FIRE_STATIONS-134",
+        "layer": "fire_stations",
+        "name": "Egmore fire and rescue station",
+        "alt_names": "[\"Egmore fire and Rescue station\"]",
+        "address": "Egmore, Chennai",
+        "latitude": 13.0686,
+        "longitude": 80.2617,
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W61",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 61",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "134",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "MULTI_SOURCE_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9077,
+          13.1379
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:156",
+        "facility_id": "TNGIS-FIRE_STATIONS-156",
+        "layer": "fire_stations",
+        "name": "Thiruvallur Fire Station",
+        "alt_names": "[\"Thiruvallur fire station\"]",
+        "address": "Tiruvallur",
+        "latitude": 13.1379,
+        "longitude": 79.9077,
+        "district": "Tiruvallur",
+        "taluk": "Tiruvallur",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5698",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "156",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "MULTI_SOURCE_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2614,
+          13.0685
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:107",
+        "facility_id": "TNGIS-FIRE_STATIONS-107",
+        "layer": "fire_stations",
+        "name": "Directorate Tamilnadu Fire And Rescue Services",
+        "alt_names": null,
+        "address": "Egmore, Chennai",
+        "latitude": 13.0685,
+        "longitude": 80.2614,
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W61",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 61",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "107",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2612,
+          13.0687
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:108",
+        "facility_id": "TNGIS-FIRE_STATIONS-108",
+        "layer": "fire_stations",
+        "name": "Joint Director Northern Region- TNFRS Fire & Rescue Station",
+        "alt_names": null,
+        "address": "Egmore, Chennai",
+        "latitude": 13.0687,
+        "longitude": 80.2612,
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W61",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 61",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "108",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1336,
+          12.9436
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:109",
+        "facility_id": "TNGIS-FIRE_STATIONS-109",
+        "layer": "fire_stations",
+        "name": "State Training Center Tamilnadu Fire and Rescue Service",
+        "alt_names": null,
+        "address": "Tambaram, Chengalpattu",
+        "latitude": 12.9436,
+        "longitude": 80.1336,
+        "district": "Chengalpattu",
+        "taluk": "Tambaram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5703",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "109",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1336,
+          12.9437
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:110",
+        "facility_id": "TNGIS-FIRE_STATIONS-110",
+        "layer": "fire_stations",
+        "name": "Joint Director - STC, TNFRS Fire & Rescue Station",
+        "alt_names": null,
+        "address": "Tambaram, Chengalpattu",
+        "latitude": 12.9437,
+        "longitude": 80.1336,
+        "district": "Chengalpattu",
+        "taluk": "Tambaram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5703",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "110",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2963,
+          13.1134
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:112",
+        "facility_id": "TNGIS-FIRE_STATIONS-112",
+        "layer": "fire_stations",
+        "name": "Royapuram fireÂ  station",
+        "alt_names": null,
+        "address": "Tondiarpet, Chennai",
+        "latitude": 13.1134,
+        "longitude": 80.2963,
+        "district": "Chennai",
+        "taluk": "Tondiarpet",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W50",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 50",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "112",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2744,
+          13.1024
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:113",
+        "facility_id": "TNGIS-FIRE_STATIONS-113",
+        "layer": "fire_stations",
+        "name": "Washermanpet Firestation",
+        "alt_names": null,
+        "address": "Purasaivakkam, Chennai",
+        "latitude": 13.1024,
+        "longitude": 80.2744,
+        "district": "Chennai",
+        "taluk": "Purasaivakkam",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W53",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 53",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "113",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2385,
+          13.121
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:114",
+        "facility_id": "TNGIS-FIRE_STATIONS-114",
+        "layer": "fire_stations",
+        "name": "Sembium Fire Station",
+        "alt_names": null,
+        "address": "Perambur, Chennai",
+        "latitude": 13.121,
+        "longitude": 80.2385,
+        "district": "Chennai",
+        "taluk": "Perambur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVI-W68",
+        "zone": "Zone VI - THIRU-VI-KA-NAGAR",
+        "ward": "Ward 68",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "114",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2872,
+          13.1223
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:115",
+        "facility_id": "TNGIS-FIRE_STATIONS-115",
+        "layer": "fire_stations",
+        "name": "Tondairpet Fire Station",
+        "alt_names": null,
+        "address": "Tondiarpet, Chennai",
+        "latitude": 13.1223,
+        "longitude": 80.2872,
+        "district": "Chennai",
+        "taluk": "Tondiarpet",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W49",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 49",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "115",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2725,
+          13.1264
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:116",
+        "facility_id": "TNGIS-FIRE_STATIONS-116",
+        "layer": "fire_stations",
+        "name": "Korukkupet Fire Station",
+        "alt_names": null,
+        "address": "Tondiarpet, Chennai",
+        "latitude": 13.1264,
+        "longitude": 80.2725,
+        "district": "Chennai",
+        "taluk": "Tondiarpet",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIV-W41",
+        "zone": "Zone IV - TONDIARPET",
+        "ward": "Ward 41",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "116",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2657,
+          13.1229
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:117",
+        "facility_id": "TNGIS-FIRE_STATIONS-117",
+        "layer": "fire_stations",
+        "name": "Voc Fire Station",
+        "alt_names": null,
+        "address": "Perambur, Chennai",
+        "latitude": 13.1229,
+        "longitude": 80.2657,
+        "district": "Chennai",
+        "taluk": "Perambur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIV-W37",
+        "zone": "Zone IV - TONDIARPET",
+        "ward": "Ward 37",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "117",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2862,
+          13.0788
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:118",
+        "facility_id": "TNGIS-FIRE_STATIONS-118",
+        "layer": "fire_stations",
+        "name": "Secretariat Fire station",
+        "alt_names": null,
+        "address": "Purasaivakkam, Chennai",
+        "latitude": 13.0788,
+        "longitude": 80.2862,
+        "district": "Chennai",
+        "taluk": "Purasaivakkam",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W60",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 60",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "118",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2555,
+          13.1136
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:119",
+        "facility_id": "TNGIS-FIRE_STATIONS-119",
+        "layer": "fire_stations",
+        "name": "Vyasarpadi Fire Station",
+        "alt_names": null,
+        "address": "Perambur, Chennai",
+        "latitude": 13.1136,
+        "longitude": 80.2555,
+        "district": "Chennai",
+        "taluk": "Perambur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIV-W45",
+        "zone": "Zone IV - TONDIARPET",
+        "ward": "Ward 45",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "119",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2113,
+          13.0352
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:120",
+        "facility_id": "TNGIS-FIRE_STATIONS-120",
+        "layer": "fire_stations",
+        "name": "Ashok nagar fire station",
+        "alt_names": null,
+        "address": "Mambalam, Chennai",
+        "latitude": 13.0352,
+        "longitude": 80.2113,
+        "district": "Chennai",
+        "taluk": "Mambalam",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZX-W132",
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 132",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "120",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2127,
+          13.0123
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:121",
+        "facility_id": "TNGIS-FIRE_STATIONS-121",
+        "layer": "fire_stations",
+        "name": "Guindy Fire Station",
+        "alt_names": null,
+        "address": "Guindy, Chennai",
+        "latitude": 13.0123,
+        "longitude": 80.2127,
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXIII-W170",
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 170",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "121",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2778,
+          13.0432
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:122",
+        "facility_id": "TNGIS-FIRE_STATIONS-122",
+        "layer": "fire_stations",
+        "name": "Mylapore Fire Station",
+        "alt_names": null,
+        "address": "Mylapore, Chennai",
+        "latitude": 13.0432,
+        "longitude": 80.2778,
+        "district": "Chennai",
+        "taluk": "Mylapore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIX-W125",
+        "zone": "Zone IX - TEYNAMPET",
+        "ward": "Ward 125",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "122",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2245,
+          13.0066
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:123",
+        "facility_id": "TNGIS-FIRE_STATIONS-123",
+        "layer": "fire_stations",
+        "name": "Raj Bhavan Fire Station",
+        "alt_names": null,
+        "address": "Guindy, Chennai",
+        "latitude": 13.0066,
+        "longitude": 80.2245,
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXIII-W174",
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 174",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "123",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2376,
+          13.0294
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:124",
+        "facility_id": "TNGIS-FIRE_STATIONS-124",
+        "layer": "fire_stations",
+        "name": "Saidapet, fire station",
+        "alt_names": null,
+        "address": "Guindy, Chennai",
+        "latitude": 13.0294,
+        "longitude": 80.2376,
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXIII-W171",
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 171",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "124",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2491,
+          13.0475
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:125",
+        "facility_id": "TNGIS-FIRE_STATIONS-125",
+        "layer": "fire_stations",
+        "name": "Teynampet Fire Station",
+        "alt_names": null,
+        "address": "Guindy, Chennai",
+        "latitude": 13.0475,
+        "longitude": 80.2491,
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIX-W118",
+        "zone": "Zone IX - TEYNAMPET",
+        "ward": "Ward 118",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "125",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2598,
+          12.9853
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:126",
+        "facility_id": "TNGIS-FIRE_STATIONS-126",
+        "layer": "fire_stations",
+        "name": "Thiruvanmiyur Fire Station",
+        "alt_names": null,
+        "address": "Velacheri, Chennai",
+        "latitude": 12.9853,
+        "longitude": 80.2598,
+        "district": "Chennai",
+        "taluk": "Velacheri",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXIII-W182",
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 182",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "126",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1337,
+          12.944
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:127",
+        "facility_id": "TNGIS-FIRE_STATIONS-127",
+        "layer": "fire_stations",
+        "name": "Tambaram Fire Station",
+        "alt_names": null,
+        "address": "Tambaram, Chengalpattu",
+        "latitude": 12.944,
+        "longitude": 80.1337,
+        "district": "Chengalpattu",
+        "taluk": "Tambaram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5703",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "127",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2303,
+          13.0358
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:128",
+        "facility_id": "TNGIS-FIRE_STATIONS-128",
+        "layer": "fire_stations",
+        "name": "T Nagar firestation",
+        "alt_names": null,
+        "address": "Guindy, Chennai",
+        "latitude": 13.0358,
+        "longitude": 80.2303,
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZX-W136",
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 136",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "128",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1925,
+          12.9152
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:129",
+        "facility_id": "TNGIS-FIRE_STATIONS-129",
+        "layer": "fire_stations",
+        "name": "Medavakkam Fire Station",
+        "alt_names": null,
+        "address": "Tambaram, Chengalpattu",
+        "latitude": 12.9152,
+        "longitude": 80.1925,
+        "district": "Chengalpattu",
+        "taluk": "Tambaram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5703",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "129",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2276,
+          12.9768
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:130",
+        "facility_id": "TNGIS-FIRE_STATIONS-130",
+        "layer": "fire_stations",
+        "name": "FIRE SERVICE VELACHERY",
+        "alt_names": null,
+        "address": "Velacheri, Chennai",
+        "latitude": 12.9768,
+        "longitude": 80.2276,
+        "district": "Chennai",
+        "taluk": "Velacheri",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXIII-W179",
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 179",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "130",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2412,
+          12.9485
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:131",
+        "facility_id": "TNGIS-FIRE_STATIONS-131",
+        "layer": "fire_stations",
+        "name": "Thuraipakkam Fire Station",
+        "alt_names": null,
+        "address": "Sholinganallur, Chennai",
+        "latitude": 12.9485,
+        "longitude": 80.2412,
+        "district": "Chennai",
+        "taluk": "Sholinganallur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXV-W193",
+        "zone": "Zone XV - SOZHINGANALLUR",
+        "ward": "Ward 193",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "131",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2436,
+          13.078
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:132",
+        "facility_id": "TNGIS-FIRE_STATIONS-132",
+        "layer": "fire_stations",
+        "name": "District Fire Office- CentralÂ",
+        "alt_names": null,
+        "address": "Egmore, Chennai",
+        "latitude": 13.078,
+        "longitude": 80.2436,
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVIII-W103",
+        "zone": "Zone VIII - ANNANAGAR",
+        "ward": "Ward 103",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "132",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2628,
+          13.0858
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:133",
+        "facility_id": "TNGIS-FIRE_STATIONS-133",
+        "layer": "fire_stations",
+        "name": "Vepery fire station",
+        "alt_names": null,
+        "address": "Purasaivakkam, Chennai",
+        "latitude": 13.0858,
+        "longitude": 80.2628,
+        "district": "Chennai",
+        "taluk": "Purasaivakkam",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W58",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 58",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "133",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2731,
+          13.0674
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:135",
+        "facility_id": "TNGIS-FIRE_STATIONS-135",
+        "layer": "fire_stations",
+        "name": "Triplicane Fire Station",
+        "alt_names": null,
+        "address": "Mylapore, Chennai",
+        "latitude": 13.0674,
+        "longitude": 80.2731,
+        "district": "Chennai",
+        "taluk": "Mylapore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZV-W59",
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 59",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "135",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1951,
+          13.0694
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:136",
+        "facility_id": "TNGIS-FIRE_STATIONS-136",
+        "layer": "fire_stations",
+        "name": "Koyambedu fire station",
+        "alt_names": null,
+        "address": "Aminjikarai, Chennai",
+        "latitude": 13.0694,
+        "longitude": 80.1951,
+        "district": "Chennai",
+        "taluk": "Aminjikarai",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZX-W127",
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 127",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "136",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1874,
+          13.0854
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:137",
+        "facility_id": "TNGIS-FIRE_STATIONS-137",
+        "layer": "fire_stations",
+        "name": "JJ Nagar Fire station",
+        "alt_names": null,
+        "address": "Ambattur, Chennai",
+        "latitude": 13.0854,
+        "longitude": 80.1874,
+        "district": "Chennai",
+        "taluk": "Ambattur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVII-W93",
+        "zone": "Zone VII - AMBATTUR",
+        "ward": "Ward 93",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "137",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2,
+          13.106
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:138",
+        "facility_id": "TNGIS-FIRE_STATIONS-138",
+        "layer": "fire_stations",
+        "name": "Villivakkam Fire Station",
+        "alt_names": null,
+        "address": "Aminjikarai, Chennai",
+        "latitude": 13.106,
+        "longitude": 80.2,
+        "district": "Chennai",
+        "taluk": "Aminjikarai",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVIII-W94",
+        "zone": "Zone VIII - ANNANAGAR",
+        "ward": "Ward 94",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "138",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1552,
+          13.0608
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:139",
+        "facility_id": "TNGIS-FIRE_STATIONS-139",
+        "layer": "fire_stations",
+        "name": "Maduravoyal Fire station",
+        "alt_names": null,
+        "address": "Poonamallee, Tiruvallur",
+        "latitude": 13.0608,
+        "longitude": 80.1552,
+        "district": "Tiruvallur",
+        "taluk": "Poonamallee",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5699",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "139",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1737,
+          13.0349
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:140",
+        "facility_id": "TNGIS-FIRE_STATIONS-140",
+        "layer": "fire_stations",
+        "name": "Virugambakkam Fire Station",
+        "alt_names": null,
+        "address": "Maduravoyal, Chennai",
+        "latitude": 13.0349,
+        "longitude": 80.1737,
+        "district": "Chennai",
+        "taluk": "Maduravoyal",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZXI-W154",
+        "zone": "Zone XI - VALASARAVAKKAM",
+        "ward": "Ward 154",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "140",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2866,
+          13.0594
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:141",
+        "facility_id": "TNGIS-FIRE_STATIONS-141",
+        "layer": "fire_stations",
+        "name": "Marina fire station , marine rescue force",
+        "alt_names": null,
+        "address": "Mylapore, Chennai",
+        "latitude": 13.0594,
+        "longitude": 80.2866,
+        "district": "Chennai",
+        "taluk": "Mylapore",
+        "locality": null,
+        "admin_boundary_id": "LGD-568-7170",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "141",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2205,
+          13.0829
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:142",
+        "facility_id": "TNGIS-FIRE_STATIONS-142",
+        "layer": "fire_stations",
+        "name": "Anna Nagar Fire Station",
+        "alt_names": null,
+        "address": "Aminjikarai, Chennai",
+        "latitude": 13.0829,
+        "longitude": 80.2205,
+        "district": "Chennai",
+        "taluk": "Aminjikarai",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVIII-W101",
+        "zone": "Zone VIII - ANNANAGAR",
+        "ward": "Ward 101",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "142",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1643,
+          13.0954
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:143",
+        "facility_id": "TNGIS-FIRE_STATIONS-143",
+        "layer": "fire_stations",
+        "name": "District Fire Office- Suburban",
+        "alt_names": null,
+        "address": "Ambattur, Chennai",
+        "latitude": 13.0954,
+        "longitude": 80.1643,
+        "district": "Chennai",
+        "taluk": "Ambattur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVII-W86",
+        "zone": "Zone VII - AMBATTUR",
+        "ward": "Ward 86",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "143",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1643,
+          13.0954
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:144",
+        "facility_id": "TNGIS-FIRE_STATIONS-144",
+        "layer": "fire_stations",
+        "name": "Ambattur Estate Fire Station",
+        "alt_names": null,
+        "address": "Ambattur, Chennai",
+        "latitude": 13.0954,
+        "longitude": 80.1643,
+        "district": "Chennai",
+        "taluk": "Ambattur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVII-W86",
+        "zone": "Zone VII - AMBATTUR",
+        "ward": "Ward 86",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "144",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1064,
+          13.1113
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:145",
+        "facility_id": "TNGIS-FIRE_STATIONS-145",
+        "layer": "fire_stations",
+        "name": "Avadi Fire station",
+        "alt_names": null,
+        "address": "Avadi, Tiruvallur",
+        "latitude": 13.1113,
+        "longitude": 80.1064,
+        "district": "Tiruvallur",
+        "taluk": "Avadi",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-6621",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "145",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3272,
+          13.2513
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:146",
+        "facility_id": "TNGIS-FIRE_STATIONS-146",
+        "layer": "fire_stations",
+        "name": "Athipattu state 1 Fire Station",
+        "alt_names": null,
+        "address": "Ponneri, Tiruvallur",
+        "latitude": 13.2513,
+        "longitude": 80.3272,
+        "district": "Tiruvallur",
+        "taluk": "Ponneri",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5694",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "146",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2642,
+          13.1625
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:147",
+        "facility_id": "TNGIS-FIRE_STATIONS-147",
+        "layer": "fire_stations",
+        "name": "Manali Fire Station",
+        "alt_names": null,
+        "address": "Thiruvottiyur, Chennai",
+        "latitude": 13.1625,
+        "longitude": 80.2642,
+        "district": "Chennai",
+        "taluk": "Thiruvottiyur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZII-W21",
+        "zone": "Zone II - MANALI",
+        "ward": "Ward 21",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "147",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3115,
+          13.1968
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:148",
+        "facility_id": "TNGIS-FIRE_STATIONS-148",
+        "layer": "fire_stations",
+        "name": "Ennore Fire Station",
+        "alt_names": null,
+        "address": "Thiruvottiyur, Chennai",
+        "latitude": 13.1968,
+        "longitude": 80.3115,
+        "district": "Chennai",
+        "taluk": "Thiruvottiyur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZI-W3",
+        "zone": "Zone I - THIRUVOTTIYUR",
+        "ward": "Ward 3",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "148",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3114,
+          13.1993
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:149",
+        "facility_id": "TNGIS-FIRE_STATIONS-149",
+        "layer": "fire_stations",
+        "name": "Ennore fire station (TNFRS)",
+        "alt_names": null,
+        "address": "Thiruvottiyur, Chennai",
+        "latitude": 13.1993,
+        "longitude": 80.3114,
+        "district": "Chennai",
+        "taluk": "Thiruvottiyur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZI-W3",
+        "zone": "Zone I - THIRUVOTTIYUR",
+        "ward": "Ward 3",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "149",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3046,
+          13.1563
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:150",
+        "facility_id": "TNGIS-FIRE_STATIONS-150",
+        "layer": "fire_stations",
+        "name": "Tiruvottiyur Fire station",
+        "alt_names": null,
+        "address": "Thiruvottiyur, Chennai",
+        "latitude": 13.1563,
+        "longitude": 80.3046,
+        "district": "Chennai",
+        "taluk": "Thiruvottiyur",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZI-W11",
+        "zone": "Zone I - THIRUVOTTIYUR",
+        "ward": "Ward 11",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "150",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.116,
+          13.0452
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:151",
+        "facility_id": "TNGIS-FIRE_STATIONS-151",
+        "layer": "fire_stations",
+        "name": "Ponnmalli fire station",
+        "alt_names": null,
+        "address": "Poonamallee, Tiruvallur",
+        "latitude": 13.0452,
+        "longitude": 80.116,
+        "district": "Tiruvallur",
+        "taluk": "Poonamallee",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5699",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "151",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1867,
+          13.1963
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:152",
+        "facility_id": "TNGIS-FIRE_STATIONS-152",
+        "layer": "fire_stations",
+        "name": "Redhills fire station",
+        "alt_names": null,
+        "address": "Ponneri, Tiruvallur",
+        "latitude": 13.1963,
+        "longitude": 80.1867,
+        "district": "Tiruvallur",
+        "taluk": "Ponneri",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5694",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "152",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.3316,
+          13.2575
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:153",
+        "facility_id": "TNGIS-FIRE_STATIONS-153",
+        "layer": "fire_stations",
+        "name": "Athipattu stage 2 fire station",
+        "alt_names": null,
+        "address": "Ponneri, Tiruvallur",
+        "latitude": 13.2575,
+        "longitude": 80.3316,
+        "district": "Tiruvallur",
+        "taluk": "Ponneri",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5694",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "153",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2412,
+          13.155
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:154",
+        "facility_id": "TNGIS-FIRE_STATIONS-154",
+        "layer": "fire_stations",
+        "name": "Madhavaram fire stationÂ",
+        "alt_names": null,
+        "address": "Madhavaram, Chennai",
+        "latitude": 13.155,
+        "longitude": 80.2412,
+        "district": "Chennai",
+        "taluk": "Madhavaram",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZIII-W27",
+        "zone": "Zone III - MADHAVARAM",
+        "ward": "Ward 27",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "154",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.915,
+          13.1209
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:155",
+        "facility_id": "TNGIS-FIRE_STATIONS-155",
+        "layer": "fire_stations",
+        "name": "District Fire Office-Thiruvallur",
+        "alt_names": null,
+        "address": "Tiruvallur",
+        "latitude": 13.1209,
+        "longitude": 79.915,
+        "district": "Tiruvallur",
+        "taluk": "Tiruvallur",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5698",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "155",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1352,
+          13.4155
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:157",
+        "facility_id": "TNGIS-FIRE_STATIONS-157",
+        "layer": "fire_stations",
+        "name": "Gummidipundi fire station",
+        "alt_names": null,
+        "address": "Gummidipoondi, Tiruvallur",
+        "latitude": 13.4155,
+        "longitude": 80.1352,
+        "district": "Tiruvallur",
+        "taluk": "Gummidipoondi",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5693",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "157",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1112,
+          13.4114
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:158",
+        "facility_id": "TNGIS-FIRE_STATIONS-158",
+        "layer": "fire_stations",
+        "name": "Gummidipoondi sipcotÂ  FIRE STATION",
+        "alt_names": null,
+        "address": "Gummidipoondi, Tiruvallur",
+        "latitude": 13.4114,
+        "longitude": 80.1112,
+        "district": "Tiruvallur",
+        "taluk": "Gummidipoondi",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5693",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "158",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.8159,
+          13.0396
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:160",
+        "facility_id": "TNGIS-FIRE_STATIONS-160",
+        "layer": "fire_stations",
+        "name": "Perambakkam Fire Station",
+        "alt_names": null,
+        "address": "Tiruvallur",
+        "latitude": 13.0396,
+        "longitude": 79.8159,
+        "district": "Tiruvallur",
+        "taluk": "Tiruvallur",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5698",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "160",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1977,
+          13.3471
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:161",
+        "facility_id": "TNGIS-FIRE_STATIONS-161",
+        "layer": "fire_stations",
+        "name": "Ponneri Fire station",
+        "alt_names": null,
+        "address": "Ponneri, Tiruvallur",
+        "latitude": 13.3471,
+        "longitude": 80.1977,
+        "district": "Tiruvallur",
+        "taluk": "Ponneri",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5694",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "161",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9657,
+          13.1184
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:162",
+        "facility_id": "TNGIS-FIRE_STATIONS-162",
+        "layer": "fire_stations",
+        "name": "Thirur Fire stationÂ",
+        "alt_names": null,
+        "address": "Tiruvallur",
+        "latitude": 13.1184,
+        "longitude": 79.9657,
+        "district": "Tiruvallur",
+        "taluk": "Tiruvallur",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5698",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "162",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9899,
+          13.3732
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:164",
+        "facility_id": "TNGIS-FIRE_STATIONS-164",
+        "layer": "fire_stations",
+        "name": "Thervoykandigai Fire StationÂ",
+        "alt_names": null,
+        "address": "Gummidipoondi, Tiruvallur",
+        "latitude": 13.3732,
+        "longitude": 79.9899,
+        "district": "Tiruvallur",
+        "taluk": "Gummidipoondi",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5693",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "164",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9599,
+          12.9755
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:166",
+        "facility_id": "TNGIS-FIRE_STATIONS-166",
+        "layer": "fire_stations",
+        "name": "Fire Station, Sriperumbudur",
+        "alt_names": null,
+        "address": "Sriperumbudur, Kancheepuram",
+        "latitude": 12.9755,
+        "longitude": 79.9599,
+        "district": "Kancheepuram",
+        "taluk": "Sriperumbudur",
+        "locality": null,
+        "admin_boundary_id": "LGD-574-5702",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "166",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.7864,
+          12.6128
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:167",
+        "facility_id": "TNGIS-FIRE_STATIONS-167",
+        "layer": "fire_stations",
+        "name": "Uthiramerur Fire Control Station",
+        "alt_names": null,
+        "address": "Uthiramerur, Kancheepuram",
+        "latitude": 12.6128,
+        "longitude": 79.7864,
+        "district": "Kancheepuram",
+        "taluk": "Uthiramerur",
+        "locality": null,
+        "admin_boundary_id": "LGD-574-5708",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "167",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.996,
+          13.0038
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:168",
+        "facility_id": "TNGIS-FIRE_STATIONS-168",
+        "layer": "fire_stations",
+        "name": "Irungattukottai Fire Station",
+        "alt_names": null,
+        "address": "Sriperumbudur, Kancheepuram",
+        "latitude": 13.0038,
+        "longitude": 79.996,
+        "district": "Kancheepuram",
+        "taluk": "Sriperumbudur",
+        "locality": null,
+        "admin_boundary_id": "LGD-574-5702",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "168",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9773,
+          12.6728
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:169",
+        "facility_id": "TNGIS-FIRE_STATIONS-169",
+        "layer": "fire_stations",
+        "name": "Chengalpattu Fire Station",
+        "alt_names": null,
+        "address": "Chengalpattu",
+        "latitude": 12.6728,
+        "longitude": 79.9773,
+        "district": "Chengalpattu",
+        "taluk": "Chengalpattu",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5706",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "169",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          79.9806,
+          12.6869
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:170",
+        "facility_id": "TNGIS-FIRE_STATIONS-170",
+        "layer": "fire_stations",
+        "name": "District Fire Office- Chengalpattu",
+        "alt_names": null,
+        "address": "Chengalpattu",
+        "latitude": 12.6869,
+        "longitude": 79.9806,
+        "district": "Chengalpattu",
+        "taluk": "Chengalpattu",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5706",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "170",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0019,
+          12.7296
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:173",
+        "facility_id": "TNGIS-FIRE_STATIONS-173",
+        "layer": "fire_stations",
+        "name": "Mahindra World City Fire Station",
+        "alt_names": null,
+        "address": "Chengalpattu",
+        "latitude": 12.7296,
+        "longitude": 80.0019,
+        "district": "Chengalpattu",
+        "taluk": "Chengalpattu",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5706",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "173",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0297,
+          12.79
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:174",
+        "facility_id": "TNGIS-FIRE_STATIONS-174",
+        "layer": "fire_stations",
+        "name": "Maraimalai Nagar Fire Station",
+        "alt_names": null,
+        "address": "Chengalpattu",
+        "latitude": 12.79,
+        "longitude": 80.0297,
+        "district": "Chengalpattu",
+        "taluk": "Chengalpattu",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5706",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "174",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2223,
+          12.8308
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:175",
+        "facility_id": "TNGIS-FIRE_STATIONS-175",
+        "layer": "fire_stations",
+        "name": "Siruseri SIPCOT Fire Station",
+        "alt_names": null,
+        "address": "Thiruporur, Chengalpattu",
+        "latitude": 12.8308,
+        "longitude": 80.2223,
+        "district": "Chengalpattu",
+        "taluk": "Thiruporur",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5958",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "175",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1945,
+          12.6278
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:176",
+        "facility_id": "TNGIS-FIRE_STATIONS-176",
+        "layer": "fire_stations",
+        "name": "Mamallapuram fire and rescue station",
+        "alt_names": null,
+        "address": "Tirukalukundram, Chengalpattu",
+        "latitude": 12.6278,
+        "longitude": 80.1945,
+        "district": "Chengalpattu",
+        "taluk": "Tirukalukundram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5709",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "176",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.0749,
+          12.5907
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:178",
+        "facility_id": "TNGIS-FIRE_STATIONS-178",
+        "layer": "fire_stations",
+        "name": "Thirukazhukundram Fire StationÂ",
+        "alt_names": null,
+        "address": "Tirukalukundram, Chengalpattu",
+        "latitude": 12.5907,
+        "longitude": 80.0749,
+        "district": "Chengalpattu",
+        "taluk": "Tirukalukundram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5709",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "178",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2192,
+          13.1171
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:207",
+        "facility_id": "TNGIS-FIRE_STATIONS-207",
+        "layer": "fire_stations",
+        "name": "kolathur fire station",
+        "alt_names": null,
+        "address": "Ayanavaram, Chennai",
+        "latitude": 13.1171,
+        "longitude": 80.2192,
+        "district": "Chennai",
+        "taluk": "Ayanavaram",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVI-W65",
+        "zone": "Zone VI - THIRU-VI-KA-NAGAR",
+        "ward": "Ward 65",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "207",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.1929,
+          12.739
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:208",
+        "facility_id": "TNGIS-FIRE_STATIONS-208",
+        "layer": "fire_stations",
+        "name": "Kalavakkam Fire Station",
+        "alt_names": null,
+        "address": "Thiruporur, Chengalpattu",
+        "latitude": 12.739,
+        "longitude": 80.1929,
+        "district": "Chengalpattu",
+        "taluk": "Thiruporur",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5958",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "208",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.2437,
+          13.078
+        ]
+      },
+      "properties": {
+        "geo_id": "tngis:fire_stations:213",
+        "facility_id": "TNGIS-FIRE_STATIONS-213",
+        "layer": "fire_stations",
+        "name": "Kilpauk Fire Station",
+        "alt_names": null,
+        "address": "Egmore, Chennai",
+        "latitude": 13.078,
+        "longitude": 80.2437,
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "locality": null,
+        "admin_boundary_id": "GCC-ZVIII-W103",
+        "zone": "Zone VIII - ANNANAGAR",
+        "ward": "Ward 103",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "subcategory": "Fire & Rescue Station",
+        "geometry_type": "Point",
+        "management_type": null,
+        "capacity": null,
+        "source": "Tamil Nadu TNGIS / TNFRS Fire & Rescue",
+        "source_record_id": "213",
+        "license": "Government of Tamil Nadu TNGIS Open Data",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": "2026-12-12",
+        "data_classification": "REAL DATA (OFFICIAL_TNGIS)",
+        "verification_status": "OFFICIAL_TNGIS_VERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.235682,
+          13.063776
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:node/264480826",
+        "layer": "fire_stations",
+        "name": "Unnamed fire_station (node/264480826)",
+        "address": null,
+        "latitude": 13.063776,
+        "longitude": 80.235682,
+        "zone": "Zone IX - TEYNAMPET",
+        "ward": "Ward 110",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Egmore",
+        "admin_boundary_id": "GCC-ZIX-W110"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.249119,
+          13.047447
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:node/302899362",
+        "layer": "fire_stations",
+        "name": "Teynampet FS",
+        "address": null,
+        "latitude": 13.047447,
+        "longitude": 80.249119,
+        "zone": "Zone IX - TEYNAMPET",
+        "ward": "Ward 118",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "admin_boundary_id": "GCC-ZIX-W118"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.230692,
+          13.035131
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:node/2427727851",
+        "layer": "fire_stations",
+        "name": "Unnamed fire_station (node/2427727851)",
+        "address": null,
+        "latitude": 13.035131,
+        "longitude": 80.230692,
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 141",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "admin_boundary_id": "GCC-ZX-W141"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.227634,
+          12.976853
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:node/5354315736",
+        "layer": "fire_stations",
+        "name": "Fire service station;Fire Force Service center",
+        "address": "Thiruvallur Street, 600042",
+        "latitude": 12.976853,
+        "longitude": 80.227634,
+        "zone": "Zone XIII - ADYAR",
+        "ward": "Ward 179",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Velacheri",
+        "admin_boundary_id": "GCC-ZXIII-W179"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.278118,
+              13.04322
+            ],
+            [
+              80.277701,
+              13.043215
+            ],
+            [
+              80.277653,
+              13.043186
+            ],
+            [
+              80.27732,
+              13.042829
+            ],
+            [
+              80.277426,
+              13.042658
+            ],
+            [
+              80.27798,
+              13.042728
+            ],
+            [
+              80.278118,
+              13.04322
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/211274291",
+        "layer": "fire_stations",
+        "name": "Unnamed fire_station (way/211274291)",
+        "address": null,
+        "latitude": 13.043008,
+        "longitude": 80.277759,
+        "zone": "Zone IX - TEYNAMPET",
+        "ward": "Ward 125",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Mylapore",
+        "admin_boundary_id": "GCC-ZIX-W125"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.230482,
+              13.035389
+            ],
+            [
+              80.230428,
+              13.035223
+            ],
+            [
+              80.230481,
+              13.035179
+            ],
+            [
+              80.23052,
+              13.035128
+            ],
+            [
+              80.230547,
+              13.035069
+            ],
+            [
+              80.230764,
+              13.035035
+            ],
+            [
+              80.230823,
+              13.035309
+            ],
+            [
+              80.230676,
+              13.035343
+            ],
+            [
+              80.230631,
+              13.035127
+            ],
+            [
+              80.230605,
+              13.035134
+            ],
+            [
+              80.230572,
+              13.035198
+            ],
+            [
+              80.230516,
+              13.035248
+            ],
+            [
+              80.230552,
+              13.035373
+            ],
+            [
+              80.230482,
+              13.035389
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/217731034",
+        "layer": "fire_stations",
+        "name": "Fire and Rescue station",
+        "address": null,
+        "latitude": 13.035225,
+        "longitude": 80.230577,
+        "zone": "Zone X - KODAMBAKKAM",
+        "ward": "Ward 136",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Guindy",
+        "admin_boundary_id": "GCC-ZX-W136"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.165613,
+              12.992451
+            ],
+            [
+              80.166363,
+              12.992729
+            ],
+            [
+              80.166432,
+              12.992555
+            ],
+            [
+              80.165681,
+              12.992276
+            ],
+            [
+              80.165613,
+              12.992451
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/620705901",
+        "layer": "fire_stations",
+        "name": "Chennai International Airport Fire Station 2",
+        "address": null,
+        "latitude": 12.992492,
+        "longitude": 80.16594,
+        "zone": "Zone XII - ALANDUR",
+        "ward": "Ward 159",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Alandur",
+        "admin_boundary_id": "GCC-ZXII-W159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.296344,
+              13.113421
+            ],
+            [
+              80.296441,
+              13.113398
+            ],
+            [
+              80.296407,
+              13.11326
+            ],
+            [
+              80.296368,
+              13.113269
+            ],
+            [
+              80.296362,
+              13.113243
+            ],
+            [
+              80.296303,
+              13.113257
+            ],
+            [
+              80.296344,
+              13.113421
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/1075921840",
+        "layer": "fire_stations",
+        "name": "Unnamed fire_station (way/1075921840)",
+        "address": null,
+        "latitude": 13.113324,
+        "longitude": 80.296367,
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 50",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Tondiarpet",
+        "admin_boundary_id": "GCC-ZV-W50"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.172114,
+              12.988496
+            ],
+            [
+              80.172032,
+              12.98871
+            ],
+            [
+              80.171556,
+              12.988538
+            ],
+            [
+              80.171547,
+              12.988562
+            ],
+            [
+              80.171245,
+              12.988452
+            ],
+            [
+              80.17129,
+              12.988333
+            ],
+            [
+              80.171335,
+              12.988349
+            ],
+            [
+              80.171376,
+              12.988243
+            ],
+            [
+              80.171552,
+              12.988307
+            ],
+            [
+              80.171557,
+              12.988294
+            ],
+            [
+              80.172114,
+              12.988496
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/1096512891",
+        "layer": "fire_stations",
+        "name": "Unnamed fire_station (way/1096512891)",
+        "address": null,
+        "latitude": 12.988435,
+        "longitude": 80.171611,
+        "zone": "Zone XII - ALANDUR",
+        "ward": "Ward 159",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Alandur",
+        "admin_boundary_id": "GCC-ZXII-W159"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.278138,
+              13.105425
+            ],
+            [
+              80.278324,
+              13.105479
+            ],
+            [
+              80.27829,
+              13.10559
+            ],
+            [
+              80.278104,
+              13.105536
+            ],
+            [
+              80.278138,
+              13.105425
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/1105414357",
+        "layer": "fire_stations",
+        "name": "Moolakothalam Fire Station",
+        "address": null,
+        "latitude": 13.105491,
+        "longitude": 80.278199,
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 53",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Tondiarpet",
+        "admin_boundary_id": "GCC-ZV-W53"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              80.274607,
+              13.102321
+            ],
+            [
+              80.274494,
+              13.102649
+            ],
+            [
+              80.274195,
+              13.102553
+            ],
+            [
+              80.274337,
+              13.102231
+            ],
+            [
+              80.274607,
+              13.102321
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/1172399106",
+        "layer": "fire_stations",
+        "name": "Washermanpet Fire & Rescue Station",
+        "address": null,
+        "latitude": 13.102415,
+        "longitude": 80.274448,
+        "zone": "Zone V - ROYAPURAM",
+        "ward": "Ward 53",
+        "boundary_scope": "GCC",
+        "category": "fire_station",
+        "geometry_type": "Polygon",
+        "source": "OpenStreetMap Overpass API",
+        "source_url": "https://overpass-api.de/api/interpreter",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-11T06:07:23.715552+00:00",
+        "data_type": "REAL_DATA",
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED",
+        "raw_source_file": "osm_fire_stations_chennai.json",
+        "district": "Chennai",
+        "taluk": "Purasaivakkam",
+        "admin_boundary_id": "GCC-ZV-W53"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.327245,
+          13.251232
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:way/1074457140",
+        "facility_id": "OSM-WAY-1074457140",
+        "layer": "fire_stations",
+        "name": "NCTPS Fire Station",
+        "alt_names": null,
+        "address": null,
+        "latitude": 13.251232,
+        "longitude": 80.327245,
+        "district": "Tiruvallur",
+        "taluk": "Ponneri",
+        "locality": null,
+        "admin_boundary_id": "LGD-589-5694",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire Station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Contributors (Overpass CMA)",
+        "source_record_id": "way/1074457140",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": null,
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          80.133596,
+          12.943636
+        ]
+      },
+      "properties": {
+        "geo_id": "osm:node/3029313653",
+        "facility_id": "OSM-NODE-3029313653",
+        "layer": "fire_stations",
+        "name": "Tamil Nadu Fire and Rescue Services",
+        "alt_names": null,
+        "address": null,
+        "latitude": 12.943636,
+        "longitude": 80.133596,
+        "district": "Chengalpattu",
+        "taluk": "Tambaram",
+        "locality": null,
+        "admin_boundary_id": "LGD-730-5703",
+        "zone": null,
+        "ward": null,
+        "boundary_scope": "CMA_OUTSIDE_GCC",
+        "category": "fire_station",
+        "subcategory": "Fire Station",
+        "geometry_type": "Point",
+        "source": "OpenStreetMap Contributors (Overpass CMA)",
+        "source_record_id": "node/3029313653",
+        "license": "ODbL 1.0",
+        "collection_date": "2026-12-12T10:24:13.585156+00:00",
+        "last_verified_date": null,
+        "data_classification": "REAL DATA (COMMUNITY_MAPPED)",
+        "verification_status": "COMMUNITY_MAPPED_UNVERIFIED"
+      }
+    }
+  ]
+}

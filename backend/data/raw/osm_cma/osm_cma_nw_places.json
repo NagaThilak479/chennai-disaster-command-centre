@@ -1,0 +1,3332 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.4 2390de5a",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-12T10:49:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 370280420,
+      "lat": 13.4842073,
+      "lon": 79.7861318,
+      "tags": {
+        "name": "Waterfalls",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370280434,
+      "lat": 13.4904624,
+      "lon": 79.8371586,
+      "tags": {
+        "name": "Dam",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370280469,
+      "lat": 13.5153192,
+      "lon": 79.8044631,
+      "tags": {
+        "name": "Swim Falls",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370280475,
+      "lat": 13.5214216,
+      "lon": 79.8072668,
+      "tags": {
+        "name": "Pool",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370284697,
+      "lat": 13.512114,
+      "lon": 79.8212045,
+      "tags": {
+        "name": "Pool",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370284699,
+      "lat": 13.4935745,
+      "lon": 79.8353052,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Shrine",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370284700,
+      "lat": 13.4557294,
+      "lon": 79.8126814,
+      "tags": {
+        "name": "Dam",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 370284731,
+      "lat": 13.5206963,
+      "lon": 79.8316798,
+      "tags": {
+        "name": "Waterfalls",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2357345553,
+      "lat": 13.1215937,
+      "lon": 79.9223157,
+      "tags": {
+        "amenity": "place_of_worship",
+        "check_date": "2023-04-05",
+        "name": "Pancha Muga Anjaneya Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2357354919,
+      "lat": 13.1189456,
+      "lon": 79.9208613,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Karpaga Vinayagar Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2473151539,
+      "lat": 13.1256907,
+      "lon": 80.029278,
+      "tags": {
+        "addr:housenumber": "1",
+        "addr:street": "3rd, main road, krishnapuram",
+        "amenity": "doctors",
+        "name": "Ilangovan"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3714628813,
+      "lat": 13.3311034,
+      "lon": 79.8881774,
+      "tags": {
+        "amenity": "school",
+        "name": "vivekananda matriculation higher secondary school"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4524159393,
+      "lat": 13.1243392,
+      "lon": 79.7846518,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Tazuvikuzandheeswarar Temple-Thiruvalangadu",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227520899,
+      "lat": 13.1551824,
+      "lon": 79.86994,
+      "tags": {
+        "amenity": "college",
+        "name": "Sri Venkateswara Institute of Science and Technlogy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227522820,
+      "lat": 13.1507029,
+      "lon": 79.8684738,
+      "tags": {
+        "amenity": "college",
+        "name": "Thirumurugan College of Arts and Science"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227805678,
+      "lat": 13.1217022,
+      "lon": 80.0437559,
+      "tags": {
+        "internet_access": "no",
+        "name": "Nemilicherry",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "NEC"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227805797,
+      "lat": 13.1155935,
+      "lon": 79.9231614,
+      "tags": {
+        "amenity": "college",
+        "name": "John Boscho College"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227819359,
+      "lat": 13.1265169,
+      "lon": 80.0308745,
+      "tags": {
+        "amenity": "theatre",
+        "name": "Sri Lakshmi Cinemas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227829210,
+      "lat": 13.1231039,
+      "lon": 80.0453846,
+      "tags": {
+        "amenity": "university",
+        "check_date": "2026-02-22",
+        "name": "Jaya College of Arts and Science"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227831036,
+      "lat": 13.1229735,
+      "lon": 80.04647,
+      "tags": {
+        "amenity": "college",
+        "check_date": "2026-02-22",
+        "name": "Jaya College of Pharmacy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5227831082,
+      "lat": 13.1252713,
+      "lon": 80.0446713,
+      "tags": {
+        "amenity": "school",
+        "name": "Jaya Matriculation Higher Secondary School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5229529644,
+      "lat": 13.1401029,
+      "lon": 79.9053833,
+      "tags": {
+        "name": "Thiruvallur District Employement Office",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5229533350,
+      "lat": 13.1444866,
+      "lon": 79.8982718,
+      "tags": {
+        "amenity": "theatre",
+        "name": "Meera Theatre"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5273795372,
+      "lat": 13.1069346,
+      "lon": 79.8840863,
+      "tags": {
+        "internet_access": "no",
+        "name": "Egattur",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "EGT",
+        "train": "yes",
+        "wikidata": "Q63355903"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5275671388,
+      "lat": 13.0965637,
+      "lon": 79.8012307,
+      "tags": {
+        "internet_access": "no",
+        "name": "Manavur",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MAF",
+        "wikidata": "Q63355904"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5286938848,
+      "lat": 13.0946374,
+      "lon": 79.8350356,
+      "tags": {
+        "internet_access": "no",
+        "name": "Senji Panambakkam",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SPAM",
+        "train": "yes",
+        "wikidata": "Q55632859",
+        "wikipedia": "en:Senji Panambakkam railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5286998286,
+      "lat": 13.123994,
+      "lon": 80.0297436,
+      "tags": {
+        "internet_access": "no",
+        "name": "Tiruninravur",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TI",
+        "wikidata": "Q7785400"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778036,
+      "lat": 13.1235994,
+      "lon": 79.9984223,
+      "tags": {
+        "internet_access": "no",
+        "name": "Veppampattu",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "VEU",
+        "wheelchair": "no",
+        "wikidata": "Q16902611",
+        "wikipedia:en": "Veppampattu railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778038,
+      "lat": 13.1252677,
+      "lon": 79.9660618,
+      "tags": {
+        "internet_access": "no",
+        "name": "Sevvapet Road",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SVR",
+        "wikidata": "Q7458116",
+        "wikipedia": "en:Sevvapet Road railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778040,
+      "lat": 13.1230265,
+      "lon": 79.9373594,
+      "tags": {
+        "internet_access": "no",
+        "name": "Putlur",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "halt",
+        "ref": "PTLR"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778041,
+      "lat": 13.1161924,
+      "lon": 79.9121601,
+      "tags": {
+        "internet_access": "no",
+        "name": "Tiruvallur",
+        "name:ta": "திருவள்ளூர்",
+        "network": "IR",
+        "operator": "SR",
+        "railway": "station",
+        "ref": "TRL",
+        "wikidata": "Q7809454",
+        "wikipedia": "en:Tiruvallur railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778042,
+      "lat": 13.0998715,
+      "lon": 79.8631466,
+      "tags": {
+        "internet_access": "no",
+        "name": "Kadambattur",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "KBT",
+        "train": "yes",
+        "wikidata": "Q63355480"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5310778043,
+      "lat": 13.0901816,
+      "lon": 79.7637664,
+      "tags": {
+        "internet_access": "no",
+        "name": "Tiruvalangadu",
+        "name:kn": "ತಿರುವಲಂಗಡು",
+        "network": "IR",
+        "operator": "SR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TO",
+        "wikidata": "Q63355481"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5903581774,
+      "lat": 13.5548547,
+      "lon": 80.0267359,
+      "tags": {
+        "leisure": "park",
+        "name": "Petal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5922802620,
+      "lat": 13.5597868,
+      "lon": 80.0230418,
+      "tags": {
+        "amenity": "police",
+        "name": "Sri City Police"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5984608795,
+      "lat": 13.0904025,
+      "lon": 79.7634037,
+      "tags": {
+        "name": "Thiruvalangadu",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "TO",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354463623,
+      "lat": 13.124774,
+      "lon": 80.0323861,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Tiruninravur Bus Stand",
+        "operator": "M.T.C.",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354550885,
+      "lat": 13.1251137,
+      "lon": 80.0286037,
+      "tags": {
+        "amenity": "police",
+        "name": "T-11 Tiruninravur Police Station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354578245,
+      "lat": 13.1248946,
+      "lon": 80.024427,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Sri Balamurugan Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354578246,
+      "lat": 13.1246299,
+      "lon": 80.0251738,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Sri Lakshmi Vinayagar Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6354645937,
+      "lat": 13.1263386,
+      "lon": 80.0268469,
+      "tags": {
+        "amenity": "community_centre",
+        "name": "Gospel Hall"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6926049936,
+      "lat": 13.1197159,
+      "lon": 79.9132325,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "No:208, J.N. Road, Periyakuppam",
+        "addr:postcode": "602003",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Grace Medical Centre",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6932453594,
+      "lat": 13.1294292,
+      "lon": 79.9098006,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "No 157 Jawaharlala Nehru Road",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Dr Agarwals Eye Hospital Ltd",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6932623618,
+      "lat": 13.1311793,
+      "lon": 79.9093902,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "32,J.N.Road",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Suriya Hospital, Tiruvallur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6933332545,
+      "lat": 13.12374,
+      "lon": 79.9112396,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "No. 166, Jawaharlal Nehru Road, Oil Mill Bus Stop",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Subam Hospital, Tiruvallur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6933833903,
+      "lat": 13.11005,
+      "lon": 79.9113858,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "14, Rajaji St, Manavalanagar",
+        "addr:postcode": "602002",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Logidasan's Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6936482969,
+      "lat": 13.1242872,
+      "lon": 80.0266014,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "No. 159, M. T. H. Road",
+        "addr:postcode": "602024",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "A. G. Nursing Home",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7113926713,
+      "lat": 13.52344,
+      "lon": 79.73666,
+      "tags": {
+        "addr:district": "Chittoor",
+        "addr:full": "Primary Health centre",
+        "addr:place": "Near AP Model School",
+        "addr:postcode": "517643",
+        "addr:state": "Andhra Pradesh",
+        "addr:subdistrict": "K.V.B.Puram Mandal",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC,K.V.B.Puram",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7113926802,
+      "lat": 13.3939627,
+      "lon": 79.7389631,
+      "tags": {
+        "addr:district": "Chittoor",
+        "addr:full": "Subcentre Building",
+        "addr:place": "Near MEO Office",
+        "addr:postcode": "517587",
+        "addr:state": "Andhra Pradesh",
+        "addr:subdistrict": "Pichatur Mandal",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC,Pitchatur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7113926839,
+      "lat": 13.4375088,
+      "lon": 79.9554191,
+      "tags": {
+        "addr:district": "Chittoor",
+        "addr:place": "Near Police Station",
+        "addr:postcode": "517588",
+        "addr:state": "Andhra Pradesh",
+        "addr:subdistrict": "Satyavedu Mandal",
+        "description": "Community Health centre",
+        "healthcare": "centre",
+        "name": "CHC,Sathyavedu",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256151,
+      "lat": 13.2080012,
+      "lon": 79.8761199,
+      "tags": {
+        "addr:block": "Poondi",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near By Dam, Poondi, Poondi Dam Road",
+        "addr:postcode": "602023",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Poondi PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256155,
+      "lat": 13.2910908,
+      "lon": 79.8868873,
+      "tags": {
+        "addr:block": "Poondi",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Uthukottai Road, Katchur, Uthukottai",
+        "addr:postcode": "602026",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Katchur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256161,
+      "lat": 13.1535102,
+      "lon": 79.8212618,
+      "tags": {
+        "addr:block": "Poondi",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near By Primary School, Pattarai Perumbudur, Pillaiyar Kovil St",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Pattaraiperumbudur PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256170,
+      "lat": 13.447755,
+      "lon": 80.0024149,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Madarpakkam, Gummidipoondi, Near By Bus Stop",
+        "addr:postcode": "601202",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Gummidipoondi",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Madharpakkam",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256171,
+      "lat": 13.3118579,
+      "lon": 80.0430858,
+      "tags": {
+        "addr:block": "Ellapuram",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Bhavani Amman Kovil, Periyapalayam, School St",
+        "addr:postcode": "601102",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Uthukkottai",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Periyapalayam PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256172,
+      "lat": 13.20386,
+      "lon": 79.756264,
+      "tags": {
+        "addr:block": "Thiruvelangadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near Police Station, Kanagammachatram Village, Kanagammachatram",
+        "addr:postcode": "631204",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Tiruttani",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Kanakamma Chatram",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256173,
+      "lat": 13.3951217,
+      "lon": 79.9764197,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Kannankottai",
+        "addr:postcode": "601202",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Gummidipoondi",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Kannankottai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256181,
+      "lat": 13.3327639,
+      "lon": 79.8983401,
+      "tags": {
+        "addr:block": "Ellapuram",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Government Aringar Anna Hospital, Uthukottai, Uthukottai, Ellapuram, Main Road",
+        "addr:postcode": "602026",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Uthukkottai",
+        "amenity": "hospital",
+        "name": "Government Hospital, Uthukottai",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256183,
+      "lat": 13.1609788,
+      "lon": 79.9410528,
+      "tags": {
+        "addr:block": "Ikkadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Kaliyanakuppam",
+        "addr:postcode": "602021",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Kalayanakuppam PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256191,
+      "lat": 13.1277558,
+      "lon": 79.9109831,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near By Railway Station, Thiruvallur, Vallalar Street",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Thiruvallur Urban PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256197,
+      "lat": 13.2177207,
+      "lon": 80.0117462,
+      "tags": {
+        "addr:block": "Ikkadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near Karumariyamman Koil, Velliyur",
+        "addr:postcode": "601103",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Government Hospital, Velliyur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256205,
+      "lat": 13.1590229,
+      "lon": 80.0161764,
+      "tags": {
+        "addr:block": "Ikkadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Ellai Amman Koil Back Side, Puliyur, Kaliyanoor Kandigai Main Road",
+        "addr:postcode": "602024",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Puliyur PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256208,
+      "lat": 13.2532524,
+      "lon": 80.0146215,
+      "tags": {
+        "addr:block": "Ellapuram",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Vengal, Ellapuram, Near Bus Stop",
+        "addr:postcode": "601103",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Uthukkottai",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Vengal PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252256211,
+      "lat": 13.2882764,
+      "lon": 79.995986,
+      "tags": {
+        "addr:block": "Ellapuram",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Panchathu Offiec, Enambakkam, Panchathu St",
+        "addr:postcode": "601103",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Uthukkottai",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Enambakkam",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252333317,
+      "lat": 13.0747057,
+      "lon": 80.01998,
+      "tags": {
+        "addr:block": "Poonamallee Mpty",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near Amman Kovil, Nemam, Nemam Village Main Road",
+        "addr:postcode": "600124",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Poonamallee",
+        "amenity": "hospital",
+        "name": "Government Hospital, Nemam",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252333323,
+      "lat": 13.118812,
+      "lon": 79.995109,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Panchayat Office, Perumalpattu, Anna Street",
+        "addr:postcode": "602024",
+        "addr:state": "Tamil Nadu",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Perumalpattu PHC",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7252333405,
+      "lat": 13.11573,
+      "lon": 80.026717,
+      "tags": {
+        "addr:block": "Poonamallee Mpty",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near Water Tank, Thirunindravur, Angalamman Kovil Main St",
+        "addr:postcode": "602024",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Poonamallee",
+        "amenity": "hospital",
+        "name": "Thiruninravur Government Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7653029483,
+      "lat": 13.1227532,
+      "lon": 79.9948579,
+      "tags": {
+        "amenity": "school",
+        "name": "Raja National Matriculation Higher Secondary School",
+        "start_date": "1989"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7653029484,
+      "lat": 13.1207702,
+      "lon": 79.9960581,
+      "tags": {
+        "description": "Village Panchayat Office",
+        "name": "Panchayat Office",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7653041585,
+      "lat": 13.1207073,
+      "lon": 79.9960294,
+      "tags": {
+        "addr:postcode": "602024",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "general",
+        "name": "Primary health Center",
+        "operator": "Primary hospital",
+        "operator:type": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7653041586,
+      "lat": 13.1204266,
+      "lon": 79.9958798,
+      "tags": {
+        "amenity": "school",
+        "description": "Perumalpattu",
+        "name": "Sriram Engineering College"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7818702400,
+      "lat": 13.3357903,
+      "lon": 79.9084828,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Uthukkottai",
+        "addr:postcode": "602026",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Julia Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7818702401,
+      "lat": 13.4472993,
+      "lon": 80.0060765,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Padhirivedu",
+        "addr:postcode": "601202",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Arogya Matha Trust Nursing Home",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840729,
+      "lat": 13.139584,
+      "lon": 79.906791,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "SP Nagar, Thiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Janani Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840731,
+      "lat": 13.1433504,
+      "lon": 79.8754025,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Ram Nagar, Thirupachur",
+        "addr:postcode": "631203",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Annai Siddha Ayurvedha Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840732,
+      "lat": 13.131715,
+      "lon": 79.928058,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Poonga Nagar",
+        "addr:postcode": "602003",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Herbocare Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840733,
+      "lat": 13.0779178,
+      "lon": 80.0263338,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "600124",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Sastha Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840734,
+      "lat": 13.1439414,
+      "lon": 79.9052155,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Dr.Prabhu Shankar Child Care",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840739,
+      "lat": 13.1167548,
+      "lon": 79.9112778,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Arjuna Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840740,
+      "lat": 13.1307363,
+      "lon": 79.9106285,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "MJ Orthocare Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840744,
+      "lat": 13.1439516,
+      "lon": 79.908917,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Mothilal Street, MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Valarmathi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840753,
+      "lat": 13.1227559,
+      "lon": 79.9151109,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Periyakuppam",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "doctors",
+        "name": "Dr.G.Sunder Ganesh",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840754,
+      "lat": 13.1370025,
+      "lon": 79.9102783,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Chinna Ekkadu",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Vaagai Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840756,
+      "lat": 13.143569,
+      "lon": 79.9088701,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Vijayalakshmi Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840758,
+      "lat": 13.1343166,
+      "lon": 79.9118306,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "V.M Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Raju Surgery Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840762,
+      "lat": 13.1353374,
+      "lon": 79.9172158,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "602003",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Sandhiya's Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840763,
+      "lat": 13.1363359,
+      "lon": 79.9086732,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Thiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "SM Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840764,
+      "lat": 13.144271,
+      "lon": 79.899066,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Thiruvallur Urban Maternity Centre",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840771,
+      "lat": 13.14463,
+      "lon": 79.909159,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Thiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "CSI Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840773,
+      "lat": 13.1442541,
+      "lon": 79.9090126,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "JVP Multispeciality Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840780,
+      "lat": 13.14126,
+      "lon": 79.909135,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "doctors",
+        "name": "Dr. Joseph",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840782,
+      "lat": 13.139915,
+      "lon": 79.9078323,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Thendral Skin and Dental Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840784,
+      "lat": 13.1110614,
+      "lon": 79.9106022,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Tiruvallur High Road, Manavalanagar",
+        "addr:postcode": "602002",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Dr. Nesam Multispeciality Dental Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840787,
+      "lat": 13.1512645,
+      "lon": 79.9136354,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Sambathkumar Nagar, Chinna Ekkadu",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Sri Ramanujam Herbal Siddha Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840788,
+      "lat": 13.131197,
+      "lon": 79.909378,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Poonga Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Vasan Eyes Care Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840793,
+      "lat": 13.1236572,
+      "lon": 79.964507,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Kumaran Nagar, Sevvapet",
+        "addr:postcode": "602025",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "The Royal Mayush Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840795,
+      "lat": 13.1086082,
+      "lon": 79.9104426,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Manavalanagar",
+        "addr:postcode": "602002",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "G.K. Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840798,
+      "lat": 13.144957,
+      "lon": 79.908587,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "MGM Nagar",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Vignesh Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840800,
+      "lat": 13.1449677,
+      "lon": 79.9070108,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "clinic",
+        "name": "Lk Physiotherapy Care Clinic",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840802,
+      "lat": 13.1141777,
+      "lon": 79.9092471,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Periyakuppam",
+        "addr:postcode": "602003",
+        "addr:state": "Tamil Nadu",
+        "health_facility:type": "dispensary",
+        "healthcare": "centre",
+        "name": "ESI Dispensary",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7819840804,
+      "lat": 13.1444936,
+      "lon": 79.903447,
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "Gandhi Road",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "name": "Dr. Sarojini Hospital",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7990935245,
+      "lat": 13.1230861,
+      "lon": 80.0460099,
+      "tags": {
+        "amenity": "university",
+        "check_date": "2026-02-22",
+        "name": "Jaya College of Physiotheraphy"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8764110005,
+      "lat": 13.3853083,
+      "lon": 79.7981355,
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:full": "Nagalapuram",
+        "addr:postcode": "517589",
+        "addr:state": "Andhra Pradesh",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Government Hospital, Nagalapuram",
+        "source": "Local Knowledge"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9031228813,
+      "lat": 13.4837818,
+      "lon": 79.7785994,
+      "tags": {
+        "amenity": "shelter",
+        "name": "Cave"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9581019680,
+      "lat": 13.1176823,
+      "lon": 79.9916159,
+      "tags": {
+        "addr:full": "Perumalpattu, Veppampattu [R.S], Chennai, Thiruvallur District 602 024",
+        "amenity": "university",
+        "internet_access": "wlan",
+        "internet_access:fee": "no",
+        "internet_access:ssid": "BSNL",
+        "name": "Sri Ram Engineering College Veppampattu",
+        "operator": "Anna University",
+        "operator:type": "private",
+        "website": "http://sriramec.edu.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10792813774,
+      "lat": 13.1243707,
+      "lon": 80.0213364,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-02-22",
+        "name": "Angel School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10792813775,
+      "lat": 13.1235458,
+      "lon": 80.0346686,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-02-22",
+        "name": "Vivekananda Vidyalaya"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10833403761,
+      "lat": 13.4007249,
+      "lon": 79.7400809,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "APSRTC Bus Station , Pichchatur",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10833403767,
+      "lat": 13.3908042,
+      "lon": 79.7936881,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "APSRTC Bus Station , Nagalapuram",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10833403769,
+      "lat": 13.3344825,
+      "lon": 79.8937809,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "UTHUKOTTAI BUS STAND",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10833403771,
+      "lat": 13.4348393,
+      "lon": 79.9541011,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "APSRTC Bus Station , Satyavedu",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 10848041902,
+      "lat": 13.3081274,
+      "lon": 80.0462251,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "PERIYAPALAYAM BUS STAND",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11917557782,
+      "lat": 13.3876223,
+      "lon": 79.7969088,
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:postcode": "517589",
+        "addr:street": "Sannidhi Street",
+        "amenity": "place_of_worship",
+        "denomination": "hindu",
+        "description": "Temple of Shri Vedavalli sametha Shri Vedanarayana Swamy. Every year around March 25,26,27th, there is a special ceremony called Surya Pooja, where Sun Rays falls on the Swamy's idol during Sunset.",
+        "name": "Shri Veda Narayana Swamy Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11919498711,
+      "lat": 13.3874663,
+      "lon": 79.7934012,
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:postcode": "517589",
+        "amenity": "place_of_worship",
+        "denomination": "hindu",
+        "name": "Shri Vedanarayana Swamy Koneru",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11924992979,
+      "lat": 13.386225,
+      "lon": 79.7938883,
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:postcode": "517589",
+        "addr:street": "VKM Street",
+        "amenity": "place_of_worship",
+        "denomination": "hindu",
+        "name": "Shri Vara Sidhi Vinayaka Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11925009702,
+      "lat": 13.3886607,
+      "lon": 79.7915889,
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:postcode": "517589",
+        "amenity": "place_of_worship",
+        "denomination": "hindu",
+        "name": "Shri Draupathi sametha Shri Dharmaraja Swamy Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12181440340,
+      "lat": 13.1378247,
+      "lon": 79.907707,
+      "tags": {
+        "amenity": "fire_station",
+        "name": "Thiruvallur fire station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12347790837,
+      "lat": 13.1432881,
+      "lon": 79.8942676,
+      "tags": {
+        "name": "Thiruvallur Collector Office",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12432339927,
+      "lat": 13.1164973,
+      "lon": 79.9945299,
+      "tags": {
+        "addr:city": "perumalpattu",
+        "addr:district": "tiruvallur",
+        "addr:housenumber": "A2",
+        "addr:postcode": "602024",
+        "addr:street": "Bhargavi nagar",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "healthcare:speciality": "physiotherapy",
+        "name": "SKS Physiotherapy Clinic & Rehab Center - Perumalpattu (Veppampattu)",
+        "wheelchair": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982201,
+      "lat": 13.3834311,
+      "lon": 79.7987045,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Sai Baba Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982218,
+      "lat": 13.3811038,
+      "lon": 79.8006988,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "TRM Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982219,
+      "lat": 13.3881437,
+      "lon": 79.7941859,
+      "tags": {
+        "name": "MRO Office, Nagalapuram",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982222,
+      "lat": 13.3875315,
+      "lon": 79.794421,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "CSI Zone Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982223,
+      "lat": 13.3875315,
+      "lon": 79.7946712,
+      "tags": {
+        "name": "Grama Sachivalayamm,Nagalapuram",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982224,
+      "lat": 13.3875116,
+      "lon": 79.7948811,
+      "tags": {
+        "name": "Nagalapuram,Secretariat",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13436982229,
+      "lat": 13.3877361,
+      "lon": 79.7947619,
+      "tags": {
+        "amenity": "police",
+        "name": "Police Station, Nagalapuram"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13607042247,
+      "lat": 13.1252004,
+      "lon": 79.9868509,
+      "tags": {
+        "amenity": "school",
+        "check_date": "2026-02-28",
+        "education": "school",
+        "name": "Carmel Public School"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13917491302,
+      "lat": 13.1354037,
+      "lon": 80.0453129,
+      "tags": {
+        "addr:city": "Thirunindravur",
+        "addr:district": "Thiruvallur",
+        "addr:street": "CTH Road, Prakash Nagar",
+        "amenity": "college",
+        "internet_access": "no",
+        "name": "Jaya Engineering College",
+        "opening_hours": "Mo-Sa 08:30-16:30",
+        "website": "https://jec.ac.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13919249193,
+      "lat": 13.3378047,
+      "lon": 79.89105,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Dasukuppam Bus Stop",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14182303575,
+      "lat": 13.3991383,
+      "lon": 79.9962294,
+      "tags": {
+        "addr:district": "Thiruvallur",
+        "addr:full": "Survey No. 28/3A, No. 28, Siruvada Village, Gummidipoondi Taluk, Chennai, Tamil Nadu 601201",
+        "addr:place": "Siruvada",
+        "addr:postcode": "601201",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Gummidipoondi",
+        "contact:instagram": "https://www.instagram.com/konitaindustries/",
+        "contact:linkedin": "https://www.linkedin.com/company/konitaindustries",
+        "man_made": "works",
+        "name": "Konita Industries",
+        "official_name": "Konita Industries Pvt. Ltd.",
+        "phone": "+91 98840 30572",
+        "product": "WPC boards;PVC boards;doors",
+        "website": "https://www.konita.in/"
+      }
+    },
+    {
+      "type": "node",
+      "id": 14270585845,
+      "lat": 13.445059,
+      "lon": 80.0034797,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Madharpakkam Bus Stand",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 31252824,
+      "center": {
+        "lat": 13.0903615,
+        "lon": 79.9932355
+      },
+      "tags": {
+        "created_by": "Potlatch 0.10f",
+        "landuse": "industrial",
+        "name": "Spartek Granites"
+      }
+    },
+    {
+      "type": "way",
+      "id": 31253716,
+      "center": {
+        "lat": 13.1058438,
+        "lon": 79.9611949
+      },
+      "tags": {
+        "created_by": "Potlatch 0.10f",
+        "landuse": "industrial",
+        "name": "Balaji Brewery"
+      }
+    },
+    {
+      "type": "way",
+      "id": 164799202,
+      "center": {
+        "lat": 13.1823088,
+        "lon": 79.8566821
+      },
+      "tags": {
+        "alt_name": "Sathyamoorthy Sagar",
+        "name": "Poondi Lake",
+        "name:ml": "പൂണ്ടി കയറുക",
+        "name:ta": "பூண்டி ஏறி",
+        "name:te": "పూండి సరస్సు",
+        "natural": "water",
+        "water": "reservoir",
+        "wikidata": "Q19809269",
+        "wikimedia_commons": "Category:Poondi reservoir",
+        "wikipedia": "en:Poondi reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 247337873,
+      "center": {
+        "lat": 13.1103676,
+        "lon": 79.9087796
+      },
+      "tags": {
+        "name": "Tiruvallur",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "110000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249316510,
+      "center": {
+        "lat": 13.1235156,
+        "lon": 79.9118951
+      },
+      "tags": {
+        "addr:district": "Tiruvallur",
+        "addr:full": "#45 , J.N. Road,Oil Mill",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "building": "yes",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "R.K.B. Hospitals",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249316576,
+      "center": {
+        "lat": 13.1264773,
+        "lon": 79.9121636
+      },
+      "tags": {
+        "amenity": "school",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Shri Niketan School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249317000,
+      "center": {
+        "lat": 13.1273966,
+        "lon": 79.9108882
+      },
+      "tags": {
+        "addr:block": "Ikkadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Sh 57, Hariram Nagar, Poonga Nagar, Kakkalur",
+        "addr:postcode": "602001",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "mortuary": "yes",
+        "name": "District Government Hospital - Tiruvallur",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249317300,
+      "center": {
+        "lat": 13.1237444,
+        "lon": 79.9204966
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Municipal's Park - Devi Meenakshi Nagar"
+      }
+    },
+    {
+      "type": "way",
+      "id": 249935347,
+      "center": {
+        "lat": 13.1403128,
+        "lon": 79.9082879
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "building": "yes",
+        "name": "Thiruvallur Bus Depot"
+      }
+    },
+    {
+      "type": "way",
+      "id": 251015565,
+      "center": {
+        "lat": 13.121761,
+        "lon": 79.919181
+      },
+      "tags": {
+        "addr:city": "Tiruvallur",
+        "addr:postcode": "602001",
+        "addr:street": "Rettai Pillaiyar Koil Street",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Rettai Pillaiyar Kovil",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 349426626,
+      "center": {
+        "lat": 13.1125068,
+        "lon": 80.0262886
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "vaishnavam",
+        "name": "Bhaktavatsala Perumal Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 349426629,
+      "center": {
+        "lat": 13.1119835,
+        "lon": 80.0280631
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "Saiva",
+        "name": "Hridayaleeswarar Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 361859004,
+      "center": {
+        "lat": 13.5598925,
+        "lon": 80.0230583
+      },
+      "tags": {
+        "building": "yes",
+        "government": "yes",
+        "name": "Sri City Trade Centre",
+        "office": "government"
+      }
+    },
+    {
+      "type": "way",
+      "id": 372780976,
+      "center": {
+        "lat": 13.1302196,
+        "lon": 79.7726341
+      },
+      "tags": {
+        "name": "Thiruvalangaadu temple tank",
+        "natural": "water",
+        "water": "reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 372781084,
+      "center": {
+        "lat": 13.1302672,
+        "lon": 79.7748454
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Thiruvalangaadu Vadaranyeshwarar Temple",
+        "name:ta": "திருவாலங்காடு வடாரண்யேசுவரர் கோயில்",
+        "religion": "hindu",
+        "wikidata": "Q16900462",
+        "wikipedia": "en:Sri Vadaranyeswarar Temple"
+      }
+    },
+    {
+      "type": "way",
+      "id": 385693526,
+      "center": {
+        "lat": 13.1251991,
+        "lon": 79.9690372
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "TNHB PARK,SEVVAPET ROAD - 602025"
+      }
+    },
+    {
+      "type": "way",
+      "id": 385702656,
+      "center": {
+        "lat": 13.1253412,
+        "lon": 79.9673887
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "TNHB MOSQUE",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 409304539,
+      "center": {
+        "lat": 13.3601807,
+        "lon": 79.9889507
+      },
+      "tags": {
+        "name": "Michelin Tyres",
+        "power": "substation",
+        "substation": "industrial",
+        "voltage": "230000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 492327202,
+      "center": {
+        "lat": 13.2895235,
+        "lon": 80.0469875
+      },
+      "tags": {
+        "name": "Periyapalayam",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "110000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 492327206,
+      "center": {
+        "lat": 13.3640045,
+        "lon": 79.986092
+      },
+      "tags": {
+        "name": "Thervoi Kandigai",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "110000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 553897151,
+      "center": {
+        "lat": 13.1259394,
+        "lon": 80.0482535
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "TI Metal Forming"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625243617,
+      "center": {
+        "lat": 13.5568366,
+        "lon": 80.0265682
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "IIITS Butterfly Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625243648,
+      "center": {
+        "lat": 13.5558195,
+        "lon": 80.0132916
+      },
+      "tags": {
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "VRV Asia Pacific Private Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625243650,
+      "center": {
+        "lat": 13.5513864,
+        "lon": 80.0211837
+      },
+      "tags": {
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Foxconn"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625243652,
+      "center": {
+        "lat": 13.5550252,
+        "lon": 80.0275115
+      },
+      "tags": {
+        "amenity": "university",
+        "barrier": "wall",
+        "education": "university",
+        "name": "Indian Institute of Information Technology, Sri City",
+        "short_name": "IIITS",
+        "website": "https://www.iiits.ac.in",
+        "wikidata": "Q17056178",
+        "wikipedia": "en:Indian Institute of Information Technology, Sri City"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625248966,
+      "center": {
+        "lat": 13.5490558,
+        "lon": 79.9944578
+      },
+      "tags": {
+        "barrier": "wall",
+        "landuse": "industrial",
+        "name": "Mondelez International"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625248967,
+      "center": {
+        "lat": 13.5481742,
+        "lon": 80.0059166
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Unicharm Private Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625248968,
+      "center": {
+        "lat": 13.5481168,
+        "lon": 80.0111031
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Nippon Seiki"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625248969,
+      "center": {
+        "lat": 13.5473136,
+        "lon": 80.0090187
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Nittan India Tech Private Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 625248973,
+      "center": {
+        "lat": 13.5375429,
+        "lon": 79.993624
+      },
+      "tags": {
+        "addr:housenumber": "7205",
+        "addr:postcode": "517646",
+        "addr:street": "Central Expressway",
+        "industrial": "factory",
+        "landuse": "industrial",
+        "name": "Danieli"
+      }
+    },
+    {
+      "type": "way",
+      "id": 627421734,
+      "center": {
+        "lat": 13.5601795,
+        "lon": 80.0177269
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "VRL Logistics Ltd"
+      }
+    },
+    {
+      "type": "way",
+      "id": 678656931,
+      "center": {
+        "lat": 13.1263492,
+        "lon": 80.0273418
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Dasar High School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 678656933,
+      "center": {
+        "lat": 13.1251593,
+        "lon": 80.0271766
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Dasar High School Ground"
+      }
+    },
+    {
+      "type": "way",
+      "id": 678658525,
+      "center": {
+        "lat": 13.1252454,
+        "lon": 80.0264849
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "C.S.I. St. Peter's Church, Dasarpuram",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 678658526,
+      "center": {
+        "lat": 13.126059,
+        "lon": 80.0235426
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "lutheran",
+        "name": "T.E.L.C. Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 678666753,
+      "center": {
+        "lat": 13.1260912,
+        "lon": 80.0265986
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "House of Prayer",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692378130,
+      "center": {
+        "lat": 13.5527034,
+        "lon": 80.0143666
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Kobelco Construction Equipment India Private Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692378141,
+      "center": {
+        "lat": 13.5518009,
+        "lon": 80.012736
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Metal One"
+      }
+    },
+    {
+      "type": "way",
+      "id": 692378147,
+      "center": {
+        "lat": 13.551084,
+        "lon": 80.0113619
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "NHK Springs India Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 693299647,
+      "center": {
+        "lat": 13.5503785,
+        "lon": 80.0000243
+      },
+      "tags": {
+        "alt_name": "Institue of Financial Management and Research",
+        "amenity": "university",
+        "barrier": "wall",
+        "education": "university",
+        "name": "KREA University",
+        "short_name": "IFMR",
+        "website": "https://ifmr.ac.in"
+      }
+    },
+    {
+      "type": "way",
+      "id": 804917738,
+      "center": {
+        "lat": 13.5557112,
+        "lon": 79.9886298
+      },
+      "tags": {
+        "barrier": "wall",
+        "landuse": "industrial",
+        "name": "PU Core"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830927994,
+      "center": {
+        "lat": 13.0882435,
+        "lon": 79.9010834
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Caterpillar BCP"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830928039,
+      "center": {
+        "lat": 13.3876331,
+        "lon": 79.7969047
+      },
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:postcode": "517589",
+        "addr:street": "Sannidhi Street",
+        "amenity": "place_of_worship",
+        "building": "temple",
+        "denomination": "hindu",
+        "name": "Shri Veda Narayana Swamy Temple",
+        "religion": "hindu",
+        "wikidata": "Q16312210",
+        "wikipedia": "en:Vedanarayana Temple, Nagalapuram"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830928050,
+      "center": {
+        "lat": 13.1314458,
+        "lon": 79.7805664
+      },
+      "tags": {
+        "addr:block": "Thiruvelangadu",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Near Bdo Office, Thiruvelangadu, Main Raod",
+        "addr:postcode": "631210",
+        "addr:state": "Tamil Nadu",
+        "addr:subdistrict": "Tiruttani",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Thiruvalangadu Government Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 830928058,
+      "center": {
+        "lat": 13.1177868,
+        "lon": 79.9279404
+      },
+      "tags": {
+        "name": "Putlur Lake",
+        "natural": "water",
+        "water": "reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840721266,
+      "center": {
+        "lat": 13.5513296,
+        "lon": 79.9893682
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "KCL Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 840721297,
+      "center": {
+        "lat": 13.5548113,
+        "lon": 80.0189318
+      },
+      "tags": {
+        "barrier": "wall",
+        "landuse": "industrial",
+        "name": "Isuzu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 857072097,
+      "center": {
+        "lat": 13.1257874,
+        "lon": 80.0469065
+      },
+      "tags": {
+        "addr:city": "Thiruninravur",
+        "addr:postcode": "602024",
+        "addr:street": "Ganapathi Nagar",
+        "description": "A nice and calm temple park were kids can play and others can enjoy the beautiful surroundings.",
+        "landuse": "greenfield",
+        "leisure": "park",
+        "name": "Valli Devasena Subramaniyam Kovil Park",
+        "opening_hours": "Mo-Su 07:00-20:00",
+        "operator": "Valli Devasena Subramaniyam Aalayam",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 857072098,
+      "center": {
+        "lat": 13.1236618,
+        "lon": 80.0453775
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "NSS Park in JCAS",
+        "operator": "Jaya College of Arts and Science"
+      }
+    },
+    {
+      "type": "way",
+      "id": 857072099,
+      "center": {
+        "lat": 13.1242582,
+        "lon": 80.0451462
+      },
+      "tags": {
+        "addr:street": "Sivagami Nagar",
+        "landuse": "greenfield",
+        "leisure": "park",
+        "name": "Sivagami Nagar Park",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 910297560,
+      "center": {
+        "lat": 13.143372,
+        "lon": 79.9067964
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Veeraraghava Swamy temple",
+        "name:ta": "வீரராகவ ஸ்வாமி கோவில்",
+        "religion": "hindu",
+        "wikidata": "Q16056568",
+        "wikimedia_commons": "Category:Veeraraghava Perumal Temple",
+        "wikipedia": "en:Veeraraghava Swamy Temple, Tiruvallur"
+      }
+    },
+    {
+      "type": "way",
+      "id": 915902924,
+      "center": {
+        "lat": 13.1055002,
+        "lon": 80.0320474
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "ENNAI PETRA THAAYAR NAGAR PARK",
+        "opening_hours": "sunrise-sunset",
+        "operator": "PIBLIC PARK"
+      }
+    },
+    {
+      "type": "way",
+      "id": 919668161,
+      "center": {
+        "lat": 13.1172618,
+        "lon": 80.0353236
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Kappalottiya Thamizhan Park",
+        "name:etymology:wikidata": "Q492527",
+        "opening_hours": "Mo-Sa 07:00-20:00",
+        "operator": "Municipal Corporation"
+      }
+    },
+    {
+      "type": "way",
+      "id": 920860936,
+      "center": {
+        "lat": 13.1298397,
+        "lon": 80.0489209
+      },
+      "tags": {
+        "addr:city": "Chennai",
+        "addr:postcode": "600072",
+        "addr:street": "5th cross street, Prakash nagar",
+        "landuse": "greenfield",
+        "leisure": "park",
+        "name": "Prakash Nagar Park I",
+        "opening_hours": "24/7",
+        "operator": "Tamilnadu Government",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 920932404,
+      "center": {
+        "lat": 13.1176995,
+        "lon": 80.0472084
+      },
+      "tags": {
+        "addr:city": "Chennai",
+        "addr:postcode": "602024",
+        "addr:street": "Srinath Nagar, Nemilichery",
+        "leisure": "park",
+        "name": "Amma Park",
+        "opening_hours": "24/7",
+        "operator": "Tamilnadu Government",
+        "surface": "grass"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1040570518,
+      "center": {
+        "lat": 13.1201586,
+        "lon": 79.9956098
+      },
+      "tags": {
+        "addr:city": "Veppampattu",
+        "addr:postcode": "602024",
+        "addr:street": "perumalpattu",
+        "amenity": "school",
+        "grades": "1-7",
+        "name": "Perumalpattu Government Primary School",
+        "operator:type": "government",
+        "religion": "none"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1058741742,
+      "center": {
+        "lat": 13.1369996,
+        "lon": 79.8919317
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Thiruvallur Medical College"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119111137,
+      "center": {
+        "lat": 13.1289054,
+        "lon": 80.0084494
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "name": "Veppampattu Bus Depot",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119111148,
+      "center": {
+        "lat": 13.1306441,
+        "lon": 80.0051822
+      },
+      "tags": {
+        "name": "Thamarai Kulum",
+        "natural": "water",
+        "water": "reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119129563,
+      "center": {
+        "lat": 13.1381056,
+        "lon": 79.9989319
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Bhajarang Engineering College"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119129605,
+      "center": {
+        "lat": 13.1341731,
+        "lon": 80.0038999
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Amma Park"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119129610,
+      "center": {
+        "lat": 13.1246756,
+        "lon": 80.007819
+      },
+      "tags": {
+        "amenity": "events_venue",
+        "building": "yes",
+        "building:levels": "2",
+        "name": "Kalai Mamani Durai Wedding Hall",
+        "name:en": "Kalai Mamani Durai Wedding Hall",
+        "name:ta": "கலை மாமணி துரை திருமண மண்டபம்"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1119334673,
+      "center": {
+        "lat": 13.1419612,
+        "lon": 79.9896294
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Sri Chelliamman Temple",
+        "name:en": "Sri Chelliamman Temple",
+        "name:ta": "ஸ்ரீ செல்லியம்மன் டெம்பிள்",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1172326590,
+      "center": {
+        "lat": 13.1130219,
+        "lon": 79.7493602
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "building:levels": "1",
+        "name": "Sri Prasanna Venkatachalapathy Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1172338080,
+      "center": {
+        "lat": 13.0872499,
+        "lon": 79.7451906
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Indian Missionary Church Harichandrapuram",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1172338081,
+      "center": {
+        "lat": 13.087171,
+        "lon": 79.7461914
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Mohammed Mosque",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1172354351,
+      "center": {
+        "lat": 13.0820282,
+        "lon": 79.9092657
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Tocheunglee Stationery Manufacturing Company"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1172617297,
+      "center": {
+        "lat": 13.0993485,
+        "lon": 79.8591936
+      },
+      "tags": {
+        "addr:block": "Kadambattur",
+        "addr:district": "Thiruvallur",
+        "addr:full": "Kadambathur",
+        "addr:postcode": "631203",
+        "addr:state": "Tamil Nadu",
+        "amenity": "hospital",
+        "description": "Primary Health Centre",
+        "healthcare": "hospital;centre",
+        "name": "Kadambathur Government Hospital",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1203093950,
+      "center": {
+        "lat": 13.092366,
+        "lon": 79.8568655
+      },
+      "tags": {
+        "name": "Kadambattur",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "110000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1203094343,
+      "center": {
+        "lat": 13.1182134,
+        "lon": 80.0279307
+      },
+      "tags": {
+        "name": "Thiruninravur",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "110000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1226794662,
+      "center": {
+        "lat": 13.0909828,
+        "lon": 79.8331595
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "CSI Good Shepherd Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1226794694,
+      "center": {
+        "lat": 13.0873689,
+        "lon": 79.8335218
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Bethel Sharon Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1231867845,
+      "center": {
+        "lat": 13.1573102,
+        "lon": 79.8512771
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "evangelical_lutheran",
+        "name": "Tamil Evangelical Lutheran Church Pandur",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1231867882,
+      "center": {
+        "lat": 13.1531198,
+        "lon": 79.8573596
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "TELC Kabis Higher Secondary School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1231867886,
+      "center": {
+        "lat": 13.1468874,
+        "lon": 79.8387584
+      },
+      "tags": {
+        "amenity": "police",
+        "name": "Police Recruit School Thiruvallur"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1232377050,
+      "center": {
+        "lat": 13.1387334,
+        "lon": 79.8715876
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Sri Venkateswara College of Engineering & Technology",
+        "name:ta": "பொறியியல் மற்றும் தொழில்நுட்ப ஸ்ரீ வெங்கடேஸ்வரா கல்லூரி"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1232377057,
+      "center": {
+        "lat": 13.1403271,
+        "lon": 79.8773148
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "St. Anthony's Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1256940335,
+      "center": {
+        "lat": 13.261307,
+        "lon": 80.0263949
+      },
+      "tags": {
+        "addr:city": "Chennai",
+        "addr:district": "Thiruvallur",
+        "addr:postcode": "601103",
+        "addr:street": "Vengal",
+        "amenity": "university",
+        "description": "Amrita Vishwa Vidyapeetham is a top multi-campus, multi-disciplinary, research-intensive, private deemed university in India. This Chennai campus with area of 50-acre located in Vengal village, houses schools of Engineering, Sciences and Business.",
+        "education": "university",
+        "internet_access": "yes",
+        "internet_access:fee": "no",
+        "name": "Amrita Vishwa Vidyapeetham",
+        "operator": "Mata Amritanandamayi Math",
+        "operator:type": "private_non_profit",
+        "website": "https://www.amrita.edu/campus/chennai",
+        "wikidata": "Q4748684",
+        "wikipedia": "en:Amrita Vishwa Vidyapeetham"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1257716716,
+      "center": {
+        "lat": 13.4171647,
+        "lon": 79.7245547
+      },
+      "tags": {
+        "name": "Araniar Reservoir",
+        "natural": "water",
+        "water": "reservoir"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1290289920,
+      "center": {
+        "lat": 13.2635302,
+        "lon": 80.0283053
+      },
+      "tags": {
+        "industrial": "food_industry",
+        "landuse": "industrial",
+        "name": "GT Food Products"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1353914645,
+      "center": {
+        "lat": 13.3104951,
+        "lon": 80.0442302
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Periyapalayam Om Sri Bhavani Amman Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1355309900,
+      "center": {
+        "lat": 13.3652828,
+        "lon": 79.9805751
+      },
+      "tags": {
+        "name": "Thervoi Kandigai",
+        "operator": "TANTRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "400000;230000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1358332461,
+      "center": {
+        "lat": 13.5142121,
+        "lon": 79.9885681
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "IndoSpace Industrial & Logistics Park Sri City",
+        "website": "https://directorsdirectory.com/indospace-industrial-logistics-park-sri-city/"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1359016097,
+      "center": {
+        "lat": 13.3881758,
+        "lon": 79.7972595
+      },
+      "tags": {
+        "addr:city": "Nagalapuram",
+        "addr:district": "Tirupathi",
+        "addr:postcode": "517589",
+        "addr:street": "North Kota Street",
+        "amenity": "place_of_worship",
+        "building": "temple",
+        "name": "SRI HARIKANTESWARA SWAMY TEMPLE",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1377036406,
+      "center": {
+        "lat": 13.5555815,
+        "lon": 79.945682
+      },
+      "tags": {
+        "name": "RACHERLA",
+        "operator": "AP TRANSCO",
+        "power": "substation",
+        "substation": "transmission",
+        "voltage": "220000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1381324070,
+      "center": {
+        "lat": 13.0952069,
+        "lon": 79.8112787
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "St. John's Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1381324085,
+      "center": {
+        "lat": 13.0954124,
+        "lon": 79.8090875
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Life of Truth Assembly",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1396854140,
+      "center": {
+        "lat": 13.1055799,
+        "lon": 79.8657911
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "protestant",
+        "name": "CSI Risen Jesus Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1396854141,
+      "center": {
+        "lat": 13.1047745,
+        "lon": 79.8639707
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "catholic",
+        "name": "St. Matthew's Catholic Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410331671,
+      "center": {
+        "lat": 13.2025018,
+        "lon": 79.8581291
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "protestant",
+        "name": "CSI Arumbakkam Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410331677,
+      "center": {
+        "lat": 13.2072883,
+        "lon": 79.8332156
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "evangelical_lutheran",
+        "name": "TELC Thirupakkam Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1410331699,
+      "center": {
+        "lat": 13.2142955,
+        "lon": 79.8261485
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "TELC St. John's Church",
+        "religion": "christian"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1415875784,
+      "center": {
+        "lat": 13.4414569,
+        "lon": 79.9533248
+      },
+      "tags": {
+        "barrier": "wall",
+        "depot": "bus",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "APSRTC Bus Depot , Satyavedu",
+        "operator": "APSRTC",
+        "operator:wikidata": "Q4754395"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1460249784,
+      "center": {
+        "lat": 13.5539571,
+        "lon": 79.991978
+      },
+      "tags": {
+        "barrier": "wall",
+        "landuse": "industrial",
+        "name": "Blue Star Climatech Limited"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1460249785,
+      "center": {
+        "lat": 13.55451,
+        "lon": 79.9895588
+      },
+      "tags": {
+        "landuse": "industrial",
+        "name": "Indiska Magic"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486069890,
+      "center": {
+        "lat": 13.1090013,
+        "lon": 79.9061956
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "hindu",
+        "name": "Mangala Eshwarar Temple",
+        "religion": "hindu",
+        "wheelchair": "no"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486069891,
+      "center": {
+        "lat": 13.1070896,
+        "lon": 79.9086454
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "grades": "0-12",
+        "name": "Christ King School Ground",
+        "religion": "none"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486069894,
+      "center": {
+        "lat": 13.0838382,
+        "lon": 79.8993973
+      },
+      "tags": {
+        "building": "yes",
+        "government": "register_office",
+        "name": "Manavala Nagar Sub Registrar Office",
+        "office": "government",
+        "opening_hours": "Mo-Su 10:00-16:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486069895,
+      "center": {
+        "lat": 13.0839303,
+        "lon": 79.8991106
+      },
+      "tags": {
+        "addr:city": "Melnallathur",
+        "addr:district": "Tiruvallur",
+        "addr:postcode": "602002",
+        "amenity": "police",
+        "building": "yes",
+        "name": "Manavala Nagar Police Station",
+        "opening_hours": "24/7"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1486069896,
+      "center": {
+        "lat": 13.084234,
+        "lon": 79.9010455
+      },
+      "tags": {
+        "depot": "maintenance_yard",
+        "industrial": "depot",
+        "landuse": "industrial",
+        "name": "Caterpillar Parking Area"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1544044991,
+      "center": {
+        "lat": 13.5566082,
+        "lon": 80.0312977
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "Accord School"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1567056487,
+      "center": {
+        "lat": 13.4459779,
+        "lon": 79.9568581
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "APSWREIS School , Satyavedu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1567056488,
+      "center": {
+        "lat": 13.4473555,
+        "lon": 79.9581217
+      },
+      "tags": {
+        "amenity": "college",
+        "education": "college",
+        "name": "Government Polytechnic College , Sathyavedu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1567067526,
+      "center": {
+        "lat": 13.4395989,
+        "lon": 79.9858319
+      },
+      "tags": {
+        "amenity": "school",
+        "education": "school",
+        "name": "St.Antony's Middle school"
+      }
+    }
+  ]
+}

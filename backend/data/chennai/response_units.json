@@ -1,0 +1,819 @@
+{
+ "roster_note": "SAMPLE ROSTER: agency names and base locations are real Chennai institutions; unit call-signs, strength and equipment are illustrative and must be replaced with the official GCC/TNFRS/GCP roster before operational use.",
+ "units": [
+  {
+   "name": "TNFRS Teynampet Water Tender 1",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.047447,
+   "longitude": 80.249119,
+   "zone": "Zone IX - TEYNAMPET",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Teynampet Fire Station"
+  },
+  {
+   "name": "TNFRS Teynampet Rescue Tender 2",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.047447,
+   "longitude": 80.249119,
+   "zone": "Zone IX - TEYNAMPET",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Teynampet Fire Station"
+  },
+  {
+   "name": "TNFRS Egmore Water Tender",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.06867,
+   "longitude": 80.261312,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Egmore Fire & Rescue Station"
+  },
+  {
+   "name": "TNFRS Egmore HAZMAT Tender",
+   "unit_category": "TNFRS",
+   "team_type": "HAZMAT",
+   "latitude": 13.06867,
+   "longitude": 80.261312,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 6,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "chemical",
+    "fire",
+    "rescue",
+    "gas"
+   ],
+   "location_name": "Egmore Fire & Rescue Station"
+  },
+  {
+   "name": "TNFRS Kodambakkam Fire Tender",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.035225,
+   "longitude": 80.230577,
+   "zone": "Zone X - KODAMBAKKAM",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Kodambakkam Fire & Rescue Station"
+  },
+  {
+   "name": "TNFRS Guindy-Velachery Fire Tender 1",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 12.976853,
+   "longitude": 80.227634,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Guindy-Velachery Fire Service Station"
+  },
+  {
+   "name": "TNFRS Guindy-Velachery Rescue Tender 2",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 12.976853,
+   "longitude": 80.227634,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Guindy-Velachery Fire Service Station"
+  },
+  {
+   "name": "TNFRS Esplanade Fire Tender",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.086443,
+   "longitude": 80.286005,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Esplanade Fire Station"
+  },
+  {
+   "name": "TNFRS Washermanpet Fire Tender",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.102415,
+   "longitude": 80.274448,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Washermanpet Fire & Rescue Station"
+  },
+  {
+   "name": "TNFRS Moolakothalam Fire Tender",
+   "unit_category": "TNFRS",
+   "team_type": "Fire & Rescue",
+   "latitude": 13.105491,
+   "longitude": 80.278199,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 6,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "fire",
+    "rescue",
+    "flood",
+    "collapse",
+    "chemical",
+    "electrical",
+    "cyclone",
+    "tree"
+   ],
+   "location_name": "Moolakothalam Fire Station"
+  },
+  {
+   "name": "108 Ambulance \u2014 RGGGH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.08064,
+   "longitude": 80.276796,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "RGGGH"
+  },
+  {
+   "name": "108 Ambulance \u2014 Kilpauk MCH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.07832,
+   "longitude": 80.243753,
+   "zone": "Zone VIII - ANNANAGAR",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "Kilpauk MCH"
+  },
+  {
+   "name": "108 Ambulance \u2014 Saidapet GH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.020388,
+   "longitude": 80.223993,
+   "zone": "Zone X - KODAMBAKKAM",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "Saidapet GH"
+  },
+  {
+   "name": "108 Ambulance \u2014 KK Nagar Peripheral GH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.033943,
+   "longitude": 80.207454,
+   "zone": "Zone X - KODAMBAKKAM",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "KK Nagar Peripheral GH"
+  },
+  {
+   "name": "108 Ambulance \u2014 Adyar GH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 12.99795,
+   "longitude": 80.256212,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "Adyar GH"
+  },
+  {
+   "name": "108 Ambulance \u2014 Institute of Child Health, Egmore",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.07355,
+   "longitude": 80.257025,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue",
+    "paediatric"
+   ],
+   "location_name": "Institute of Child Health, Egmore"
+  },
+  {
+   "name": "108 Ambulance \u2014 Anna Nagar GH",
+   "unit_category": "EMRI_108",
+   "team_type": "Medical (108 Ambulance)",
+   "latitude": 13.095278,
+   "longitude": 80.219969,
+   "zone": "Zone VIII - ANNANAGAR",
+   "personnel": 2,
+   "mobilisation_minutes": 3,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "medical",
+    "rescue"
+   ],
+   "location_name": "Anna Nagar GH"
+  },
+  {
+   "name": "GCP Patrol \u2014 J1 Saidapet",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.022348,
+   "longitude": 80.2261,
+   "zone": "Zone X - KODAMBAKKAM",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "J1 Saidapet Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 J7 Velachery",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 12.980944,
+   "longitude": 80.220923,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "J7 Velachery Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 E3 Teynampet",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.048651,
+   "longitude": 80.249488,
+   "zone": "Zone IX - TEYNAMPET",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "E3 Teynampet Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 R3 Ashok Nagar",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.044078,
+   "longitude": 80.217338,
+   "zone": "Zone X - KODAMBAKKAM",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "R3 Ashok Nagar Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 J3 Guindy",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.009382,
+   "longitude": 80.210693,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "J3 Guindy Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 F2 Egmore",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.075044,
+   "longitude": 80.256988,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "F2 Egmore Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 J2 Adyar",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 12.997814,
+   "longitude": 80.255718,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "J2 Adyar Police Station"
+  },
+  {
+   "name": "GCP Patrol \u2014 P2 Otteri",
+   "unit_category": "GCP",
+   "team_type": "Police (Traffic & Law-and-Order)",
+   "latitude": 13.10038,
+   "longitude": 80.251568,
+   "zone": "Zone VI - THIRU-VI-KA-NAGAR",
+   "personnel": 4,
+   "mobilisation_minutes": 2,
+   "coordinate_source": "OSM",
+   "capabilities": [
+    "traffic",
+    "crowd",
+    "security",
+    "stampede"
+   ],
+   "location_name": "P2 Otteri Police Station"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone X Kodambakkam",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 13.0517,
+   "longitude": 80.2214,
+   "zone": "Zone X",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone X Kodambakkam zonal office"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone XIII Adyar",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 13.0067,
+   "longitude": 80.257,
+   "zone": "Zone XIII",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone XIII Adyar zonal office"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone IX Teynampet",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 13.043,
+   "longitude": 80.248,
+   "zone": "Zone IX",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone IX Teynampet zonal office"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone V Royapuram",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 13.1137,
+   "longitude": 80.295,
+   "zone": "Zone V",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone V Royapuram zonal office"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone XIV Perungudi",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 12.962,
+   "longitude": 80.244,
+   "zone": "Zone XIV",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone XIV Perungudi zonal office"
+  },
+  {
+   "name": "GCC Storm-Water Pump Crew \u2014 Zone VI Thiru-Vi-Ka Nagar",
+   "unit_category": "GCC_SWD",
+   "team_type": "Storm-Water Drain & Dewatering",
+   "latitude": 13.114,
+   "longitude": 80.238,
+   "zone": "Zone VI",
+   "personnel": 8,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "flood",
+    "waterlogging",
+    "dewatering",
+    "drain"
+   ],
+   "location_name": "GCC Zone VI Thiru-Vi-Ka Nagar zonal office"
+  },
+  {
+   "name": "GCC Tree-Clearance Crew \u2014 Zone X Kodambakkam",
+   "unit_category": "GCC_TREE",
+   "team_type": "Tree & Debris Clearance",
+   "latitude": 13.0517,
+   "longitude": 80.2214,
+   "zone": "Zone X",
+   "personnel": 6,
+   "mobilisation_minutes": 12,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "tree",
+    "cyclone",
+    "debris",
+    "road_clearance"
+   ],
+   "location_name": "GCC Zone X Kodambakkam zonal office"
+  },
+  {
+   "name": "GCC Tree-Clearance Crew \u2014 Zone IX Teynampet",
+   "unit_category": "GCC_TREE",
+   "team_type": "Tree & Debris Clearance",
+   "latitude": 13.043,
+   "longitude": 80.248,
+   "zone": "Zone IX",
+   "personnel": 6,
+   "mobilisation_minutes": 12,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "tree",
+    "cyclone",
+    "debris",
+    "road_clearance"
+   ],
+   "location_name": "GCC Zone IX Teynampet zonal office"
+  },
+  {
+   "name": "GCC Tree-Clearance Crew \u2014 Zone XIII Adyar",
+   "unit_category": "GCC_TREE",
+   "team_type": "Tree & Debris Clearance",
+   "latitude": 13.0067,
+   "longitude": 80.257,
+   "zone": "Zone XIII",
+   "personnel": 6,
+   "mobilisation_minutes": 12,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "tree",
+    "cyclone",
+    "debris",
+    "road_clearance"
+   ],
+   "location_name": "GCC Zone XIII Adyar zonal office"
+  },
+  {
+   "name": "GCC Tree-Clearance Crew \u2014 Zone V Royapuram",
+   "unit_category": "GCC_TREE",
+   "team_type": "Tree & Debris Clearance",
+   "latitude": 13.1137,
+   "longitude": 80.295,
+   "zone": "Zone V",
+   "personnel": 6,
+   "mobilisation_minutes": 12,
+   "coordinate_source": "APPROXIMATE_ZONE_OFFICE",
+   "capabilities": [
+    "tree",
+    "cyclone",
+    "debris",
+    "road_clearance"
+   ],
+   "location_name": "GCC Zone V Royapuram zonal office"
+  },
+  {
+   "name": "TANGEDCO Emergency Line Crew \u2014 Guindy",
+   "unit_category": "TANGEDCO",
+   "team_type": "Electrical Safety",
+   "latitude": 13.008,
+   "longitude": 80.213,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 5,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE",
+   "capabilities": [
+    "electrical",
+    "power",
+    "cyclone"
+   ],
+   "location_name": "TANGEDCO Guindy division"
+  },
+  {
+   "name": "TANGEDCO Emergency Line Crew \u2014 Anna Salai",
+   "unit_category": "TANGEDCO",
+   "team_type": "Electrical Safety",
+   "latitude": 13.0606,
+   "longitude": 80.2584,
+   "zone": "Zone IX - TEYNAMPET",
+   "personnel": 5,
+   "mobilisation_minutes": 10,
+   "coordinate_source": "APPROXIMATE",
+   "capabilities": [
+    "electrical",
+    "power",
+    "cyclone"
+   ],
+   "location_name": "TANGEDCO Anna Salai"
+  },
+  {
+   "name": "SDRF Tamil Nadu \u2014 Chennai Flood Rescue Team",
+   "unit_category": "SDRF",
+   "team_type": "Flood & Search-Rescue",
+   "latitude": 13.078,
+   "longitude": 80.26,
+   "zone": "Zone V - ROYAPURAM",
+   "personnel": 20,
+   "mobilisation_minutes": 15,
+   "coordinate_source": "APPROXIMATE",
+   "capabilities": [
+    "flood",
+    "boat_rescue",
+    "collapse",
+    "search_rescue",
+    "cyclone"
+   ],
+   "location_name": "SDRF Chennai staging"
+  },
+  {
+   "name": "NDRF 4th Bn \u2014 Pre-positioned Team, Velachery",
+   "unit_category": "NDRF",
+   "team_type": "Flood & Search-Rescue (USAR)",
+   "latitude": 12.98,
+   "longitude": 80.218,
+   "zone": "Zone XIII - ADYAR",
+   "personnel": 30,
+   "mobilisation_minutes": 20,
+   "coordinate_source": "APPROXIMATE_MONSOON_STAGING",
+   "capabilities": [
+    "flood",
+    "boat_rescue",
+    "collapse",
+    "search_rescue",
+    "cyclone",
+    "usar"
+   ],
+   "location_name": "Monsoon staging point, Velachery"
+  },
+  {
+   "name": "NDRF 4th Bn \u2014 Arakkonam Reserve",
+   "unit_category": "NDRF",
+   "team_type": "Flood & Search-Rescue (USAR)",
+   "latitude": 13.0827,
+   "longitude": 79.6713,
+   "zone": "Outside CMA (Ranipet district)",
+   "personnel": 35,
+   "mobilisation_minutes": 30,
+   "coordinate_source": "APPROXIMATE",
+   "capabilities": [
+    "flood",
+    "boat_rescue",
+    "collapse",
+    "search_rescue",
+    "cyclone",
+    "usar"
+   ],
+   "location_name": "4th Battalion HQ, Arakkonam"
+  }
+ ],
+ "resources": [
+  {
+   "name": "Dewatering motor pumps (GCC)",
+   "category": "Equipment",
+   "quantity": 60,
+   "unit": "Pumps"
+  },
+  {
+   "name": "Inflatable rescue boats",
+   "category": "Vehicle",
+   "quantity": 24,
+   "unit": "Boats"
+  },
+  {
+   "name": "Life jackets",
+   "category": "Equipment",
+   "quantity": 300,
+   "unit": "Units"
+  },
+  {
+   "name": "Chainsaws / tree cutters",
+   "category": "Equipment",
+   "quantity": 40,
+   "unit": "Units"
+  },
+  {
+   "name": "Earth movers (JCB)",
+   "category": "Vehicle",
+   "quantity": 12,
+   "unit": "Vehicles"
+  },
+  {
+   "name": "HAZMAT suits",
+   "category": "Personnel",
+   "quantity": 30,
+   "unit": "Suits"
+  },
+  {
+   "name": "Breathing apparatus sets",
+   "category": "Equipment",
+   "quantity": 40,
+   "unit": "Sets"
+  },
+  {
+   "name": "Sandbags",
+   "category": "Equipment",
+   "quantity": 5000,
+   "unit": "Bags"
+  },
+  {
+   "name": "Portable lighting towers / generators",
+   "category": "Equipment",
+   "quantity": 15,
+   "unit": "Units"
+  },
+  {
+   "name": "Trauma & first-aid kits",
+   "category": "Medical",
+   "quantity": 200,
+   "unit": "Kits"
+  },
+  {
+   "name": "Relief food packets",
+   "category": "Relief",
+   "quantity": 10000,
+   "unit": "Packets"
+  }
+ ]
+}
